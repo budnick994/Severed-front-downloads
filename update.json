@@ -1,17 +1,17 @@
 {
- "version": "0.12.100",
+ "version": "0.12.103",
  "shell": "45.8.2-1",
- "notes": "- A new main menu: the front line of your campaign is the background, and Campaign, Skirmish, Play a friend and My army each have their own page.\n- The page for setting up a battle shows a picture of the map before you start.",
- "page": "c7441224c80ba8c3a55b427f7e693365d90486eb762d607d2c313f6af0b3d4e3",
+ "notes": "- Two new campaigns: the red desert and the green coast, each in its own country with its own towns, plants and weather.\n- Three enemy commanders who fight differently: the Wall digs in and strikes back, the Fox raids with fast vehicles, the Ghost comes through the trees.\n- Several campaigns can be under way at once. A campaign you already started carries on.\n- Tank and carrier tracks roll with the ground.",
+ "page": "49a0b9b0fac07d799e8103616cbe525ff8c599b0b062de2d0706cc36229a9cad",
  "game": {
-  "file": "game-0.12.100.bin",
-  "bytes": 734812,
-  "sha": "2d9cbbe587ae850a50aae52122186d770c9a2bdadabd3e487d82e2854a7ac95d"
+  "file": "game-0.12.103.bin",
+  "bytes": 753319,
+  "sha": "c1db953b330e831f376c5d75d729ffd45f97369bbdd683de1e1c0021ac7d6120"
  },
  "data": {
-  "file": "data-c726aaa8b9ecc852.bin",
-  "bytes": 21214369,
-  "sha": "30ea1695037a40f2c9cdf67919d304401607676ee4e713bff2a0b64d747a7662",
-  "key": "c726aaa8b9ecc852e775ecb642fe86c353d5d8ac83ffc5ca4acfd672ab1ac53f"
+  "file": "data-30f8e33bc218ab26.bin",
+  "bytes": 21152423,
+  "sha": "9d252421cbb5055652dfc3b92c0875c95b96bc42311b793c951ebdb6d512d4ad",
+  "key": "30f8e33bc218ab264e06a2d161ca85a8245add79b87ac2a262fa5a771ec544af"
  }
 }
