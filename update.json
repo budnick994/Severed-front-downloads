@@ -1,17 +1,17 @@
 {
- "version": "0.12.96",
+ "version": "0.12.98",
  "shell": "45.8.2-1",
- "notes": "- Online lobby: you can both bring your saved armies, with your leaders' own squads\n- Going back to an online battle that is already over now shows its result",
- "page": "9dc4f2d8008713aa85ad4717c73592e291c33d19364d222ac12143aecbbb9768",
+ "notes": "- Campaign: push a front line across two countries, area by area, against the computer. Cut areas off and they surrender.\n- Militia: people of the borderland hold towns, and can be won over to fight for you.",
+ "page": "54e0f7076f582fdd95fdf44e58cd4dbba9601c4d02b3227b0fac5fb64b0c0c43",
  "game": {
-  "file": "game-0.12.96.bin",
-  "bytes": 709501,
-  "sha": "39534b3d041ee56c725a64db98aafe3c89f4beff2497a97cbb3036c359ae00f0"
+  "file": "game-0.12.98.bin",
+  "bytes": 730896,
+  "sha": "ac9645764aa1c542eb42101c77a094031fa84f7f8d82bbcdc1e7db5953e1f8fa"
  },
  "data": {
-  "file": "data-31bccbe1330908eb.bin",
-  "bytes": 18987353,
-  "sha": "f2490db51ecee6c515b66342e8c018159437b33a6d40902077dea4890861e81c",
-  "key": "31bccbe1330908eb2fb0af036e40bf7a62df5fd4047fcddc2b5c35992c3fd2f4"
+  "file": "data-836fac1dbfaced31.bin",
+  "bytes": 21163971,
+  "sha": "31b298526d86d1ce967014a95fdd03d46b26aa38b25d82238a1943a32c4fb5d5",
+  "key": "836fac1dbfaced312c23a459727b8521fcbdb48d22380d9345f78fd7835136f5"
  }
 }
