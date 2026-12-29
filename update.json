@@ -1,12 +1,12 @@
 {
- "version": "0.12.65",
+ "version": "0.12.71",
  "shell": "45.8.2-1",
- "notes": "- The game can now update itself from the main menu.",
- "page": "107a60c771c1fb6ee3be33beae669c6a1df4f3fdadd3d6576957cb23bbdd7987",
+ "notes": "- Online play: when your networks do not allow a direct connection, the game now goes through a relay by itself.\n- A fast move order, clearer build zones and smaller base buildings.\n- Men hold a corner calmly instead of leaning in and out.\n- Crops in rows, tractor tracks and wildflowers on the fields.",
+ "page": "6c966ce632afbc93c2611ca766f73aa6333743bb8e5d1faea76617d99a86a195",
  "game": {
-  "file": "game-0.12.65.bin",
-  "bytes": 670975,
-  "sha": "b89b3a89999c09bfa54262f8b8a2d99f01c56ac04997e2f672a193069fefe2a2"
+  "file": "game-0.12.71.bin",
+  "bytes": 674826,
+  "sha": "bcabd99d64f8ba9022fbf13f0feecc1a538190916451377de67c5926f9574530"
  },
  "data": {
   "file": "data-31bccbe1330908eb.bin",
