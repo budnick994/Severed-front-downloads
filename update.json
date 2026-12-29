@@ -1,12 +1,12 @@
 {
- "version": "0.12.98",
+ "version": "0.12.99",
  "shell": "45.8.2-1",
- "notes": "- Campaign: push a front line across two countries, area by area, against the computer. Cut areas off and they surrender.\n- Militia: people of the borderland hold towns, and can be won over to fight for you.",
- "page": "54e0f7076f582fdd95fdf44e58cd4dbba9601c4d02b3227b0fac5fb64b0c0c43",
+ "notes": "- \"Check for updates\" in the menu: see at once whether you have the newest version, without closing the game.",
+ "page": "a5486e4cd7c8ce236d33f66cd11a8cfd6d664875a1ebda465bfbf3bbb4cfcfe5",
  "game": {
-  "file": "game-0.12.98.bin",
-  "bytes": 730896,
-  "sha": "ac9645764aa1c542eb42101c77a094031fa84f7f8d82bbcdc1e7db5953e1f8fa"
+  "file": "game-0.12.99.bin",
+  "bytes": 731526,
+  "sha": "11e130c42ae21fd0f0614f0a8d55a8d525e8bde93c69a40978ad8d1f9bd8605c"
  },
  "data": {
   "file": "data-836fac1dbfaced31.bin",
