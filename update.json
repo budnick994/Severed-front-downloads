@@ -1,17 +1,17 @@
 {
- "version": "0.12.103",
+ "version": "0.12.104",
  "shell": "45.8.2-1",
- "notes": "- Two new campaigns: the red desert and the green coast, each in its own country with its own towns, plants and weather.\n- Three enemy commanders who fight differently: the Wall digs in and strikes back, the Fox raids with fast vehicles, the Ghost comes through the trees.\n- Several campaigns can be under way at once. A campaign you already started carries on.\n- Tank and carrier tracks roll with the ground.",
- "page": "49a0b9b0fac07d799e8103616cbe525ff8c599b0b062de2d0706cc36229a9cad",
+ "notes": "- Rebuilt base buildings: the headquarters, forward base, barracks and war factory have much more detail, and so do their ruins.",
+ "page": "e64ce1b210676523f2945f75a2f84e2f2b1acd090ce92ce68a96331a339cdaaa",
  "game": {
-  "file": "game-0.12.103.bin",
-  "bytes": 753319,
-  "sha": "c1db953b330e831f376c5d75d729ffd45f97369bbdd683de1e1c0021ac7d6120"
+  "file": "game-0.12.104.bin",
+  "bytes": 770732,
+  "sha": "e6c158693fb6141b34904498e7f42a514bae78ac906ea6736d29869331ba49d4"
  },
  "data": {
-  "file": "data-30f8e33bc218ab26.bin",
-  "bytes": 21152423,
-  "sha": "9d252421cbb5055652dfc3b92c0875c95b96bc42311b793c951ebdb6d512d4ad",
-  "key": "30f8e33bc218ab264e06a2d161ca85a8245add79b87ac2a262fa5a771ec544af"
+  "file": "data-ae1912932bbb94fd.bin",
+  "bytes": 18508216,
+  "sha": "22bd2e25fbf9e5327dab3c680b0bbb3a9ce7de912aee086782fa229870d7b745",
+  "key": "ae1912932bbb94fd3d41ee332aac3b535aada64072310ba821101eb4b368a3e9"
  }
 }
