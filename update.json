@@ -1,12 +1,12 @@
 {
- "version": "0.12.80",
+ "version": "0.12.83",
  "shell": "45.8.2-1",
- "notes": "- The battle no longer pauses for a moment when a unit is sent to a place nobody can reach.",
- "page": "30622c305d7411596635a31d2709f2ebbe9b134667d61460b9bc48ff34c68e0a",
+ "notes": "- Online lobby: choose sides, map and match settings together, then press Ready\n- After an online battle you can go back to the lobby\n- New unit: MG team, a machine gunner and an ammo carrier",
+ "page": "f5b4788eeadf0371fa6cbf80fc9362236a9cd50dc0905064a66656ac3ce4fd5c",
  "game": {
-  "file": "game-0.12.80.bin",
-  "bytes": 680201,
-  "sha": "010ee7eba8adbacaa8e2765708f5dddcf46642ace907a51bdee1273dc00a4a21"
+  "file": "game-0.12.83.bin",
+  "bytes": 686603,
+  "sha": "66f0cac76b38588c34748b20400cb693bc65c9dd69ec212fb3a35efb1f426772"
  },
  "data": {
   "file": "data-31bccbe1330908eb.bin",
