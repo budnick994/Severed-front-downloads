@@ -1,12 +1,12 @@
 {
- "version": "0.12.76",
+ "version": "0.12.79",
  "shell": "45.8.2-1",
- "notes": "- Foggy weather is a step lighter, so units and houses show better from high up",
- "page": "4c40d2f33edd2e7d7be5830b8126baa92f0cf3ec34b10e039ec7abf54c38ac77",
+ "notes": "- No more black flashes when the game adjusts its sharpness\n- A list of all your units\n- Tickets drain at a pace that fits the match length",
+ "page": "926cb554e32824a8e44ff676033fb1fe88b53a93ce0d966f96bcee136536edee",
  "game": {
-  "file": "game-0.12.76.bin",
-  "bytes": 678017,
-  "sha": "e3b6340ef7ee75ccae6e86d8fc9687863086b3e5794f5aa89bcc618d4f8090d2"
+  "file": "game-0.12.79.bin",
+  "bytes": 680028,
+  "sha": "7fcde26cbe57a25cf712ef33cd756cd5b14db2289bd74c79162d61e56231187a"
  },
  "data": {
   "file": "data-31bccbe1330908eb.bin",
