@@ -1,0 +1,17 @@
+{
+ "version": "0.12.65",
+ "shell": "45.8.2-1",
+ "notes": "- The game can now update itself from the main menu.",
+ "page": "107a60c771c1fb6ee3be33beae669c6a1df4f3fdadd3d6576957cb23bbdd7987",
+ "game": {
+  "file": "game-0.12.65.bin",
+  "bytes": 670975,
+  "sha": "b89b3a89999c09bfa54262f8b8a2d99f01c56ac04997e2f672a193069fefe2a2"
+ },
+ "data": {
+  "file": "data-31bccbe1330908eb.bin",
+  "bytes": 18987353,
+  "sha": "f2490db51ecee6c515b66342e8c018159437b33a6d40902077dea4890861e81c",
+  "key": "31bccbe1330908eb2fb0af036e40bf7a62df5fd4047fcddc2b5c35992c3fd2f4"
+ }
+}
