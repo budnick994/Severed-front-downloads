@@ -1,12 +1,12 @@
 {
- "version": "0.12.71",
+ "version": "0.12.72",
  "shell": "45.8.2-1",
- "notes": "- Online play: when your networks do not allow a direct connection, the game now goes through a relay by itself.\n- A fast move order, clearer build zones and smaller base buildings.\n- Men hold a corner calmly instead of leaning in and out.\n- Crops in rows, tractor tracks and wildflowers on the fields.",
- "page": "6c966ce632afbc93c2611ca766f73aa6333743bb8e5d1faea76617d99a86a195",
+ "notes": "- Online play: joining with a game code works now. In earlier versions the two games never got each other's details.",
+ "page": "324de24f9bdd11bc28fec6af4f186898fa84eca594bc1f1b3e17d5f11f017867",
  "game": {
-  "file": "game-0.12.71.bin",
-  "bytes": 674826,
-  "sha": "bcabd99d64f8ba9022fbf13f0feecc1a538190916451377de67c5926f9574530"
+  "file": "game-0.12.72.bin",
+  "bytes": 675069,
+  "sha": "2f94d6ae817b51b1da068cc1afbabce91e54db7ed267766fc4bfbbabf3df34f6"
  },
  "data": {
   "file": "data-31bccbe1330908eb.bin",
