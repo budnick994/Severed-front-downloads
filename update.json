@@ -1,12 +1,12 @@
 {
- "version": "0.12.83",
+ "version": "0.12.95",
  "shell": "45.8.2-1",
- "notes": "- Online lobby: choose sides, map and match settings together, then press Ready\n- After an online battle you can go back to the lobby\n- New unit: MG team, a machine gunner and an ammo carrier",
- "page": "f5b4788eeadf0371fa6cbf80fc9362236a9cd50dc0905064a66656ac3ce4fd5c",
+ "notes": "- Online lobby: three match effects you can switch on, supply drops, a hot sector and secret goals\n- Your army: give a leader their own squad, veterans now cost more supply and tickets\n- New units: recon team, armored personnel carrier and ammo buggy\n- New Train and Build menu, in groups\n- Any infantry squad can dig trenches and lay sandbags",
+ "page": "2d862455b3f62a5d4cca08833a7376acebf4180a5ff06af05085c82cf5145b76",
  "game": {
-  "file": "game-0.12.83.bin",
-  "bytes": 686603,
-  "sha": "66f0cac76b38588c34748b20400cb693bc65c9dd69ec212fb3a35efb1f426772"
+  "file": "game-0.12.95.bin",
+  "bytes": 708703,
+  "sha": "a514a0a3041fbf69c7c67f65a1b2fae92c5b05d5d63c894704883cd702964569"
  },
  "data": {
   "file": "data-31bccbe1330908eb.bin",
