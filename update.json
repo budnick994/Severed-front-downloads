@@ -1,12 +1,12 @@
 {
- "version": "0.12.72",
+ "version": "0.12.73",
  "shell": "45.8.2-1",
- "notes": "- Online play: joining with a game code works now. In earlier versions the two games never got each other's details.",
- "page": "324de24f9bdd11bc28fec6af4f186898fa84eca594bc1f1b3e17d5f11f017867",
+ "notes": "- The graphics card works less: the frame rate stops at 120 unless you change it in Options, and menus and pauses need less\n- The frame rate limit now works on every screen\n- Smooth edges cost less on sharp screens",
+ "page": "accdb6031c24e586fe524ef931833156e8a068224eebd55b0d11581e6e414794",
  "game": {
-  "file": "game-0.12.72.bin",
-  "bytes": 675069,
-  "sha": "2f94d6ae817b51b1da068cc1afbabce91e54db7ed267766fc4bfbbabf3df34f6"
+  "file": "game-0.12.73.bin",
+  "bytes": 675216,
+  "sha": "7040c254d4861445543b019a6734988bec4fda6f6f98c9aa2ca40a089ccc0e2f"
  },
  "data": {
   "file": "data-31bccbe1330908eb.bin",
