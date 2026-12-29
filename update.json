@@ -1,12 +1,12 @@
 {
- "version": "0.12.95",
+ "version": "0.12.96",
  "shell": "45.8.2-1",
- "notes": "- Online lobby: three match effects you can switch on, supply drops, a hot sector and secret goals\n- Your army: give a leader their own squad, veterans now cost more supply and tickets\n- New units: recon team, armored personnel carrier and ammo buggy\n- New Train and Build menu, in groups\n- Any infantry squad can dig trenches and lay sandbags",
- "page": "2d862455b3f62a5d4cca08833a7376acebf4180a5ff06af05085c82cf5145b76",
+ "notes": "- Online lobby: you can both bring your saved armies, with your leaders' own squads\n- Going back to an online battle that is already over now shows its result",
+ "page": "9dc4f2d8008713aa85ad4717c73592e291c33d19364d222ac12143aecbbb9768",
  "game": {
-  "file": "game-0.12.95.bin",
-  "bytes": 708703,
-  "sha": "a514a0a3041fbf69c7c67f65a1b2fae92c5b05d5d63c894704883cd702964569"
+  "file": "game-0.12.96.bin",
+  "bytes": 709501,
+  "sha": "39534b3d041ee56c725a64db98aafe3c89f4beff2497a97cbb3036c359ae00f0"
  },
  "data": {
   "file": "data-31bccbe1330908eb.bin",
