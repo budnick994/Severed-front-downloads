@@ -1,17 +1,17 @@
 {
- "version": "0.12.99",
+ "version": "0.12.100",
  "shell": "45.8.2-1",
- "notes": "- \"Check for updates\" in the menu: see at once whether you have the newest version, without closing the game.",
- "page": "a5486e4cd7c8ce236d33f66cd11a8cfd6d664875a1ebda465bfbf3bbb4cfcfe5",
+ "notes": "- A new main menu: the front line of your campaign is the background, and Campaign, Skirmish, Play a friend and My army each have their own page.\n- The page for setting up a battle shows a picture of the map before you start.",
+ "page": "c7441224c80ba8c3a55b427f7e693365d90486eb762d607d2c313f6af0b3d4e3",
  "game": {
-  "file": "game-0.12.99.bin",
-  "bytes": 731526,
-  "sha": "11e130c42ae21fd0f0614f0a8d55a8d525e8bde93c69a40978ad8d1f9bd8605c"
+  "file": "game-0.12.100.bin",
+  "bytes": 734812,
+  "sha": "2d9cbbe587ae850a50aae52122186d770c9a2bdadabd3e487d82e2854a7ac95d"
  },
  "data": {
-  "file": "data-836fac1dbfaced31.bin",
-  "bytes": 21163971,
-  "sha": "31b298526d86d1ce967014a95fdd03d46b26aa38b25d82238a1943a32c4fb5d5",
-  "key": "836fac1dbfaced312c23a459727b8521fcbdb48d22380d9345f78fd7835136f5"
+  "file": "data-c726aaa8b9ecc852.bin",
+  "bytes": 21214369,
+  "sha": "30ea1695037a40f2c9cdf67919d304401607676ee4e713bff2a0b64d747a7662",
+  "key": "c726aaa8b9ecc852e775ecb642fe86c353d5d8ac83ffc5ca4acfd672ab1ac53f"
  }
 }
