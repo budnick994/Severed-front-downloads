@@ -1,17 +1,17 @@
 {
- "version": "0.12.104",
+ "version": "0.12.113",
  "shell": "45.8.2-1",
- "notes": "- Rebuilt base buildings: the headquarters, forward base, barracks and war factory have much more detail, and so do their ruins.",
- "page": "e64ce1b210676523f2945f75a2f84e2f2b1acd090ce92ce68a96331a339cdaaa",
+ "notes": "- Campaign: you and the enemy commander now pick your moves at the same time, then you fight both battles. Campaigns you have already started carry on.\n- Squads can defend flat roofs.\n- New sandbags, barbed wire and rubble, made from scans of real ones.\n- Shadows are there from the first moment of every battle.\n- The game now counts how many people are playing, with a random number and no names. You can turn it off in Options, Interface.",
+ "page": "e9a689a43bff7101abbb3e29aef75b89d8fca5b0af394c6f179886130432184a",
  "game": {
-  "file": "game-0.12.104.bin",
-  "bytes": 770732,
-  "sha": "e6c158693fb6141b34904498e7f42a514bae78ac906ea6736d29869331ba49d4"
+  "file": "game-0.12.113.bin",
+  "bytes": 778216,
+  "sha": "d6f415c5c1c79d25f744448682717256fc9b2768509f380054775576aeee83f7"
  },
  "data": {
-  "file": "data-ae1912932bbb94fd.bin",
-  "bytes": 18508216,
-  "sha": "22bd2e25fbf9e5327dab3c680b0bbb3a9ce7de912aee086782fa229870d7b745",
-  "key": "ae1912932bbb94fd3d41ee332aac3b535aada64072310ba821101eb4b368a3e9"
+  "file": "data-1eb2b4ae5b148f87.bin",
+  "bytes": 20022443,
+  "sha": "c95d301c36a54e8d5c6c869f86b8985eda31417bfd6de4849f61a81c204786e8",
+  "key": "1eb2b4ae5b148f87f46341f088ef0d66cef42557749373ab87eb72e9070922f2"
  }
 }
