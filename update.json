@@ -1,12 +1,12 @@
 {
- "version": "0.12.113",
+ "version": "0.12.115",
  "shell": "45.8.2-1",
- "notes": "- Campaign: you and the enemy commander now pick your moves at the same time, then you fight both battles. Campaigns you have already started carry on.\n- Squads can defend flat roofs.\n- New sandbags, barbed wire and rubble, made from scans of real ones.\n- Shadows are there from the first moment of every battle.\n- The game now counts how many people are playing, with a random number and no names. You can turn it off in Options, Interface.",
- "page": "e9a689a43bff7101abbb3e29aef75b89d8fca5b0af394c6f179886130432184a",
+ "notes": "- MG nest, AT gun and mortar pit show their outline, field of fire and direction again before you place them.\n- The pop-up of a squad under the mouse no longer covers the text while you place something.",
+ "page": "64350c653361b30e093540349710003121849581a1987438fb5e1e7713adea5f",
  "game": {
-  "file": "game-0.12.113.bin",
-  "bytes": 778216,
-  "sha": "d6f415c5c1c79d25f744448682717256fc9b2768509f380054775576aeee83f7"
+  "file": "game-0.12.115.bin",
+  "bytes": 778203,
+  "sha": "d5bd606a807c08fc3cc2cfe2a061373aaf849595f7d306b19b51314e9baaff8f"
  },
  "data": {
   "file": "data-1eb2b4ae5b148f87.bin",
