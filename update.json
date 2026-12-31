@@ -1,17 +1,358 @@
 {
- "version": "0.12.117",
+ "version": "0.13.0",
  "shell": "45.8.2-1",
- "notes": "- Co-op: you and a friend on the same side against the computer, each with your own HQ, supply, units and army. Host a game and choose Together in the lobby.\n- Campaign with a friend: press Invite a friend on the campaign map. They see your map, can suggest where to attack, and fight every battle with you.\n- The lobby shows the whole map again.",
- "page": "2e1bef8e621dc1edb614ec0fd9af7dfb3d4b916249b247bafcc758848ded60eb",
+ "notes": "NEW\n- 17 new guns, and every squad has its own: battle rifles, marksman rifles, short PDWs, shotguns, light machine guns and a heavy sniper rifle, different for each side and for the rebels.\n- Areas of interest on every map: repair a power station, give aid at a clinic, capture a radio tower or a fuel depot. Each helps you for as long as it is yours.\n- The radio tower sends a UAV over the battlefield every five minutes, and the clinic has an ambulance that fetches worn squads.\n- 60 secondary objectives with rewards during the battle, from a free air strike to an airdrop where you pick what's inside.\n- Units page in the main menu: watch every unit fire on a small range, zoom out to see how far it reaches, and read its damage, armor and perks.\n- Battle map after every battle: watch how both sides moved, stage by stage, and where it turned.\n- Chain orders by holding Shift: build, capture, move and hold a building, one after the other.\n- More orders: hold fire, throw a grenade at a spot, capture, suppress, follow, go together, and reverse for vehicles.\n- Smoke order: drag a line and your squads lay a wall of smoke. Mortars join in.\n- Sneak order for infantry: bent low, slow and holding fire until they are found.\n- OPFOR drives two tanks of its own. They fight exactly like the old one.\n- Camouflage on tanks, IFVs, APCs, scout cars, trucks and ammo buggies. It changes with the map, also for snow and desert, and no two vehicles have the same pattern.\n- The militia has its own look: rebels in twelve outfits with a yellow armband, dressed for desert or snow.\n- Civilians. Patients and a nurse wait at the clinic and run inside when shots fall close by, and families flee on foot beside the civilian convoy.\n- Every gun has its own sound, near and far. Bullets snap past, and distant fights rumble.\n- Street lamps and lit windows in night battles.\n- Swap halves when you play together against the computer.\n- A full speed test in Options, Graphics. You can send us the result with one button.\n- Options, Graphics has two new settings: Flying debris, and Smoke and fire at half resolution, which helps slower graphics cards.\n\nBETTER\n- Explosions look like real footage: rolling smoke with fire inside, and dirt and wreckage thrown about.\n- Craters look like torn earth, with ragged edges and lumps lying about. Shells break roads into cracks and plates.\n- The tank, IFV and APC were rebuilt with crisp edges and clean lines. The ambulance, the drone and the civilian cars are new, more detailed models.\n- Weapons, vehicles and soldiers catch the light like steel, polymer, paint and cloth, with fine wear up close.\n- The enemy commander gets smarter with the difficulty instead of richer, and has the same income as you at every level.\n- On Veteran the enemy shells your positions before it attacks and sends its infantry in behind armored vehicles.\n- On Recruit the enemy decides slowly and does not learn from its mistakes. On Recruit and Regular it puts less extra supply into its attacks.\n- Rifle squads no longer beat almost everything. They cost 110 supply, their guns reach less far, and their rockets are weaker and slower.\n- Snipers fire faster, and mortar shells pin soldiers over a wider area.\n- Rebels are slower, much worse with any weapon, and hold fewer towns.\n- Squads that have lost soldiers and are left alone go to the nearest clinic, base or town of yours for replacements, then come back. The Hold order keeps them where they are.\n- Noticing an enemy takes a moment. Near or running soldiers are seen at once, far or crouched ones later. The computer's infantry creeps up before it attacks.\n- AT squads on a normal move stop and shoot at armor in reach.\n- Light AT soldiers, mortar crews, one scout and one engineer per squad carry a PDW.\n- Vehicles give cover to the men close behind them.\n- The scout car costs 80 supply instead of 110.\n- Trenches have plank walls, duckboards, ladders and roofs, and stop short of a road instead of cutting through it.\n- Every kind of weapon has its own muzzle flash, and mortar shells leave a thin trail, so you can see where they come from.\n- The front line and the fog of war run in one smooth curve.\n- The online lobby lies over the map you're about to fight on, seen from above.\n- Far fewer short pauses during battles.\n- Gentler hills on the Village map.\n\nFIXED\n- A squad leader's arm no longer bends backwards after a hand signal.\n- An aid station's medic no longer turns up twice.\n- Shelling an enemy bunker no longer stops the game.",
+ "log": [
+  {
+   "version": "0.13.0",
+   "lines": [
+    [
+     "New",
+     "17 new guns, and every squad has its own: battle rifles, marksman rifles, short PDWs, shotguns, light machine guns and a heavy sniper rifle, different for each side and for the rebels."
+    ],
+    [
+     "New",
+     "Areas of interest on every map: repair a power station, give aid at a clinic, capture a radio tower or a fuel depot. Each helps you for as long as it is yours."
+    ],
+    [
+     "New",
+     "The radio tower sends a UAV over the battlefield every five minutes, and the clinic has an ambulance that fetches worn squads."
+    ],
+    [
+     "New",
+     "60 secondary objectives with rewards during the battle, from a free air strike to an airdrop where you pick what's inside."
+    ],
+    [
+     "New",
+     "Units page in the main menu: watch every unit fire on a small range, zoom out to see how far it reaches, and read its damage, armor and perks."
+    ],
+    [
+     "New",
+     "Battle map after every battle: watch how both sides moved, stage by stage, and where it turned."
+    ],
+    [
+     "New",
+     "Chain orders by holding Shift: build, capture, move and hold a building, one after the other."
+    ],
+    [
+     "New",
+     "More orders: hold fire, throw a grenade at a spot, capture, suppress, follow, go together, and reverse for vehicles."
+    ],
+    [
+     "New",
+     "Smoke order: drag a line and your squads lay a wall of smoke. Mortars join in."
+    ],
+    [
+     "New",
+     "Sneak order for infantry: bent low, slow and holding fire until they are found."
+    ],
+    [
+     "New",
+     "OPFOR drives two tanks of its own. They fight exactly like the old one."
+    ],
+    [
+     "New",
+     "Camouflage on tanks, IFVs, APCs, scout cars, trucks and ammo buggies. It changes with the map, also for snow and desert, and no two vehicles have the same pattern."
+    ],
+    [
+     "New",
+     "The militia has its own look: rebels in twelve outfits with a yellow armband, dressed for desert or snow."
+    ],
+    [
+     "New",
+     "Civilians. Patients and a nurse wait at the clinic and run inside when shots fall close by, and families flee on foot beside the civilian convoy."
+    ],
+    [
+     "New",
+     "Every gun has its own sound, near and far. Bullets snap past, and distant fights rumble."
+    ],
+    [
+     "New",
+     "Street lamps and lit windows in night battles."
+    ],
+    [
+     "New",
+     "Swap halves when you play together against the computer."
+    ],
+    [
+     "New",
+     "A full speed test in Options, Graphics. You can send us the result with one button."
+    ],
+    [
+     "New",
+     "Options, Graphics has two new settings: Flying debris, and Smoke and fire at half resolution, which helps slower graphics cards."
+    ],
+    [
+     "Better",
+     "Explosions look like real footage: rolling smoke with fire inside, and dirt and wreckage thrown about."
+    ],
+    [
+     "Better",
+     "Craters look like torn earth, with ragged edges and lumps lying about. Shells break roads into cracks and plates."
+    ],
+    [
+     "Better",
+     "The tank, IFV and APC were rebuilt with crisp edges and clean lines. The ambulance, the drone and the civilian cars are new, more detailed models."
+    ],
+    [
+     "Better",
+     "Weapons, vehicles and soldiers catch the light like steel, polymer, paint and cloth, with fine wear up close."
+    ],
+    [
+     "Better",
+     "The enemy commander gets smarter with the difficulty instead of richer, and has the same income as you at every level."
+    ],
+    [
+     "Better",
+     "On Veteran the enemy shells your positions before it attacks and sends its infantry in behind armored vehicles."
+    ],
+    [
+     "Better",
+     "On Recruit the enemy decides slowly and does not learn from its mistakes. On Recruit and Regular it puts less extra supply into its attacks."
+    ],
+    [
+     "Better",
+     "Rifle squads no longer beat almost everything. They cost 110 supply, their guns reach less far, and their rockets are weaker and slower."
+    ],
+    [
+     "Better",
+     "Snipers fire faster, and mortar shells pin soldiers over a wider area."
+    ],
+    [
+     "Better",
+     "Rebels are slower, much worse with any weapon, and hold fewer towns."
+    ],
+    [
+     "Better",
+     "Squads that have lost soldiers and are left alone go to the nearest clinic, base or town of yours for replacements, then come back. The Hold order keeps them where they are."
+    ],
+    [
+     "Better",
+     "Noticing an enemy takes a moment. Near or running soldiers are seen at once, far or crouched ones later. The computer's infantry creeps up before it attacks."
+    ],
+    [
+     "Better",
+     "AT squads on a normal move stop and shoot at armor in reach."
+    ],
+    [
+     "Better",
+     "Light AT soldiers, mortar crews, one scout and one engineer per squad carry a PDW."
+    ],
+    [
+     "Better",
+     "Vehicles give cover to the men close behind them."
+    ],
+    [
+     "Better",
+     "The scout car costs 80 supply instead of 110."
+    ],
+    [
+     "Better",
+     "Trenches have plank walls, duckboards, ladders and roofs, and stop short of a road instead of cutting through it."
+    ],
+    [
+     "Better",
+     "Every kind of weapon has its own muzzle flash, and mortar shells leave a thin trail, so you can see where they come from."
+    ],
+    [
+     "Better",
+     "The front line and the fog of war run in one smooth curve."
+    ],
+    [
+     "Better",
+     "The online lobby lies over the map you're about to fight on, seen from above."
+    ],
+    [
+     "Better",
+     "Far fewer short pauses during battles."
+    ],
+    [
+     "Better",
+     "Gentler hills on the Village map."
+    ],
+    [
+     "Fixed",
+     "A squad leader's arm no longer bends backwards after a hand signal."
+    ],
+    [
+     "Fixed",
+     "An aid station's medic no longer turns up twice."
+    ],
+    [
+     "Fixed",
+     "Shelling an enemy bunker no longer stops the game."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.117",
+   "lines": [
+    [
+     "New",
+     "Co-op: you and a friend on the same side against the computer, each with your own HQ, supply, units and army. Host a game and choose Together in the lobby."
+    ],
+    [
+     "New",
+     "Campaign with a friend: press Invite a friend on the campaign map. They see your map, can suggest where to attack, and fight every battle with you."
+    ],
+    [
+     "Fixed",
+     "The lobby shows the whole map again."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.115",
+   "lines": [
+    [
+     "Fixed",
+     "MG nest, AT gun and mortar pit show their outline, field of fire and direction again before you place them."
+    ],
+    [
+     "Fixed",
+     "The pop-up of a squad under the mouse no longer covers the text while you place something."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.113",
+   "lines": [
+    [
+     "New",
+     "Campaign: you and the enemy commander now pick your moves at the same time, then you fight both battles. Campaigns you have already started carry on."
+    ],
+    [
+     "New",
+     "Squads can defend flat roofs."
+    ],
+    [
+     "New",
+     "The game now counts how many people are playing, with a random number and no names. You can turn it off in Options, Interface."
+    ],
+    [
+     "Better",
+     "New sandbags, barbed wire and rubble, made from scans of real ones."
+    ],
+    [
+     "Fixed",
+     "Shadows are there from the first moment of every battle."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.104",
+   "lines": [
+    [
+     "Better",
+     "Rebuilt base buildings: the headquarters, forward base, barracks and war factory have much more detail, and so do their ruins."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.103",
+   "lines": [
+    [
+     "New",
+     "Two campaigns: the red desert and the green coast, each in its own country with its own towns, plants and weather."
+    ],
+    [
+     "New",
+     "Three enemy commanders who fight differently: the Wall digs in and strikes back, the Fox raids with fast vehicles, the Ghost comes through the trees."
+    ],
+    [
+     "Better",
+     "Several campaigns can be under way at once. A campaign you already started carries on."
+    ],
+    [
+     "Better",
+     "Tank and carrier tracks roll with the ground."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.100",
+   "lines": [
+    [
+     "New",
+     "A new main menu: the front line of your campaign is the background, and Campaign, Skirmish, Play a friend and My army each have their own page."
+    ],
+    [
+     "Better",
+     "The page for setting up a battle shows a picture of the map before you start."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.99",
+   "lines": [
+    [
+     "New",
+     "\"Check for updates\" in the menu: see at once whether you have the newest version, without closing the game."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.98",
+   "lines": [
+    [
+     "New",
+     "Campaign: push a front line across two countries, area by area, against the computer. Cut areas off and they surrender."
+    ],
+    [
+     "New",
+     "Militia: people of the borderland hold towns, and can be won over to fight for you."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.96",
+   "lines": [
+    [
+     "New",
+     "Online lobby: you can both bring your saved armies, with your leaders' own squads"
+    ],
+    [
+     "Fixed",
+     "Going back to an online battle that is already over now shows its result"
+    ]
+   ]
+  },
+  {
+   "version": "0.12.95",
+   "lines": [
+    [
+     "New",
+     "Online lobby: three match effects you can switch on, supply drops, a hot sector and secret goals"
+    ],
+    [
+     "New",
+     "Your army: give a leader their own squad. Veterans now cost more supply and tickets"
+    ],
+    [
+     "New",
+     "Units: recon team, armored personnel carrier and ammo buggy"
+    ],
+    [
+     "New",
+     "Train and Build menu, in groups"
+    ],
+    [
+     "New",
+     "Any infantry squad can dig trenches and lay sandbags"
+    ]
+   ]
+  }
+ ],
+ "page": "16fa836a8b753fa388cec59aea3b06358542c812bf6c492379e279c32fc4a84b",
  "game": {
-  "file": "game-0.12.117.bin",
-  "bytes": 783022,
-  "sha": "e55ff871bcdcbca2a69e0d639a7e5c857fad9e03885b1f2eb6fbc477ac1dd8f1"
+  "file": "game-0.13.0.bin",
+  "bytes": 939843,
+  "sha": "e12358bea32ce35b6e46c6e7065b8a0580a5a13249fd807591f5c9ca27d2b563"
  },
  "data": {
-  "file": "data-1eb2b4ae5b148f87.bin",
-  "bytes": 20022443,
-  "sha": "c95d301c36a54e8d5c6c869f86b8985eda31417bfd6de4849f61a81c204786e8",
-  "key": "1eb2b4ae5b148f87f46341f088ef0d66cef42557749373ab87eb72e9070922f2"
+  "file": "data-3049e82d700354f4.bin",
+  "bytes": 88437115,
+  "sha": "a63a162d239e13bee4ecc5576ee8c2748f31f3fcb76d6537f0606eab0767e0e9",
+  "key": "3049e82d700354f4864fa77f51fb70ad87e6c670a145e7996aaeeca8928d4450"
  }
 }
