@@ -1,8 +1,21 @@
 {
- "version": "0.13.0",
+ "version": "0.13.1",
  "shell": "45.8.2-1",
- "notes": "NEW\n- 17 new guns, and every squad has its own: battle rifles, marksman rifles, short PDWs, shotguns, light machine guns and a heavy sniper rifle, different for each side and for the rebels.\n- Areas of interest on every map: repair a power station, give aid at a clinic, capture a radio tower or a fuel depot. Each helps you for as long as it is yours.\n- The radio tower sends a UAV over the battlefield every five minutes, and the clinic has an ambulance that fetches worn squads.\n- 60 secondary objectives with rewards during the battle, from a free air strike to an airdrop where you pick what's inside.\n- Units page in the main menu: watch every unit fire on a small range, zoom out to see how far it reaches, and read its damage, armor and perks.\n- Battle map after every battle: watch how both sides moved, stage by stage, and where it turned.\n- Chain orders by holding Shift: build, capture, move and hold a building, one after the other.\n- More orders: hold fire, throw a grenade at a spot, capture, suppress, follow, go together, and reverse for vehicles.\n- Smoke order: drag a line and your squads lay a wall of smoke. Mortars join in.\n- Sneak order for infantry: bent low, slow and holding fire until they are found.\n- OPFOR drives two tanks of its own. They fight exactly like the old one.\n- Camouflage on tanks, IFVs, APCs, scout cars, trucks and ammo buggies. It changes with the map, also for snow and desert, and no two vehicles have the same pattern.\n- The militia has its own look: rebels in twelve outfits with a yellow armband, dressed for desert or snow.\n- Civilians. Patients and a nurse wait at the clinic and run inside when shots fall close by, and families flee on foot beside the civilian convoy.\n- Every gun has its own sound, near and far. Bullets snap past, and distant fights rumble.\n- Street lamps and lit windows in night battles.\n- Swap halves when you play together against the computer.\n- A full speed test in Options, Graphics. You can send us the result with one button.\n- Options, Graphics has two new settings: Flying debris, and Smoke and fire at half resolution, which helps slower graphics cards.\n\nBETTER\n- Explosions look like real footage: rolling smoke with fire inside, and dirt and wreckage thrown about.\n- Craters look like torn earth, with ragged edges and lumps lying about. Shells break roads into cracks and plates.\n- The tank, IFV and APC were rebuilt with crisp edges and clean lines. The ambulance, the drone and the civilian cars are new, more detailed models.\n- Weapons, vehicles and soldiers catch the light like steel, polymer, paint and cloth, with fine wear up close.\n- The enemy commander gets smarter with the difficulty instead of richer, and has the same income as you at every level.\n- On Veteran the enemy shells your positions before it attacks and sends its infantry in behind armored vehicles.\n- On Recruit the enemy decides slowly and does not learn from its mistakes. On Recruit and Regular it puts less extra supply into its attacks.\n- Rifle squads no longer beat almost everything. They cost 110 supply, their guns reach less far, and their rockets are weaker and slower.\n- Snipers fire faster, and mortar shells pin soldiers over a wider area.\n- Rebels are slower, much worse with any weapon, and hold fewer towns.\n- Squads that have lost soldiers and are left alone go to the nearest clinic, base or town of yours for replacements, then come back. The Hold order keeps them where they are.\n- Noticing an enemy takes a moment. Near or running soldiers are seen at once, far or crouched ones later. The computer's infantry creeps up before it attacks.\n- AT squads on a normal move stop and shoot at armor in reach.\n- Light AT soldiers, mortar crews, one scout and one engineer per squad carry a PDW.\n- Vehicles give cover to the men close behind them.\n- The scout car costs 80 supply instead of 110.\n- Trenches have plank walls, duckboards, ladders and roofs, and stop short of a road instead of cutting through it.\n- Every kind of weapon has its own muzzle flash, and mortar shells leave a thin trail, so you can see where they come from.\n- The front line and the fog of war run in one smooth curve.\n- The online lobby lies over the map you're about to fight on, seen from above.\n- Far fewer short pauses during battles.\n- Gentler hills on the Village map.\n\nFIXED\n- A squad leader's arm no longer bends backwards after a hand signal.\n- An aid station's medic no longer turns up twice.\n- Shelling an enemy bunker no longer stops the game.",
+ "notes": "BETTER\n- If a connection to a friend gets stuck, the game says so and offers to start again with a new code.\n\nFIXED\n- Joining a friend could stop at “Your friend is not here yet” although both games were connected.",
  "log": [
+  {
+   "version": "0.13.1",
+   "lines": [
+    [
+     "Better",
+     "If a connection to a friend gets stuck, the game says so and offers to start again with a new code."
+    ],
+    [
+     "Fixed",
+     "Joining a friend could stop at “Your friend is not here yet” although both games were connected."
+    ]
+   ]
+  },
   {
    "version": "0.13.0",
    "lines": [
@@ -343,11 +356,11 @@
    ]
   }
  ],
- "page": "16fa836a8b753fa388cec59aea3b06358542c812bf6c492379e279c32fc4a84b",
+ "page": "dda4f4c3f1b0e91025620efe85b280a766391480352ea1c56b596717c8779733",
  "game": {
-  "file": "game-0.13.0.bin",
-  "bytes": 939843,
-  "sha": "e12358bea32ce35b6e46c6e7065b8a0580a5a13249fd807591f5c9ca27d2b563"
+  "file": "game-0.13.1.bin",
+  "bytes": 939762,
+  "sha": "91b958ef361555a20b4c80a5884f6b259d734899072e9984cc730a78fc1c8998"
  },
  "data": {
   "file": "data-3049e82d700354f4.bin",
