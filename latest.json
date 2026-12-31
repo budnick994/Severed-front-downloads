@@ -1,8 +1,249 @@
 {
- "version": "0.14.1",
+ "version": "0.15.0",
  "shell": "45.8.2-1",
- "notes": "BETTER\n- Enemy rifles and the machine guns of both sides have new, punchier shots up close. Your machine guns also sound better from far away, with a deep thump instead of a blur.\n- Buildings can no longer be placed on roads, so supply trucks always have a way through. This goes for the computer too.\n- Recruit is easier: the enemy rarely attacks there and sends no help when you attack one of its places. Its income is the same as yours, as on every difficulty.\n- No more bird sounds on any map, including the gull-like call heard when zoomed far out.\n\nFIXED\n- Two trucks that met in a narrow gap blocked each other. Now one turns back and drives round.\n- After a battle with or against a friend you can now choose which survivors join your army and who leads, as after a battle alone. It also counts for your rank.",
+ "notes": "NEW\n- The game opens with a short story told in pictures, then its title. Any key skips it, and after the first time only the title is shown.\n- Every battle loads behind a full-screen picture of the land you are about to fight in, with the name of the place and a tip. Alone or online, skirmish or campaign.\n- Online matches for up to six players, from 1v1 to 3v3. All friends join with the same code or by invitation. Every slot in the lobby is a player, a computer or empty, so one player can take on two.\n- Get together with a friend straight from the main menu, then choose skirmish or campaign. Up to three friends can fight a campaign together.\n- Support in skirmishes and online battles. Everybody picks up to three before the battle: strafing run, air strike, creeping barrage, guided missile or relief drop.\n- Call your support with F1, F2 and F3. Drag to set the direction. Each use costs supply, then takes a while to be ready again.\n- Rivers on random maps and in twelve campaign areas. Only bridges and shallow fords lead across, and the main bridge is a control point. Choose it under Landscape.\n- Bridges can be brought down, with everyone on them. Shell them with tanks, bomb them, or send engineers with a charge. Engineers can rebuild them for supply.\n- Maps by the sea, with beaches, cliffs and a harbor town that is a control point. Choose Sea under Landscape. The fifteen coastal areas of the campaigns now lie by the sea.\n- Weapon caches lie hidden on the battlefield. When word of one gets out, send infantry to search the circle; a squad that stays beside it opens it.\n- 18 rare guns to find, each a little better in one thing and in twelve finishes. They go to your armory, win or lose. Choose who carries them under My army, Found weapons.\n- Militia guard about half of the weapon caches. Beat them and you choose one of two guns.\n- When somebody with a found gun falls, it lies on the ground. Pick it up before the enemy does. If they take it, kill its carrier to win it back before the battle ends, or it is lost.\n- Weapons for one use lie on the battlefield for any infantry squad: an AT launcher, a bunker buster, an AT mine and a recon drone. Right-click one to pick it up, then use it with = or its button.\n- Dress the soldiers of your army: helmets and hats, face covers, camouflage, packs and sleeves, for one soldier, a squad or everybody. Most of it is unlocked by what you do in battles.\n- Both armies have soldiers of two different builds, with real faces, helmets, caps, boonie hats and berets. Snipers on both sides wear a ghillie suit.\n- Win a campaign, and people of your army who fought in half its battles wear its patch, or its symbol on their vehicle: bronze for Recruit, white for Regular, gold for Veteran.\n- Soldiers wear their rank as chevrons on the right sleeve, and get one more when they are promoted in battle.\n- Infantry has limited ammunition now. A squad shares its bullets and rockets, and refills at the HQ, a forward base, ammo crates or an ammo buggy. Left alone, an empty squad fetches more by itself.\n- Point a move order at a stone wall or sandbags and the squad lines up behind it, also round corners. Hold the button to see every place, drag to choose the side.\n- Point at a trench and as many as fit climb in. The others take cover close by, or kneel or lie down beside it.\n- An after-action report follows every battle: did you win and why, the decisive moment, the statistics of both sides, and what every one of your squads and vehicles did.\n- Battle replay in three ways: highlights in under a minute, the full battle, or going through the events yourself.\n- Every campaign writes a war diary: a short report for each day, with a real photo from your battles, your best and fallen soldiers, and how the war stands.\n- Each campaign tells you why the war is fought and opens with an intelligence file on the enemy commander, with photos.\n- Music in the main menu, the campaign and the lobby, and in battles, where it gets more intense in heavy fights. Options, Audio has a slider for each kind that goes down to off.\n- Your soldiers shout what is happening to them: contact left, reloading, grenade, man down. Zoom in to hear them. Options, Audio has a slider for voices.\n- You hear jets pass overhead, the shells of a barrage howl in just before they burst, and now and then guns from beyond the edge of the map.\n- Supply trucks show their load, taken off pallet by pallet, and you can see the soldiers sitting in a troop truck through its open back.\n- The campaign shows how much supply you start each battle with, and explains what supply does.\n- The full speed test also measures a zoomed-in fight, with shells and with smoke.\n\nBETTER\n- Squads follow your orders at once. Nobody turns back for a wounded man any more, but whoever is already treating one finishes first. Medics and nearby squads look after the wounded.\n- Only real woods hide units now. A few trees, a lone tree or a bush no longer do.\n- A green highlight on the ground shows which cover the mouse snaps to. Where a wall meets a trench, the squad uses both.\n- When you hold the mouse button on a move order, you see a ghost of each vehicle right where it will stand, turning with your mouse. The long arrow is gone.\n- Forward bases, buildings and guns can be placed on much steeper ground. Engineers level the site.\n- The forward base, barracks and war factory are rebuilt about 30% shorter and narrower, so they fit into tighter places. They cost the same and are as tough as before.\n- Barracks and war factories have a look of their own for each side: tents and canvas for BLUFOR, timber for OPFOR, dug into the earth for OPFOR in the jungle. All are equally strong.\n- Battles sound bigger and wider. Shots echo off houses in towns, ring out over open land, sound duller in the woods and fade out smoothly.\n- Big blasts push everything else back for a moment, shake deep down and rain earth. One right beside the camera deafens you briefly.\n- Rifles, machine guns, sniper and marksman rifles, tank guns and autocannons sound new, near and far away. Three more rifles and the enemy Karusel have a shot of their own.\n- Steadier frame rate in busy battles. Collapsing houses, new soldiers and squads dashing for cover no longer hold up the picture.\n- Zooming in on smoke, shell bursts and shot-up houses costs the graphics card less, and the game needs much less memory.\n- Every unit has a new icon that shows what it is, on larger badges in battle, in the unit list and in the Train menu.\n- When you and a friend fight two enemy commanders, they now work together: they attack at the same time, join forces on one target, and send squads when the other is in trouble.\n- While your UAV is overhead, the fog lifts along the path it flies, on the map and on the small map, so you can see what it shows.\n- The three campaigns start differently. The divided country is even, in the red desert you start far behind, on the green coast ahead but among people who trust the enemy.\n- The campaign map shows your land in blue and the enemy's in red, with a key for the colors and borders. A campaign now counts days instead of rounds.\n- The river on the Valley map has a real bridge, a current and clean banks, and mirrors what stands beside it. Options, Graphics has a setting for the reflections.\n- The scout car and the trucks are new, much more detailed vehicles. Troop trucks have a canvas cover, so you can tell them from supply trucks. The enemy officer drives a new pickup.\n- The tanks of both sides have a longer hull and seven wheels on each side, and no longer look short beside the infantry fighting vehicle.\n- The aid station is a real field hospital tent now, with stretchers inside, generators, sandbags and green crosses that show from above. It takes a little more ground.\n- The bunker, the supply dump, ammo crates, supply pallets, tank traps, desert palms and the sandbags round gun positions are all new and look real up close.\n- The friends list tells you when you type a friend code where your own name belongs.\n\nFIXED\n- On larger maps trucks and vehicles sometimes stopped a few metres short of a village.\n- With a frame rate limit on a G-Sync or FreeSync screen, the game could slow down for a few seconds at a time.\n- The old village headquarters no longer shows for a moment while the game loads.\n- AT guns and mortars wear the camouflage of their side and map, like tanks do.\n- The battle map after a co-op battle labels all four headquarters.",
  "log": [
+  {
+   "version": "0.15.0",
+   "lines": [
+    [
+     "New",
+     "The game opens with a short story told in pictures, then its title. Any key skips it, and after the first time only the title is shown."
+    ],
+    [
+     "New",
+     "Every battle loads behind a full-screen picture of the land you are about to fight in, with the name of the place and a tip. Alone or online, skirmish or campaign."
+    ],
+    [
+     "New",
+     "Online matches for up to six players, from 1v1 to 3v3. All friends join with the same code or by invitation. Every slot in the lobby is a player, a computer or empty, so one player can take on two."
+    ],
+    [
+     "New",
+     "Get together with a friend straight from the main menu, then choose skirmish or campaign. Up to three friends can fight a campaign together."
+    ],
+    [
+     "New",
+     "Support in skirmishes and online battles. Everybody picks up to three before the battle: strafing run, air strike, creeping barrage, guided missile or relief drop."
+    ],
+    [
+     "New",
+     "Call your support with F1, F2 and F3. Drag to set the direction. Each use costs supply, then takes a while to be ready again."
+    ],
+    [
+     "New",
+     "Rivers on random maps and in twelve campaign areas. Only bridges and shallow fords lead across, and the main bridge is a control point. Choose it under Landscape."
+    ],
+    [
+     "New",
+     "Bridges can be brought down, with everyone on them. Shell them with tanks, bomb them, or send engineers with a charge. Engineers can rebuild them for supply."
+    ],
+    [
+     "New",
+     "Maps by the sea, with beaches, cliffs and a harbor town that is a control point. Choose Sea under Landscape. The fifteen coastal areas of the campaigns now lie by the sea."
+    ],
+    [
+     "New",
+     "Weapon caches lie hidden on the battlefield. When word of one gets out, send infantry to search the circle; a squad that stays beside it opens it."
+    ],
+    [
+     "New",
+     "18 rare guns to find, each a little better in one thing and in twelve finishes. They go to your armory, win or lose. Choose who carries them under My army, Found weapons."
+    ],
+    [
+     "New",
+     "Militia guard about half of the weapon caches. Beat them and you choose one of two guns."
+    ],
+    [
+     "New",
+     "When somebody with a found gun falls, it lies on the ground. Pick it up before the enemy does. If they take it, kill its carrier to win it back before the battle ends, or it is lost."
+    ],
+    [
+     "New",
+     "Weapons for one use lie on the battlefield for any infantry squad: an AT launcher, a bunker buster, an AT mine and a recon drone. Right-click one to pick it up, then use it with = or its button."
+    ],
+    [
+     "New",
+     "Dress the soldiers of your army: helmets and hats, face covers, camouflage, packs and sleeves, for one soldier, a squad or everybody. Most of it is unlocked by what you do in battles."
+    ],
+    [
+     "New",
+     "Both armies have soldiers of two different builds, with real faces, helmets, caps, boonie hats and berets. Snipers on both sides wear a ghillie suit."
+    ],
+    [
+     "New",
+     "Win a campaign, and people of your army who fought in half its battles wear its patch, or its symbol on their vehicle: bronze for Recruit, white for Regular, gold for Veteran."
+    ],
+    [
+     "New",
+     "Soldiers wear their rank as chevrons on the right sleeve, and get one more when they are promoted in battle."
+    ],
+    [
+     "New",
+     "Infantry has limited ammunition now. A squad shares its bullets and rockets, and refills at the HQ, a forward base, ammo crates or an ammo buggy. Left alone, an empty squad fetches more by itself."
+    ],
+    [
+     "New",
+     "Point a move order at a stone wall or sandbags and the squad lines up behind it, also round corners. Hold the button to see every place, drag to choose the side."
+    ],
+    [
+     "New",
+     "Point at a trench and as many as fit climb in. The others take cover close by, or kneel or lie down beside it."
+    ],
+    [
+     "New",
+     "An after-action report follows every battle: did you win and why, the decisive moment, the statistics of both sides, and what every one of your squads and vehicles did."
+    ],
+    [
+     "New",
+     "Battle replay in three ways: highlights in under a minute, the full battle, or going through the events yourself."
+    ],
+    [
+     "New",
+     "Every campaign writes a war diary: a short report for each day, with a real photo from your battles, your best and fallen soldiers, and how the war stands."
+    ],
+    [
+     "New",
+     "Each campaign tells you why the war is fought and opens with an intelligence file on the enemy commander, with photos."
+    ],
+    [
+     "New",
+     "Music in the main menu, the campaign and the lobby, and in battles, where it gets more intense in heavy fights. Options, Audio has a slider for each kind that goes down to off."
+    ],
+    [
+     "New",
+     "Your soldiers shout what is happening to them: contact left, reloading, grenade, man down. Zoom in to hear them. Options, Audio has a slider for voices."
+    ],
+    [
+     "New",
+     "You hear jets pass overhead, the shells of a barrage howl in just before they burst, and now and then guns from beyond the edge of the map."
+    ],
+    [
+     "New",
+     "Supply trucks show their load, taken off pallet by pallet, and you can see the soldiers sitting in a troop truck through its open back."
+    ],
+    [
+     "New",
+     "The campaign shows how much supply you start each battle with, and explains what supply does."
+    ],
+    [
+     "New",
+     "The full speed test also measures a zoomed-in fight, with shells and with smoke."
+    ],
+    [
+     "Better",
+     "Squads follow your orders at once. Nobody turns back for a wounded man any more, but whoever is already treating one finishes first. Medics and nearby squads look after the wounded."
+    ],
+    [
+     "Better",
+     "Only real woods hide units now. A few trees, a lone tree or a bush no longer do."
+    ],
+    [
+     "Better",
+     "A green highlight on the ground shows which cover the mouse snaps to. Where a wall meets a trench, the squad uses both."
+    ],
+    [
+     "Better",
+     "When you hold the mouse button on a move order, you see a ghost of each vehicle right where it will stand, turning with your mouse. The long arrow is gone."
+    ],
+    [
+     "Better",
+     "Forward bases, buildings and guns can be placed on much steeper ground. Engineers level the site."
+    ],
+    [
+     "Better",
+     "The forward base, barracks and war factory are rebuilt about 30% shorter and narrower, so they fit into tighter places. They cost the same and are as tough as before."
+    ],
+    [
+     "Better",
+     "Barracks and war factories have a look of their own for each side: tents and canvas for BLUFOR, timber for OPFOR, dug into the earth for OPFOR in the jungle. All are equally strong."
+    ],
+    [
+     "Better",
+     "Battles sound bigger and wider. Shots echo off houses in towns, ring out over open land, sound duller in the woods and fade out smoothly."
+    ],
+    [
+     "Better",
+     "Big blasts push everything else back for a moment, shake deep down and rain earth. One right beside the camera deafens you briefly."
+    ],
+    [
+     "Better",
+     "Rifles, machine guns, sniper and marksman rifles, tank guns and autocannons sound new, near and far away. Three more rifles and the enemy Karusel have a shot of their own."
+    ],
+    [
+     "Better",
+     "Steadier frame rate in busy battles. Collapsing houses, new soldiers and squads dashing for cover no longer hold up the picture."
+    ],
+    [
+     "Better",
+     "Zooming in on smoke, shell bursts and shot-up houses costs the graphics card less, and the game needs much less memory."
+    ],
+    [
+     "Better",
+     "Every unit has a new icon that shows what it is, on larger badges in battle, in the unit list and in the Train menu."
+    ],
+    [
+     "Better",
+     "When you and a friend fight two enemy commanders, they now work together: they attack at the same time, join forces on one target, and send squads when the other is in trouble."
+    ],
+    [
+     "Better",
+     "While your UAV is overhead, the fog lifts along the path it flies, on the map and on the small map, so you can see what it shows."
+    ],
+    [
+     "Better",
+     "The three campaigns start differently. The divided country is even, in the red desert you start far behind, on the green coast ahead but among people who trust the enemy."
+    ],
+    [
+     "Better",
+     "The campaign map shows your land in blue and the enemy's in red, with a key for the colors and borders. A campaign now counts days instead of rounds."
+    ],
+    [
+     "Better",
+     "The river on the Valley map has a real bridge, a current and clean banks, and mirrors what stands beside it. Options, Graphics has a setting for the reflections."
+    ],
+    [
+     "Better",
+     "The scout car and the trucks are new, much more detailed vehicles. Troop trucks have a canvas cover, so you can tell them from supply trucks. The enemy officer drives a new pickup."
+    ],
+    [
+     "Better",
+     "The tanks of both sides have a longer hull and seven wheels on each side, and no longer look short beside the infantry fighting vehicle."
+    ],
+    [
+     "Better",
+     "The aid station is a real field hospital tent now, with stretchers inside, generators, sandbags and green crosses that show from above. It takes a little more ground."
+    ],
+    [
+     "Better",
+     "The bunker, the supply dump, ammo crates, supply pallets, tank traps, desert palms and the sandbags round gun positions are all new and look real up close."
+    ],
+    [
+     "Better",
+     "The friends list tells you when you type a friend code where your own name belongs."
+    ],
+    [
+     "Fixed",
+     "On larger maps trucks and vehicles sometimes stopped a few metres short of a village."
+    ],
+    [
+     "Fixed",
+     "With a frame rate limit on a G-Sync or FreeSync screen, the game could slow down for a few seconds at a time."
+    ],
+    [
+     "Fixed",
+     "The old village headquarters no longer shows for a moment while the game loads."
+    ],
+    [
+     "Fixed",
+     "AT guns and mortars wear the camouflage of their side and map, like tanks do."
+    ],
+    [
+     "Fixed",
+     "The battle map after a co-op battle labels all four headquarters."
+    ]
+   ]
+  },
   {
    "version": "0.14.1",
    "lines": [
@@ -443,22 +684,27 @@
    ]
   }
  ],
- "page": "a538a147c59a2c4353bc1831da5881b4c4cfd0f3e3e4d4b0331dd05d84887e4e",
+ "page": "320eed865421dd5466cf6aba7f8c30d440ebc2bf56f843b82398af0990af548e",
  "game": {
-  "file": "game-0.14.1.bin",
-  "bytes": 949141,
-  "sha": "a326f684f4eb88cb00cc99a5e4f5ed76842827a970200c075384f0c72fdc1d88"
+  "file": "game-0.15.0.bin",
+  "bytes": 1155397,
+  "sha": "8910bae72d697c040e7f2fd2d546c71b910befebfdf9e781b20b0332f39cb987"
  },
  "parts": [
   {
-   "file": "part-3c5c17d32b54c8959f813d2c.bin",
-   "bytes": 2496768,
-   "sha": "65f56d544fd6458189daeef56f0cd403eb80f924a21e64a6b24388ee6070c63a"
+   "file": "part-3ea1d73044f681d4bb28f14a.bin",
+   "bytes": 3178389,
+   "sha": "fadcf8ecd9b0fbe61474d3b1d610d9a9871611f53a5733c40d95dc20f39253c5"
   },
   {
-   "file": "part-bf712e9473f7e676941ba7d2.bin",
-   "bytes": 2867282,
-   "sha": "1b72611ca8f83e7ba5bd93d38b95253250c9c14f7e95b3eae2b9d49b8c12cbc4"
+   "file": "part-99fd6db408c26bf58fa395c3.bin",
+   "bytes": 1245987,
+   "sha": "a6569dc859d22a1cb3065fda8b62e74b84e190878d9a65ea9d405538d5932147"
+  },
+  {
+   "file": "part-d729e30902f6033d7bd4a8a1.bin",
+   "bytes": 2117071,
+   "sha": "9b9b2483c2cde7c5617a662cbcda5f222b7f33389cbb0311ea055ecef81851d0"
   },
   {
    "file": "part-99b8f602a8ba766926166e4d.bin",
@@ -531,9 +777,44 @@
    "sha": "ae88a28784c9056713a1b4a097a618aee2431c571d74d56d3dff91a64298702c"
   },
   {
-   "file": "part-49559c93c8479876d247c297.bin",
-   "bytes": 3925592,
-   "sha": "285d09b27829c7f68ba8a4b00db14455cb5639132062d94f40bfc754c84791d7"
+   "file": "part-3068cff7eae40ad6f0627258.bin",
+   "bytes": 5170832,
+   "sha": "ce370b636832d7e163d0b8ce5c6284cdbc803bcc9eafc5df281b4f97f4113797"
+  },
+  {
+   "file": "part-5dade2a08709d448a14844c5.bin",
+   "bytes": 3716817,
+   "sha": "9398386c182d95f1e421b4ccd24a66a5304c27468f15416b25abf65515e501e0"
+  },
+  {
+   "file": "part-2091aadac3ad7583d9b40810.bin",
+   "bytes": 5349822,
+   "sha": "58171953ce36d4e565c0cadac6e3c024c4ce2cd94dcc0859d13123a0a615f0da"
+  },
+  {
+   "file": "part-2750284dcc7afbd4134468b9.bin",
+   "bytes": 5412293,
+   "sha": "f18a84641096470f594a5494ed63b6cd68b55ac41087822853bfcc499f91daea"
+  },
+  {
+   "file": "part-8f29b5f944a0f19eb01d2046.bin",
+   "bytes": 1293262,
+   "sha": "901bfd893a2588fe0cba9bcbed83cdd81cc23aaee2e29fe56bf7e5248243982c"
+  },
+  {
+   "file": "part-8a7c71a8239739d2e8a39a3f.bin",
+   "bytes": 1410973,
+   "sha": "b294d7f0883a7733ea9eb5da1d03a3ae96ec43c0432ca14e14b429c69139c24a"
+  },
+  {
+   "file": "part-c8e195532eb3597cf38ca2d6.bin",
+   "bytes": 906530,
+   "sha": "3fdd18866b2860dc515534ca3cad51109333ff41ac563c7be24e0ce86c99328c"
+  },
+  {
+   "file": "part-4ca52fbd3e0c7b550b3be38a.bin",
+   "bytes": 1654000,
+   "sha": "bc139d45ab86b42145f361f232f9b9bd393cee46cd32151becb195d9ad9b8e60"
   },
   {
    "file": "part-6761183a56967afe1a7c00be.bin",
@@ -551,9 +832,19 @@
    "sha": "a30ddc9d903d526bc9dc07c71ab613f35f6fbbf30def0634800ee32dc529ba50"
   },
   {
-   "file": "part-49e6cf9b075e1df644f98d45.bin",
-   "bytes": 1385879,
-   "sha": "8210a6aa9b27438945d4d3e9eed21ee86946d19f4e4dff38f1fcca0507bc340d"
+   "file": "part-21d5e419854089409ff7d4bb.bin",
+   "bytes": 4929520,
+   "sha": "d22ab605958e369b6be68974fa972453fe7bbd5eac19c2a72a52147e7ffec316"
+  },
+  {
+   "file": "part-56a64104b329505b9f84557b.bin",
+   "bytes": 612057,
+   "sha": "5881e1174bfc6b080195f2fef9b62683d8e6eef93dfe023c8f874729883dd144"
+  },
+  {
+   "file": "part-95b7f1f1d982a06f199e5fc7.bin",
+   "bytes": 2541253,
+   "sha": "471543f96f0321a3027af263c078b796cc54d45a09f14d05dd49872675e0fa51"
   },
   {
    "file": "part-9022377ef515fbbd0ed78a0a.bin",
@@ -566,19 +857,19 @@
    "sha": "2ed52bae28fbd297cac7850686319f384341aade58ad985f00a44cf36293e42a"
   },
   {
-   "file": "part-8c05c417c29179b2c901177b.bin",
-   "bytes": 3298196,
-   "sha": "f1787aef607d5b3d5321b65b3897b80a313c8c3549cdf58e2e5e7dbef1f4e98a"
+   "file": "part-9e4809350f2890d452d1f45a.bin",
+   "bytes": 5114613,
+   "sha": "e710cf37b46af3facdb4452a0904324636f2bef8098687d6862c21958a079856"
   },
   {
-   "file": "part-a665fdf2ec377174cb04e7ae.bin",
-   "bytes": 444200,
-   "sha": "b916c7251203ca69f66dd19fa72cdf7efb5315dd85677018ebb6febdfdf2c581"
+   "file": "part-5f14cecdab2ddb36df26c5cd.bin",
+   "bytes": 445638,
+   "sha": "649f7ccd2b3f34165170572fa62c7ee581a3fdc29335dcfc1141382972373354"
   },
   {
-   "file": "part-69189e407a6760631e16a3fc.bin",
-   "bytes": 4463252,
-   "sha": "919b70c25a7b9c0716b69ebbdc1c82e93a292ef4559e18d76190c40c08db0056"
+   "file": "part-575194907c2dbbe54c0b1b4f.bin",
+   "bytes": 4415458,
+   "sha": "0ebf675bd4830071e9933b43e35704bfa1722501628151e97fa9da30407b0ec1"
   },
   {
    "file": "part-e6fb71809869b2bcaaa77052.bin",
@@ -591,14 +882,9 @@
    "sha": "37bb5ee3ce763b71a52600fb228f1f0ce7ab4a88150aada6caf4c4f059d566bd"
   },
   {
-   "file": "part-f1a8a159d96e92372aab848e.bin",
-   "bytes": 873894,
-   "sha": "607641582e07d4c8b8f5e13decf8cee64a2a210177c1181922b2dbd8da73c64a"
-  },
-  {
-   "file": "part-f08d83e1c3d907dc89d9403e.bin",
-   "bytes": 425421,
-   "sha": "4962ec615d39466dcfdebab606ea17c07122a6968a9815c5c65c96f1f4a15259"
+   "file": "part-aae6dabbfd8da80cdd497f0d.bin",
+   "bytes": 551979,
+   "sha": "14902c1daf222dec1e1664203d1d29b2b7beb5045b061161ff1278868d49559e"
   },
   {
    "file": "part-ea5d14c5551f0792dc79a80a.bin",
@@ -606,19 +892,54 @@
    "sha": "380b6fb38b69e1557b24a076bf644b5e23fd2a1cf8213810120045bd02346351"
   },
   {
-   "file": "part-03bfb87c67ab271b79531ea5.bin",
-   "bytes": 2413240,
-   "sha": "88aa054e461103bd9d73c5db160af22c04ebb83748df6763128a660b95b7e02c"
+   "file": "part-adbedbcf40809c241649eb55.bin",
+   "bytes": 1937753,
+   "sha": "2b0c09eeb288a9d76fc5af301e3cef066ea14a3b34efc91b0bec09d00e91033e"
   },
   {
-   "file": "part-d697a9b40c492612a7e6075b.bin",
-   "bytes": 3261251,
-   "sha": "7b9932f5080f87e22bd0384451efa05d4807a5d7f473f93844b2d33ebaef46e7"
+   "file": "part-67b53f9d6e0d503bbfce5f74.bin",
+   "bytes": 1512547,
+   "sha": "af100c54c07c7aa0e862762fc503c70b01f34d4a05cfd43320a626dcd619ce55"
   },
   {
-   "file": "part-bcdeda6f5ebef4bac8666205.bin",
-   "bytes": 650753,
-   "sha": "3dab0cb8e13c99e20b6611ebd97320488b581941556aa0b2474b5d52a888ac6a"
+   "file": "part-59b6f984352376b29bd02610.bin",
+   "bytes": 443426,
+   "sha": "886b6fb1b8a4e17460aac975297e68ae76cbe3dce39669bfb2044aebed372e29"
+  },
+  {
+   "file": "part-97bb4561734eb3f702e7441a.bin",
+   "bytes": 1893843,
+   "sha": "0cf97529212e9534c473af2d432617a701ea52ed4c9c01728e825deec6a0c463"
+  },
+  {
+   "file": "part-537de73377eb1dd9b2b8a320.bin",
+   "bytes": 1667988,
+   "sha": "d86a23f323498dd999f0e3889f4400067570f1dc1dd713efda76b7e5e3b0d58c"
+  },
+  {
+   "file": "part-d6b641421382643e452ab18b.bin",
+   "bytes": 1366704,
+   "sha": "00d421466789b866e5207ab0e849ce7ad60f46c57d5179b861ed72f215513b5c"
+  },
+  {
+   "file": "part-e25fd7ff91dec140e3558f48.bin",
+   "bytes": 5438465,
+   "sha": "91d8015bd14a5ddf6f96f4b1ee8dd64f13ca36c2b37fa5d4d12339bd4fbf6c34"
+  },
+  {
+   "file": "part-82b2f425e0c97bc6819679fc.bin",
+   "bytes": 3063986,
+   "sha": "642737366f7815a186e3fcd3561910b7cb4671be2b2fee146205daaa76066d3b"
+  },
+  {
+   "file": "part-cddcbfd07fcf3c404c936bee.bin",
+   "bytes": 3211587,
+   "sha": "921fe248cc2008e8dc8f5e71edc1f40479415c4bf2e8269644e288017e112236"
+  },
+  {
+   "file": "part-dfeb84b701bcce1eefcac085.bin",
+   "bytes": 604923,
+   "sha": "fd2e244de771dfbedbffd95299caecd7d32f7691abcb61171c53897fd481ae68"
   },
   {
    "file": "part-7d9afcd897216e2ec0a6f7ed.bin",
@@ -626,19 +947,34 @@
    "sha": "ee8a7aa54009a7c9bfd9f0e44dce6cf6c1a2b9b4c74f6390c0653a37b6d5a8f6"
   },
   {
-   "file": "part-18ed28d4a9d1782fb3b412a6.bin",
-   "bytes": 5463928,
-   "sha": "ac4f56f3587dfcd745711abc41a04a7d26b17ff15c1bc183eebad78eecd40b83"
+   "file": "part-4ce2dfa9d92e38197748c516.bin",
+   "bytes": 5394601,
+   "sha": "750cf606111e0cfb2264eb3fa3406aa0231ec3b048fae67750478161972dffee"
   },
   {
-   "file": "part-7b4f53adfa7da120f975c6a3.bin",
-   "bytes": 763529,
-   "sha": "73e0347f761857ac0344d30505ccf3c2494817fdfbde279e91e2d560d20aa94f"
+   "file": "part-2d6dd3fbd977c256d7dde78a.bin",
+   "bytes": 3726925,
+   "sha": "585cca39c29652ca70a74b222d2be2c7e2f292c7033dc4a03de50be9f7a4c1e7"
   },
   {
-   "file": "part-d457c5b0a641857ce97e1a75.bin",
-   "bytes": 495550,
-   "sha": "01b3cb8f27ece36a78b9725ad6c2a7dde486b536e861112c9cc74794efacb31c"
+   "file": "part-79c115f0261659de8d6f2bea.bin",
+   "bytes": 1095262,
+   "sha": "c54b7a70a32db0b7bf0fc4e1a83c571c349b563ce2b79e1fd85b9e94e9cff830"
+  },
+  {
+   "file": "part-fb42fa606d656c2bb5b93fa0.bin",
+   "bytes": 322000,
+   "sha": "e1cf9b273a5f5241a8fbf936835661933d706e031597b1dbc3185d2819a443d2"
+  },
+  {
+   "file": "part-d07ceb2291b8cdb6ca42468d.bin",
+   "bytes": 5116770,
+   "sha": "c2de07f9afb060cd2d4b97d2f376b395dcfd843c5ed55d80e4f1ed04f81be6bf"
+  },
+  {
+   "file": "part-555be1a86d5988774fb9e151.bin",
+   "bytes": 622971,
+   "sha": "dbbf39b533efb0a41e7cab92ef4f5f01dfc7f978b5a8e3ad3cb0fc76e6305117"
   },
   {
    "file": "part-d0d8491ab4a2b9c08b7bfec6.bin",
@@ -646,9 +982,9 @@
    "sha": "8b23d0e3a06c111a368d28b47ac479fe35c6aba53262c2193718bf7f8b19f491"
   },
   {
-   "file": "part-ae17e2647eb25db04c8b201c.bin",
-   "bytes": 864183,
-   "sha": "29c7d1b48194221c2d6a6cfac7e12c7342c457c0616d990008ab485af2cea6d5"
+   "file": "part-53468b2228aefce0ef820af2.bin",
+   "bytes": 1482225,
+   "sha": "a6366933fac2c35a6369f51e39231fa4a5b7d24f1fc1515f9e3af55e016fadce"
   },
   {
    "file": "part-e4ebffe14b685f49a95eb473.bin",
@@ -656,14 +992,24 @@
    "sha": "f62a10dc5e9e927771f22aa8e538d29150605821305304bf1514c02926598504"
   },
   {
-   "file": "part-678e20c0a4d99831844280cd.bin",
-   "bytes": 274524,
-   "sha": "9693ee78e869c8b50cf8803d3705b00e9f9b5d136ae42a5deffa5057e1bd86ff"
+   "file": "part-b4d338aa6a9f8c004b99fe59.bin",
+   "bytes": 355038,
+   "sha": "f1c709bb61f05401ffbeaab02e2a155b1879a420d84bd50f3a5cf9d1ee1ce6c3"
   },
   {
-   "file": "part-a6c972c2095327b23090eb79.bin",
-   "bytes": 742419,
-   "sha": "5ce6033d0f943c81971060f20626df57aa4d72c3b6139b883ecab85b1f3ecb06"
+   "file": "part-4e17418b060d6e7598acf379.bin",
+   "bytes": 413651,
+   "sha": "3191b9cc843aa53c157f4ffccdf7242d013b39f6869c2dbe0959f11a4cdddfe1"
+  },
+  {
+   "file": "part-8d83c82a8ca6d4dfc7b0eedb.bin",
+   "bytes": 405010,
+   "sha": "4d400b3aac079119e7d4c5496946d123342ae8eb4c340963b15264c3ca0f4721"
+  },
+  {
+   "file": "part-d9741399c6fc881581a71ddd.bin",
+   "bytes": 5330817,
+   "sha": "8ec2be115ee7bbc79a17660a50f56f1334ff6a166464ed79b485dbf6d8e5908d"
   }
  ]
 }
