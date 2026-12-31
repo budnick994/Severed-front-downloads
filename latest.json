@@ -1,8 +1,53 @@
 {
- "version": "0.13.2",
+ "version": "0.14.0",
  "shell": "45.8.2-1",
- "notes": "BETTER\n- Updates are much smaller from now on. Only what has changed is downloaded, and the menu says how much that is.\n- This is a small step before a bigger update. The menu offers that one right after the restart.",
+ "notes": "NEW\n- Friends list. Add a friend once with their friend code, see when they are in the game, and invite them to a match with one click. The invitation pops up in their game, also into your campaign.\n- Every PDW has its own shot, made from real submachine gun recordings, so you hear each round of a burst.\n\nBETTER\n- You can have up to 40 units in a battle. It was 26 on small maps and 32 on the 700 m map.\n- You can train engineers again even when your army is full, up to two squads, so losing them no longer stops you from building.\n- The skirmish page lies over the map you are about to fight on, seen from above, like the online lobby.\n- The edge of the fog of war is even. No more dark slits, bites and hard corners where a house or a rise blocks one soldier's view. Hold V to see exactly what a spot can see.\n- Tanks, IFVs and APCs take much less work from the graphics card at Ultra and Cinematic, and look the same.\n- Birds and insects call only now and then, and fall silent when there is shooting nearby or the game is paused.\n\nFIXED\n- Footsteps and burning wrecks no longer have bursts of static in them.\n- The largest maps stayed empty in the online lobby.",
  "log": [
+  {
+   "version": "0.14.0",
+   "lines": [
+    [
+     "New",
+     "Friends list. Add a friend once with their friend code, see when they are in the game, and invite them to a match with one click. The invitation pops up in their game, also into your campaign."
+    ],
+    [
+     "New",
+     "Every PDW has its own shot, made from real submachine gun recordings, so you hear each round of a burst."
+    ],
+    [
+     "Better",
+     "You can have up to 40 units in a battle. It was 26 on small maps and 32 on the 700 m map."
+    ],
+    [
+     "Better",
+     "You can train engineers again even when your army is full, up to two squads, so losing them no longer stops you from building."
+    ],
+    [
+     "Better",
+     "The skirmish page lies over the map you are about to fight on, seen from above, like the online lobby."
+    ],
+    [
+     "Better",
+     "The edge of the fog of war is even. No more dark slits, bites and hard corners where a house or a rise blocks one soldier's view. Hold V to see exactly what a spot can see."
+    ],
+    [
+     "Better",
+     "Tanks, IFVs and APCs take much less work from the graphics card at Ultra and Cinematic, and look the same."
+    ],
+    [
+     "Better",
+     "Birds and insects call only now and then, and fall silent when there is shooting nearby or the game is paused."
+    ],
+    [
+     "Fixed",
+     "Footsteps and burning wrecks no longer have bursts of static in them."
+    ],
+    [
+     "Fixed",
+     "The largest maps stayed empty in the online lobby."
+    ]
+   ]
+  },
   {
    "version": "0.13.2",
    "lines": [
@@ -369,11 +414,11 @@
    ]
   }
  ],
- "page": "55da6d5a040df06f637fbcd07b8c4d961d28c1df8063861bea3e3b64ce4e1962",
+ "page": "bdbaaa96ec99a7d42ce3bf2f1baefe357b1bbbb84dd0c0244bb1823147a9d869",
  "game": {
-  "file": "game-0.13.2.bin",
-  "bytes": 941018,
-  "sha": "ea8aa6a4cb897b5ce49bb6957046e0a7857bbf53a4749e2769f83f6957e7fb73"
+  "file": "game-0.14.0.bin",
+  "bytes": 948811,
+  "sha": "2e06c6dc6c225fe351c97b990dbbbfed566c4ba6a141b7a7ea7577ada90d1ec2"
  },
  "parts": [
   {
@@ -517,9 +562,9 @@
    "sha": "37bb5ee3ce763b71a52600fb228f1f0ce7ab4a88150aada6caf4c4f059d566bd"
   },
   {
-   "file": "part-e0cbaf5f3b08a31616d19cd8.bin",
-   "bytes": 764978,
-   "sha": "8c35f3194673fab3d68d6d123be0962ef66574a5e9b3f81dd4443ccd2321cd08"
+   "file": "part-f1a8a159d96e92372aab848e.bin",
+   "bytes": 873894,
+   "sha": "607641582e07d4c8b8f5e13decf8cee64a2a210177c1181922b2dbd8da73c64a"
   },
   {
    "file": "part-f08d83e1c3d907dc89d9403e.bin",
@@ -527,14 +572,14 @@
    "sha": "4962ec615d39466dcfdebab606ea17c07122a6968a9815c5c65c96f1f4a15259"
   },
   {
-   "file": "part-03f548325894933ea4c97e56.bin",
-   "bytes": 5432351,
-   "sha": "42a36fe6f913b8b0e4a5622ae61e9d247d65c7941c1a13f4bb7d5547a2f56831"
+   "file": "part-ea5d14c5551f0792dc79a80a.bin",
+   "bytes": 5372948,
+   "sha": "380b6fb38b69e1557b24a076bf644b5e23fd2a1cf8213810120045bd02346351"
   },
   {
-   "file": "part-dcde1bd1ea6592934218d257.bin",
-   "bytes": 2320049,
-   "sha": "8e2e0766324a61424f42e0755380d046aee619c4d2c7083b76667db8b65ef6ad"
+   "file": "part-03bfb87c67ab271b79531ea5.bin",
+   "bytes": 2413240,
+   "sha": "88aa054e461103bd9d73c5db160af22c04ebb83748df6763128a660b95b7e02c"
   },
   {
    "file": "part-d697a9b40c492612a7e6075b.bin",
@@ -552,14 +597,14 @@
    "sha": "ee8a7aa54009a7c9bfd9f0e44dce6cf6c1a2b9b4c74f6390c0653a37b6d5a8f6"
   },
   {
-   "file": "part-e7a75c87e990a0973742c79d.bin",
-   "bytes": 5366936,
-   "sha": "9b38e038d4f76e267fa2a1728855ad316ce318e8d3f8e0c844f735d946a25c41"
+   "file": "part-18ed28d4a9d1782fb3b412a6.bin",
+   "bytes": 5463928,
+   "sha": "ac4f56f3587dfcd745711abc41a04a7d26b17ff15c1bc183eebad78eecd40b83"
   },
   {
-   "file": "part-cdcff4c72c44fe9e36e4e213.bin",
-   "bytes": 415696,
-   "sha": "1fdbd3f868ea31c5baa454914636a8bc22de535558be1fd189a1df018484067f"
+   "file": "part-dd79dba3fedb3abaff270079.bin",
+   "bytes": 492009,
+   "sha": "6fa6f9b454456fa40b2150af047c9b57ea432cb1c312962fcb723da3b2bfb721"
   },
   {
    "file": "part-75b8d4c8c1576a8d258ece7b.bin",
@@ -572,14 +617,19 @@
    "sha": "01b3cb8f27ece36a78b9725ad6c2a7dde486b536e861112c9cc74794efacb31c"
   },
   {
-   "file": "part-1ee2c7f72390a66d3190da7c.bin",
-   "bytes": 343986,
-   "sha": "92e25af5e31da9764c8dbf3981e1043ae7d3e8091a9d1178fb3a4203a2168f61"
+   "file": "part-d0d8491ab4a2b9c08b7bfec6.bin",
+   "bytes": 345635,
+   "sha": "8b23d0e3a06c111a368d28b47ac479fe35c6aba53262c2193718bf7f8b19f491"
   },
   {
-   "file": "part-981991e0b1adcfbf657ce5c9.bin",
-   "bytes": 447922,
-   "sha": "49af4eab4c70e809a4d4e17e453a091846762a18f60aa09ca3d63a971e23eac7"
+   "file": "part-9c41b8a4c85b50a9d735883c.bin",
+   "bytes": 858087,
+   "sha": "af8d2b4656eb1b7bdeb05bb5048daf5cbab45931a1e48d0ac1c2fef0d9789a8c"
+  },
+  {
+   "file": "part-e4ebffe14b685f49a95eb473.bin",
+   "bytes": 276136,
+   "sha": "f62a10dc5e9e927771f22aa8e538d29150605821305304bf1514c02926598504"
   },
   {
    "file": "part-d060cc27ab3ad5f4bb134a70.bin",
@@ -587,9 +637,9 @@
    "sha": "4b73d46323c38df194e2f49ecae729ad09e0049c592b4618c54a6028faebdb2a"
   },
   {
-   "file": "part-f7f05bd71e5091328f5c1751.bin",
-   "bytes": 795358,
-   "sha": "1a20644b533b830fd3a2a2ae30f2aa56708357bf9bd88412da1b9ae28f2efd15"
+   "file": "part-88656e7fba5c0ef14384e520.bin",
+   "bytes": 793251,
+   "sha": "15833b638b4856755f7ab464054d622b50be5f8695d30181815dfa9b27ff178b"
   }
  ]
 }
