@@ -1,0 +1,595 @@
+{
+ "version": "0.13.2",
+ "shell": "45.8.2-1",
+ "notes": "BETTER\n- Updates are much smaller from now on. Only what has changed is downloaded, and the menu says how much that is.\n- This is a small step before a bigger update. The menu offers that one right after the restart.",
+ "log": [
+  {
+   "version": "0.13.2",
+   "lines": [
+    [
+     "Better",
+     "Updates are much smaller from now on. Only what has changed is downloaded, and the menu says how much that is."
+    ],
+    [
+     "Better",
+     "This is a small step before a bigger update. The menu offers that one right after the restart."
+    ]
+   ]
+  },
+  {
+   "version": "0.13.1",
+   "lines": [
+    [
+     "Better",
+     "If a connection to a friend gets stuck, the game says so and offers to start again with a new code."
+    ],
+    [
+     "Fixed",
+     "Joining a friend could stop at “Your friend is not here yet” although both games were connected."
+    ]
+   ]
+  },
+  {
+   "version": "0.13.0",
+   "lines": [
+    [
+     "New",
+     "17 new guns, and every squad has its own: battle rifles, marksman rifles, short PDWs, shotguns, light machine guns and a heavy sniper rifle, different for each side and for the rebels."
+    ],
+    [
+     "New",
+     "Areas of interest on every map: repair a power station, give aid at a clinic, capture a radio tower or a fuel depot. Each helps you for as long as it is yours."
+    ],
+    [
+     "New",
+     "The radio tower sends a UAV over the battlefield every five minutes, and the clinic has an ambulance that fetches worn squads."
+    ],
+    [
+     "New",
+     "60 secondary objectives with rewards during the battle, from a free air strike to an airdrop where you pick what's inside."
+    ],
+    [
+     "New",
+     "Units page in the main menu: watch every unit fire on a small range, zoom out to see how far it reaches, and read its damage, armor and perks."
+    ],
+    [
+     "New",
+     "Battle map after every battle: watch how both sides moved, stage by stage, and where it turned."
+    ],
+    [
+     "New",
+     "Chain orders by holding Shift: build, capture, move and hold a building, one after the other."
+    ],
+    [
+     "New",
+     "More orders: hold fire, throw a grenade at a spot, capture, suppress, follow, go together, and reverse for vehicles."
+    ],
+    [
+     "New",
+     "Smoke order: drag a line and your squads lay a wall of smoke. Mortars join in."
+    ],
+    [
+     "New",
+     "Sneak order for infantry: bent low, slow and holding fire until they are found."
+    ],
+    [
+     "New",
+     "OPFOR drives two tanks of its own. They fight exactly like the old one."
+    ],
+    [
+     "New",
+     "Camouflage on tanks, IFVs, APCs, scout cars, trucks and ammo buggies. It changes with the map, also for snow and desert, and no two vehicles have the same pattern."
+    ],
+    [
+     "New",
+     "The militia has its own look: rebels in twelve outfits with a yellow armband, dressed for desert or snow."
+    ],
+    [
+     "New",
+     "Civilians. Patients and a nurse wait at the clinic and run inside when shots fall close by, and families flee on foot beside the civilian convoy."
+    ],
+    [
+     "New",
+     "Every gun has its own sound, near and far. Bullets snap past, and distant fights rumble."
+    ],
+    [
+     "New",
+     "Street lamps and lit windows in night battles."
+    ],
+    [
+     "New",
+     "Swap halves when you play together against the computer."
+    ],
+    [
+     "New",
+     "A full speed test in Options, Graphics. You can send us the result with one button."
+    ],
+    [
+     "New",
+     "Options, Graphics has two new settings: Flying debris, and Smoke and fire at half resolution, which helps slower graphics cards."
+    ],
+    [
+     "Better",
+     "Explosions look like real footage: rolling smoke with fire inside, and dirt and wreckage thrown about."
+    ],
+    [
+     "Better",
+     "Craters look like torn earth, with ragged edges and lumps lying about. Shells break roads into cracks and plates."
+    ],
+    [
+     "Better",
+     "The tank, IFV and APC were rebuilt with crisp edges and clean lines. The ambulance, the drone and the civilian cars are new, more detailed models."
+    ],
+    [
+     "Better",
+     "Weapons, vehicles and soldiers catch the light like steel, polymer, paint and cloth, with fine wear up close."
+    ],
+    [
+     "Better",
+     "The enemy commander gets smarter with the difficulty instead of richer, and has the same income as you at every level."
+    ],
+    [
+     "Better",
+     "On Veteran the enemy shells your positions before it attacks and sends its infantry in behind armored vehicles."
+    ],
+    [
+     "Better",
+     "On Recruit the enemy decides slowly and does not learn from its mistakes. On Recruit and Regular it puts less extra supply into its attacks."
+    ],
+    [
+     "Better",
+     "Rifle squads no longer beat almost everything. They cost 110 supply, their guns reach less far, and their rockets are weaker and slower."
+    ],
+    [
+     "Better",
+     "Snipers fire faster, and mortar shells pin soldiers over a wider area."
+    ],
+    [
+     "Better",
+     "Rebels are slower, much worse with any weapon, and hold fewer towns."
+    ],
+    [
+     "Better",
+     "Squads that have lost soldiers and are left alone go to the nearest clinic, base or town of yours for replacements, then come back. The Hold order keeps them where they are."
+    ],
+    [
+     "Better",
+     "Noticing an enemy takes a moment. Near or running soldiers are seen at once, far or crouched ones later. The computer's infantry creeps up before it attacks."
+    ],
+    [
+     "Better",
+     "AT squads on a normal move stop and shoot at armor in reach."
+    ],
+    [
+     "Better",
+     "Light AT soldiers, mortar crews, one scout and one engineer per squad carry a PDW."
+    ],
+    [
+     "Better",
+     "Vehicles give cover to the men close behind them."
+    ],
+    [
+     "Better",
+     "The scout car costs 80 supply instead of 110."
+    ],
+    [
+     "Better",
+     "Trenches have plank walls, duckboards, ladders and roofs, and stop short of a road instead of cutting through it."
+    ],
+    [
+     "Better",
+     "Every kind of weapon has its own muzzle flash, and mortar shells leave a thin trail, so you can see where they come from."
+    ],
+    [
+     "Better",
+     "The front line and the fog of war run in one smooth curve."
+    ],
+    [
+     "Better",
+     "The online lobby lies over the map you're about to fight on, seen from above."
+    ],
+    [
+     "Better",
+     "Far fewer short pauses during battles."
+    ],
+    [
+     "Better",
+     "Gentler hills on the Village map."
+    ],
+    [
+     "Fixed",
+     "A squad leader's arm no longer bends backwards after a hand signal."
+    ],
+    [
+     "Fixed",
+     "An aid station's medic no longer turns up twice."
+    ],
+    [
+     "Fixed",
+     "Shelling an enemy bunker no longer stops the game."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.117",
+   "lines": [
+    [
+     "New",
+     "Co-op: you and a friend on the same side against the computer, each with your own HQ, supply, units and army. Host a game and choose Together in the lobby."
+    ],
+    [
+     "New",
+     "Campaign with a friend: press Invite a friend on the campaign map. They see your map, can suggest where to attack, and fight every battle with you."
+    ],
+    [
+     "Fixed",
+     "The lobby shows the whole map again."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.115",
+   "lines": [
+    [
+     "Fixed",
+     "MG nest, AT gun and mortar pit show their outline, field of fire and direction again before you place them."
+    ],
+    [
+     "Fixed",
+     "The pop-up of a squad under the mouse no longer covers the text while you place something."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.113",
+   "lines": [
+    [
+     "New",
+     "Campaign: you and the enemy commander now pick your moves at the same time, then you fight both battles. Campaigns you have already started carry on."
+    ],
+    [
+     "New",
+     "Squads can defend flat roofs."
+    ],
+    [
+     "New",
+     "The game now counts how many people are playing, with a random number and no names. You can turn it off in Options, Interface."
+    ],
+    [
+     "Better",
+     "New sandbags, barbed wire and rubble, made from scans of real ones."
+    ],
+    [
+     "Fixed",
+     "Shadows are there from the first moment of every battle."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.104",
+   "lines": [
+    [
+     "Better",
+     "Rebuilt base buildings: the headquarters, forward base, barracks and war factory have much more detail, and so do their ruins."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.103",
+   "lines": [
+    [
+     "New",
+     "Two campaigns: the red desert and the green coast, each in its own country with its own towns, plants and weather."
+    ],
+    [
+     "New",
+     "Three enemy commanders who fight differently: the Wall digs in and strikes back, the Fox raids with fast vehicles, the Ghost comes through the trees."
+    ],
+    [
+     "Better",
+     "Several campaigns can be under way at once. A campaign you already started carries on."
+    ],
+    [
+     "Better",
+     "Tank and carrier tracks roll with the ground."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.100",
+   "lines": [
+    [
+     "New",
+     "A new main menu: the front line of your campaign is the background, and Campaign, Skirmish, Play a friend and My army each have their own page."
+    ],
+    [
+     "Better",
+     "The page for setting up a battle shows a picture of the map before you start."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.99",
+   "lines": [
+    [
+     "New",
+     "\"Check for updates\" in the menu: see at once whether you have the newest version, without closing the game."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.98",
+   "lines": [
+    [
+     "New",
+     "Campaign: push a front line across two countries, area by area, against the computer. Cut areas off and they surrender."
+    ],
+    [
+     "New",
+     "Militia: people of the borderland hold towns, and can be won over to fight for you."
+    ]
+   ]
+  },
+  {
+   "version": "0.12.96",
+   "lines": [
+    [
+     "New",
+     "Online lobby: you can both bring your saved armies, with your leaders' own squads"
+    ],
+    [
+     "Fixed",
+     "Going back to an online battle that is already over now shows its result"
+    ]
+   ]
+  },
+  {
+   "version": "0.12.95",
+   "lines": [
+    [
+     "New",
+     "Online lobby: three match effects you can switch on, supply drops, a hot sector and secret goals"
+    ],
+    [
+     "New",
+     "Your army: give a leader their own squad. Veterans now cost more supply and tickets"
+    ],
+    [
+     "New",
+     "Units: recon team, armored personnel carrier and ammo buggy"
+    ],
+    [
+     "New",
+     "Train and Build menu, in groups"
+    ],
+    [
+     "New",
+     "Any infantry squad can dig trenches and lay sandbags"
+    ]
+   ]
+  }
+ ],
+ "page": "55da6d5a040df06f637fbcd07b8c4d961d28c1df8063861bea3e3b64ce4e1962",
+ "game": {
+  "file": "game-0.13.2.bin",
+  "bytes": 941018,
+  "sha": "ea8aa6a4cb897b5ce49bb6957046e0a7857bbf53a4749e2769f83f6957e7fb73"
+ },
+ "parts": [
+  {
+   "file": "part-3c5c17d32b54c8959f813d2c.bin",
+   "bytes": 2496768,
+   "sha": "65f56d544fd6458189daeef56f0cd403eb80f924a21e64a6b24388ee6070c63a"
+  },
+  {
+   "file": "part-bf712e9473f7e676941ba7d2.bin",
+   "bytes": 2867282,
+   "sha": "1b72611ca8f83e7ba5bd93d38b95253250c9c14f7e95b3eae2b9d49b8c12cbc4"
+  },
+  {
+   "file": "part-99b8f602a8ba766926166e4d.bin",
+   "bytes": 2387993,
+   "sha": "44351f90f64bdd3299fd49fc1c29c9cf1e13d6ece74366be5bbc768b1213d04b"
+  },
+  {
+   "file": "part-3dce19c9cf11c4a63f3a4dec.bin",
+   "bytes": 1328966,
+   "sha": "1b5d0cb0efa733d9924973920914a107cd552b50fd959f7aab7d9c6c49a01a2e"
+  },
+  {
+   "file": "part-9b88933d6bafb718cb50e132.bin",
+   "bytes": 590844,
+   "sha": "229eaab6bd0a74d8d98b63347dcd6339c0c45643cfe79fd3d1235570e9d153cd"
+  },
+  {
+   "file": "part-56ea2a0d1736947354f1818d.bin",
+   "bytes": 2900349,
+   "sha": "898db5306ebd5fe1aa8891124b43796d4dc81a9c3af09292186ff93910c53abb"
+  },
+  {
+   "file": "part-b565e9f5c7f997aa94026b68.bin",
+   "bytes": 1034224,
+   "sha": "a529885f7beda9bf7f794d02684a6cfecf97672c56567919284f8279c9198efe"
+  },
+  {
+   "file": "part-98ce7b53f0d99204d30e1175.bin",
+   "bytes": 1617972,
+   "sha": "c1ecbded6580bd43e9655cab398ab26d4b755ab05262c84526cb350c9bea2c89"
+  },
+  {
+   "file": "part-5aba67c72e379c4bd1e33913.bin",
+   "bytes": 1739157,
+   "sha": "9ae88363cee9be7e97e408ffcad0a94cf43758da5191151036db1847f1f7ccf1"
+  },
+  {
+   "file": "part-7088e1cf7fd7213bfca8f86e.bin",
+   "bytes": 1864303,
+   "sha": "a6b17b5cb27e086e7c29201301302130ea6f9119759040a918c62cf619dceefa"
+  },
+  {
+   "file": "part-d600c6b1d8c7cacd5c12fea6.bin",
+   "bytes": 1789780,
+   "sha": "24015d4c73c2006a010be1c1839e34b9f1ae335fb1c264c9b1d0678f28d746ba"
+  },
+  {
+   "file": "part-3b2d7638bebae58ecda27e63.bin",
+   "bytes": 4895881,
+   "sha": "daf4de779bb3acce0b55565b9773b877cd7dd8a53bb148ee513239fbc61f1705"
+  },
+  {
+   "file": "part-3c8cd8654c50f588e3a09461.bin",
+   "bytes": 5160541,
+   "sha": "67705849983281d6027f5e1a69ff77bc9440ad2a679f50a0e5c7589bdda8c1d1"
+  },
+  {
+   "file": "part-f1784679ae3eb149e0b1c361.bin",
+   "bytes": 1927426,
+   "sha": "933e785677222b7803e3c54bb97f0e42cd19f4b3c857ab83d307c50725c98bd5"
+  },
+  {
+   "file": "part-5de4b311f280b8f4bcdde2d2.bin",
+   "bytes": 3201585,
+   "sha": "78baddbaa3ea7f97db9418caaee567169248a51017b56d4652edf960e5a6d1ca"
+  },
+  {
+   "file": "part-2f992c769af8da0ff3642ae8.bin",
+   "bytes": 3341204,
+   "sha": "ae88a28784c9056713a1b4a097a618aee2431c571d74d56d3dff91a64298702c"
+  },
+  {
+   "file": "part-49559c93c8479876d247c297.bin",
+   "bytes": 3925592,
+   "sha": "285d09b27829c7f68ba8a4b00db14455cb5639132062d94f40bfc754c84791d7"
+  },
+  {
+   "file": "part-6761183a56967afe1a7c00be.bin",
+   "bytes": 2071172,
+   "sha": "e6929ad8703ec5454eccee97a74585f1b1805c97831c80ec1b46d4bbb0076cff"
+  },
+  {
+   "file": "part-7e390213215d8ccbad0986cb.bin",
+   "bytes": 1557421,
+   "sha": "77add540cf6adfcddf5c0c199d8c3a7d5eb2dfbc4a1e82190a427eaadcca5be9"
+  },
+  {
+   "file": "part-c87038f2708cd86bf9660e65.bin",
+   "bytes": 265789,
+   "sha": "a30ddc9d903d526bc9dc07c71ab613f35f6fbbf30def0634800ee32dc529ba50"
+  },
+  {
+   "file": "part-49e6cf9b075e1df644f98d45.bin",
+   "bytes": 1385879,
+   "sha": "8210a6aa9b27438945d4d3e9eed21ee86946d19f4e4dff38f1fcca0507bc340d"
+  },
+  {
+   "file": "part-9022377ef515fbbd0ed78a0a.bin",
+   "bytes": 2428895,
+   "sha": "0610043b31d37ba94d0a45e72e914e6600e6571a9cffa616e3c767ba25813662"
+  },
+  {
+   "file": "part-f7482daeb8f17a586033b0bc.bin",
+   "bytes": 349265,
+   "sha": "2ed52bae28fbd297cac7850686319f384341aade58ad985f00a44cf36293e42a"
+  },
+  {
+   "file": "part-8c05c417c29179b2c901177b.bin",
+   "bytes": 3298196,
+   "sha": "f1787aef607d5b3d5321b65b3897b80a313c8c3549cdf58e2e5e7dbef1f4e98a"
+  },
+  {
+   "file": "part-a665fdf2ec377174cb04e7ae.bin",
+   "bytes": 444200,
+   "sha": "b916c7251203ca69f66dd19fa72cdf7efb5315dd85677018ebb6febdfdf2c581"
+  },
+  {
+   "file": "part-69189e407a6760631e16a3fc.bin",
+   "bytes": 4463252,
+   "sha": "919b70c25a7b9c0716b69ebbdc1c82e93a292ef4559e18d76190c40c08db0056"
+  },
+  {
+   "file": "part-e6fb71809869b2bcaaa77052.bin",
+   "bytes": 4468908,
+   "sha": "6721ad14e8d8ad28e63f18255efa4b2ad0b20046617692deb34a3f93080f59e8"
+  },
+  {
+   "file": "part-a045aa410bbf1366f57c4c61.bin",
+   "bytes": 541063,
+   "sha": "37bb5ee3ce763b71a52600fb228f1f0ce7ab4a88150aada6caf4c4f059d566bd"
+  },
+  {
+   "file": "part-e0cbaf5f3b08a31616d19cd8.bin",
+   "bytes": 764978,
+   "sha": "8c35f3194673fab3d68d6d123be0962ef66574a5e9b3f81dd4443ccd2321cd08"
+  },
+  {
+   "file": "part-f08d83e1c3d907dc89d9403e.bin",
+   "bytes": 425421,
+   "sha": "4962ec615d39466dcfdebab606ea17c07122a6968a9815c5c65c96f1f4a15259"
+  },
+  {
+   "file": "part-03f548325894933ea4c97e56.bin",
+   "bytes": 5432351,
+   "sha": "42a36fe6f913b8b0e4a5622ae61e9d247d65c7941c1a13f4bb7d5547a2f56831"
+  },
+  {
+   "file": "part-dcde1bd1ea6592934218d257.bin",
+   "bytes": 2320049,
+   "sha": "8e2e0766324a61424f42e0755380d046aee619c4d2c7083b76667db8b65ef6ad"
+  },
+  {
+   "file": "part-d697a9b40c492612a7e6075b.bin",
+   "bytes": 3261251,
+   "sha": "7b9932f5080f87e22bd0384451efa05d4807a5d7f473f93844b2d33ebaef46e7"
+  },
+  {
+   "file": "part-bcdeda6f5ebef4bac8666205.bin",
+   "bytes": 650753,
+   "sha": "3dab0cb8e13c99e20b6611ebd97320488b581941556aa0b2474b5d52a888ac6a"
+  },
+  {
+   "file": "part-7d9afcd897216e2ec0a6f7ed.bin",
+   "bytes": 3046119,
+   "sha": "ee8a7aa54009a7c9bfd9f0e44dce6cf6c1a2b9b4c74f6390c0653a37b6d5a8f6"
+  },
+  {
+   "file": "part-e7a75c87e990a0973742c79d.bin",
+   "bytes": 5366936,
+   "sha": "9b38e038d4f76e267fa2a1728855ad316ce318e8d3f8e0c844f735d946a25c41"
+  },
+  {
+   "file": "part-cdcff4c72c44fe9e36e4e213.bin",
+   "bytes": 415696,
+   "sha": "1fdbd3f868ea31c5baa454914636a8bc22de535558be1fd189a1df018484067f"
+  },
+  {
+   "file": "part-75b8d4c8c1576a8d258ece7b.bin",
+   "bytes": 451229,
+   "sha": "ee92c6adb78c9736e535174c026856b82d291de2c4fd9efb5f68d31277b34d68"
+  },
+  {
+   "file": "part-d457c5b0a641857ce97e1a75.bin",
+   "bytes": 495550,
+   "sha": "01b3cb8f27ece36a78b9725ad6c2a7dde486b536e861112c9cc74794efacb31c"
+  },
+  {
+   "file": "part-1ee2c7f72390a66d3190da7c.bin",
+   "bytes": 343986,
+   "sha": "92e25af5e31da9764c8dbf3981e1043ae7d3e8091a9d1178fb3a4203a2168f61"
+  },
+  {
+   "file": "part-981991e0b1adcfbf657ce5c9.bin",
+   "bytes": 447922,
+   "sha": "49af4eab4c70e809a4d4e17e453a091846762a18f60aa09ca3d63a971e23eac7"
+  },
+  {
+   "file": "part-d060cc27ab3ad5f4bb134a70.bin",
+   "bytes": 260020,
+   "sha": "4b73d46323c38df194e2f49ecae729ad09e0049c592b4618c54a6028faebdb2a"
+  },
+  {
+   "file": "part-f7f05bd71e5091328f5c1751.bin",
+   "bytes": 795358,
+   "sha": "1a20644b533b830fd3a2a2ae30f2aa56708357bf9bd88412da1b9ae28f2efd15"
+  }
+ ]
+}

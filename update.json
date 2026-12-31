@@ -1,8 +1,21 @@
 {
- "version": "0.13.1",
+ "version": "0.13.2",
  "shell": "45.8.2-1",
- "notes": "BETTER\n- If a connection to a friend gets stuck, the game says so and offers to start again with a new code.\n\nFIXED\n- Joining a friend could stop at “Your friend is not here yet” although both games were connected.",
+ "notes": "BETTER\n- Updates are much smaller from now on. Only what has changed is downloaded, and the menu says how much that is.\n- This is a small step before a bigger update. The menu offers that one right after the restart.",
  "log": [
+  {
+   "version": "0.13.2",
+   "lines": [
+    [
+     "Better",
+     "Updates are much smaller from now on. Only what has changed is downloaded, and the menu says how much that is."
+    ],
+    [
+     "Better",
+     "This is a small step before a bigger update. The menu offers that one right after the restart."
+    ]
+   ]
+  },
   {
    "version": "0.13.1",
    "lines": [
@@ -356,11 +369,11 @@
    ]
   }
  ],
- "page": "dda4f4c3f1b0e91025620efe85b280a766391480352ea1c56b596717c8779733",
+ "page": "55da6d5a040df06f637fbcd07b8c4d961d28c1df8063861bea3e3b64ce4e1962",
  "game": {
-  "file": "game-0.13.1.bin",
-  "bytes": 939762,
-  "sha": "91b958ef361555a20b4c80a5884f6b259d734899072e9984cc730a78fc1c8998"
+  "file": "game-0.13.2.bin",
+  "bytes": 941018,
+  "sha": "ea8aa6a4cb897b5ce49bb6957046e0a7857bbf53a4749e2769f83f6957e7fb73"
  },
  "data": {
   "file": "data-3049e82d700354f4.bin",
