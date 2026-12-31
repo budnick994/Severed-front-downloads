@@ -1,8 +1,37 @@
 {
- "version": "0.14.0",
+ "version": "0.14.1",
  "shell": "45.8.2-1",
- "notes": "NEW\n- Friends list. Add a friend once with their friend code, see when they are in the game, and invite them to a match with one click. The invitation pops up in their game, also into your campaign.\n- Every PDW has its own shot, made from real submachine gun recordings, so you hear each round of a burst.\n\nBETTER\n- You can have up to 40 units in a battle. It was 26 on small maps and 32 on the 700 m map.\n- You can train engineers again even when your army is full, up to two squads, so losing them no longer stops you from building.\n- The skirmish page lies over the map you are about to fight on, seen from above, like the online lobby.\n- The edge of the fog of war is even. No more dark slits, bites and hard corners where a house or a rise blocks one soldier's view. Hold V to see exactly what a spot can see.\n- Tanks, IFVs and APCs take much less work from the graphics card at Ultra and Cinematic, and look the same.\n- Birds and insects call only now and then, and fall silent when there is shooting nearby or the game is paused.\n\nFIXED\n- Footsteps and burning wrecks no longer have bursts of static in them.\n- The largest maps stayed empty in the online lobby.",
+ "notes": "BETTER\n- Enemy rifles and the machine guns of both sides have new, punchier shots up close. Your machine guns also sound better from far away, with a deep thump instead of a blur.\n- Buildings can no longer be placed on roads, so supply trucks always have a way through. This goes for the computer too.\n- Recruit is easier: the enemy rarely attacks there and sends no help when you attack one of its places. Its income is the same as yours, as on every difficulty.\n- No more bird sounds on any map, including the gull-like call heard when zoomed far out.\n\nFIXED\n- Two trucks that met in a narrow gap blocked each other. Now one turns back and drives round.\n- After a battle with or against a friend you can now choose which survivors join your army and who leads, as after a battle alone. It also counts for your rank.",
  "log": [
+  {
+   "version": "0.14.1",
+   "lines": [
+    [
+     "Better",
+     "Enemy rifles and the machine guns of both sides have new, punchier shots up close. Your machine guns also sound better from far away, with a deep thump instead of a blur."
+    ],
+    [
+     "Better",
+     "Buildings can no longer be placed on roads, so supply trucks always have a way through. This goes for the computer too."
+    ],
+    [
+     "Better",
+     "Recruit is easier: the enemy rarely attacks there and sends no help when you attack one of its places. Its income is the same as yours, as on every difficulty."
+    ],
+    [
+     "Better",
+     "No more bird sounds on any map, including the gull-like call heard when zoomed far out."
+    ],
+    [
+     "Fixed",
+     "Two trucks that met in a narrow gap blocked each other. Now one turns back and drives round."
+    ],
+    [
+     "Fixed",
+     "After a battle with or against a friend you can now choose which survivors join your army and who leads, as after a battle alone. It also counts for your rank."
+    ]
+   ]
+  },
   {
    "version": "0.14.0",
    "lines": [
@@ -414,11 +443,11 @@
    ]
   }
  ],
- "page": "bdbaaa96ec99a7d42ce3bf2f1baefe357b1bbbb84dd0c0244bb1823147a9d869",
+ "page": "a538a147c59a2c4353bc1831da5881b4c4cfd0f3e3e4d4b0331dd05d84887e4e",
  "game": {
-  "file": "game-0.14.0.bin",
-  "bytes": 948811,
-  "sha": "2e06c6dc6c225fe351c97b990dbbbfed566c4ba6a141b7a7ea7577ada90d1ec2"
+  "file": "game-0.14.1.bin",
+  "bytes": 949141,
+  "sha": "a326f684f4eb88cb00cc99a5e4f5ed76842827a970200c075384f0c72fdc1d88"
  },
  "parts": [
   {
@@ -602,14 +631,9 @@
    "sha": "ac4f56f3587dfcd745711abc41a04a7d26b17ff15c1bc183eebad78eecd40b83"
   },
   {
-   "file": "part-dd79dba3fedb3abaff270079.bin",
-   "bytes": 492009,
-   "sha": "6fa6f9b454456fa40b2150af047c9b57ea432cb1c312962fcb723da3b2bfb721"
-  },
-  {
-   "file": "part-75b8d4c8c1576a8d258ece7b.bin",
-   "bytes": 451229,
-   "sha": "ee92c6adb78c9736e535174c026856b82d291de2c4fd9efb5f68d31277b34d68"
+   "file": "part-7b4f53adfa7da120f975c6a3.bin",
+   "bytes": 763529,
+   "sha": "73e0347f761857ac0344d30505ccf3c2494817fdfbde279e91e2d560d20aa94f"
   },
   {
    "file": "part-d457c5b0a641857ce97e1a75.bin",
@@ -622,9 +646,9 @@
    "sha": "8b23d0e3a06c111a368d28b47ac479fe35c6aba53262c2193718bf7f8b19f491"
   },
   {
-   "file": "part-9c41b8a4c85b50a9d735883c.bin",
-   "bytes": 858087,
-   "sha": "af8d2b4656eb1b7bdeb05bb5048daf5cbab45931a1e48d0ac1c2fef0d9789a8c"
+   "file": "part-ae17e2647eb25db04c8b201c.bin",
+   "bytes": 864183,
+   "sha": "29c7d1b48194221c2d6a6cfac7e12c7342c457c0616d990008ab485af2cea6d5"
   },
   {
    "file": "part-e4ebffe14b685f49a95eb473.bin",
@@ -632,14 +656,14 @@
    "sha": "f62a10dc5e9e927771f22aa8e538d29150605821305304bf1514c02926598504"
   },
   {
-   "file": "part-d060cc27ab3ad5f4bb134a70.bin",
-   "bytes": 260020,
-   "sha": "4b73d46323c38df194e2f49ecae729ad09e0049c592b4618c54a6028faebdb2a"
+   "file": "part-678e20c0a4d99831844280cd.bin",
+   "bytes": 274524,
+   "sha": "9693ee78e869c8b50cf8803d3705b00e9f9b5d136ae42a5deffa5057e1bd86ff"
   },
   {
-   "file": "part-88656e7fba5c0ef14384e520.bin",
-   "bytes": 793251,
-   "sha": "15833b638b4856755f7ab464054d622b50be5f8695d30181815dfa9b27ff178b"
+   "file": "part-a6c972c2095327b23090eb79.bin",
+   "bytes": 742419,
+   "sha": "5ce6033d0f943c81971060f20626df57aa4d72c3b6139b883ecab85b1f3ecb06"
   }
  ]
 }
