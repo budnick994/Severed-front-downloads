@@ -1,8 +1,93 @@
 {
- "version": "0.16.0",
+ "version": "0.17.0",
  "shell": "45.8.2-1",
- "notes": "NEW\n- Every area of the campaigns has a layout of its own: one big city, two rival cities, towns in a row, a harbor shore, open country. Hilltops, farms and crossroads can be control points.\n- Your units answer in a real voice when you pick them or give an order, and report what has just happened. Snipers whisper, far-off units use the radio, the wounded call for help.\n- Demolition team. Three soldiers who creep up to enemy buildings, guns, bunkers, obstacles and bridges, set a charge and run before it goes off.\n- Every rifle squad has a grenadier. He gets at men behind walls, in trenches and at windows, up to 50 meters away, and the Grenade order now reaches that far too.\n- Rally points. Click a barracks, war factory, HQ or forward base, then right-click the map: its new units go there. What you train with a building selected is trained in that building.\n- Demolish what you built and get half its cost back. Press L, or Demolish in the Build tab, then click it. Drag across sandbags, wire and tank traps.\n- Recon teams and sniper teams of both armies have suppressors on their guns, with hardly any muzzle flash and a much quieter shot.\n- Buildings have a back door. Squads go in and out by the door the enemy can't see.\n- The game has a new icon.\n\nBETTER\n- Village and River valley are rebuilt and almost twice as wide, with hamlets and farms on the way for each side. River valley now has three bridges and two fords.\n- Campaign maps are bigger and grow as the front nears a capital, from 640 m to 1.5 km. The bases no longer always stand straight across from each other.\n- Skirmish and online maps start at 600 m. The 420 m and 500 m sizes are gone, because they left no time to dig in.\n- Large maps, long battles with much shelling and close views of shelled towns run more smoothly.\n- MG nests, AT guns and mortar pits can only be built within 60 m of your HQ, a finished forward base or a town you hold. In team matches each player can have fewer guns and bunkers.\n- Smoke gets your squads across. They run on behind it without stopping and come out together, and the enemy needs a moment to notice them.\n- Infantry no longer runs back and forth under fire after an order. They set off at once and never go back to cover behind them.\n- The clinic's ambulance drives to wounded soldiers by itself. Its medic gets them back on their feet, also when a whole squad is down.\n- Click your barracks, war factory, HQ or forward base to see only the units it trains.\n- The top of the screen shows how much supply you earn each minute.\n- Your UAV shows enemies and lifts the fog exactly as it passes them, each place for 8 seconds.\n- Battle music passes from one piece to the next on the beat, and no longer breaks off in the middle of a battle.\n- Weapon caches are rarer. About one battle in three has one, and never more than one.\n\nFIXED\n- The first seconds of a battle no longer stutter.\n- Vehicles find their way around guns and parked vehicles, and two that meet head on get past each other.\n- Earning a squad as a reward for an objective no longer stops the battle.\n- A squad on Hold stays in its trench, and soldiers pulling a wounded mate to safety no longer get stuck behind a parked vehicle.\n- Late in long battles, new damage to houses could stop showing.\n- Soldiers and rebels hold the front of their rifle properly, without hands going through it.\n- On the page for dressing soldiers a face or hat no longer changes the uniform, no choice shows up twice, and the rank fits on short sleeves.",
+ "notes": "NEW\n- The game opens with a front being severed, with music of its own: Vesgrad is surrounded, falls out of the campaign map and leaves a hole in the new title. Any key skips it.\n- Every country has a statue of its own in its towns, and water towers stand over the rooftops. Market stalls, white vans and bicycles fill squares, streets and yards.\n- Desert maps have new buildings: sandstone town houses with wooden bay windows, a large courtyard inn, and an old fort with corner towers that you can hold.\n- In campaign battles with friends, a field deputy leads the second enemy HQ and fights in a plainer style than the commander. Enemy HQs carry the name of who leads them.\n- Friends who fight a campaign with you can read the war diary too, with its photos. The page of each day opens for everybody.\n- Options, Controls shows a keyboard with everything each key does. Click two keys to swap them.\n- A Frame rate tab in the report after a battle shows your frames per second and every hang. One button sends it to us, and nothing is sent without it.\n- After a battle you can send us how both sides played, with one button under Statistics or Frame rate. It helps us improve the enemy commander. No names, and nothing is sent without your press.\n\nBETTER\n- The campaign map is redrawn: a footprint for every settlement, new mountain ranges, woods and palm groves, clearer place names, and attack arrows in one clean shape that say whose they are.\n- The campaign map shows when a cut-off area surrenders, why you can't send supply somewhere, and with friends what each of you really starts with.\n- New lettering all over the game, sharper than the rounded one: title, menus, campaign map and battle.\n- The game needs about two thirds less graphics memory for soldiers, weapons and vehicles, which helps most on cards with 8 GB. They look the same.\n- What is outside your view is no longer drawn, which helps most when you zoom in on a busy battle.\n- New models for both BLUFOR rocket launchers, the Sledge and the Brickbat.\n- Desert campaign battles with friends bring less enemy armor.\n- On desert maps the fuel depot looks like a desert oil station.\n- The arrows in the after-action report are drawn as one clean shape each.\n- The full speed test says how much time is left, and that its swaying camera and changing picture are intended.\n\nFIXED\n- Orders on the keys ` = [ ] and \\ can be added to a chain with Shift. While units are selected, these keys no longer train a unit.\n- The skirmish page starts on the new, larger Village. In 0.16.0 it could still pick the old small one.",
  "log": [
+  {
+   "version": "0.17.0",
+   "lines": [
+    [
+     "New",
+     "The game opens with a front being severed, with music of its own: Vesgrad is surrounded, falls out of the campaign map and leaves a hole in the new title. Any key skips it."
+    ],
+    [
+     "New",
+     "Every country has a statue of its own in its towns, and water towers stand over the rooftops. Market stalls, white vans and bicycles fill squares, streets and yards."
+    ],
+    [
+     "New",
+     "Desert maps have new buildings: sandstone town houses with wooden bay windows, a large courtyard inn, and an old fort with corner towers that you can hold."
+    ],
+    [
+     "New",
+     "In campaign battles with friends, a field deputy leads the second enemy HQ and fights in a plainer style than the commander. Enemy HQs carry the name of who leads them."
+    ],
+    [
+     "New",
+     "Friends who fight a campaign with you can read the war diary too, with its photos. The page of each day opens for everybody."
+    ],
+    [
+     "New",
+     "Options, Controls shows a keyboard with everything each key does. Click two keys to swap them."
+    ],
+    [
+     "New",
+     "A Frame rate tab in the report after a battle shows your frames per second and every hang. One button sends it to us, and nothing is sent without it."
+    ],
+    [
+     "New",
+     "After a battle you can send us how both sides played, with one button under Statistics or Frame rate. It helps us improve the enemy commander. No names, and nothing is sent without your press."
+    ],
+    [
+     "Better",
+     "The campaign map is redrawn: a footprint for every settlement, new mountain ranges, woods and palm groves, clearer place names, and attack arrows in one clean shape that say whose they are."
+    ],
+    [
+     "Better",
+     "The campaign map shows when a cut-off area surrenders, why you can't send supply somewhere, and with friends what each of you really starts with."
+    ],
+    [
+     "Better",
+     "New lettering all over the game, sharper than the rounded one: title, menus, campaign map and battle."
+    ],
+    [
+     "Better",
+     "The game needs about two thirds less graphics memory for soldiers, weapons and vehicles, which helps most on cards with 8 GB. They look the same."
+    ],
+    [
+     "Better",
+     "What is outside your view is no longer drawn, which helps most when you zoom in on a busy battle."
+    ],
+    [
+     "Better",
+     "New models for both BLUFOR rocket launchers, the Sledge and the Brickbat."
+    ],
+    [
+     "Better",
+     "Desert campaign battles with friends bring less enemy armor."
+    ],
+    [
+     "Better",
+     "On desert maps the fuel depot looks like a desert oil station."
+    ],
+    [
+     "Better",
+     "The arrows in the after-action report are drawn as one clean shape each."
+    ],
+    [
+     "Better",
+     "The full speed test says how much time is left, and that its swaying camera and changing picture are intended."
+    ],
+    [
+     "Fixed",
+     "Orders on the keys ` = [ ] and \\ can be added to a chain with Shift. While units are selected, these keys no longer train a unit."
+    ],
+    [
+     "Fixed",
+     "The skirmish page starts on the new, larger Village. In 0.16.0 it could still pick the old small one."
+    ]
+   ]
+  },
   {
    "version": "0.16.0",
    "lines": [
@@ -818,157 +903,172 @@
    ]
   }
  ],
- "page": "1476c56ea060252f0988a7957104e0626851cf9ead20739066f1ad345a2938d9",
+ "page": "2a6deddde3da2cb4497c656e312edb3bd1dd463ccfce08daafba6d90e2f128f3",
  "game": {
-  "file": "game-0.16.0.bin",
-  "bytes": 1279566,
-  "sha": "f45af2c7b700b50dadc309780627203e0b032c260aa2dfa168ed67960312d184"
+  "file": "game-0.17.0.bin",
+  "bytes": 1316378,
+  "sha": "1324927ef98be64535498945c77057f609c264be357f04ae838051729a26911a"
  },
  "parts": [
   {
-   "file": "part-3ea1d73044f681d4bb28f14a.bin",
-   "bytes": 3178389,
-   "sha": "fadcf8ecd9b0fbe61474d3b1d610d9a9871611f53a5733c40d95dc20f39253c5"
+   "file": "part-f38c344e85a4a82b939fb93f.bin",
+   "bytes": 3179278,
+   "sha": "d794800e1b870b355869aab10deee15ee72eea07e59b0112e47533f9dc85fcc6"
   },
   {
-   "file": "part-99fd6db408c26bf58fa395c3.bin",
-   "bytes": 1245987,
-   "sha": "a6569dc859d22a1cb3065fda8b62e74b84e190878d9a65ea9d405538d5932147"
+   "file": "part-855edd9ec5e68d2c1805ac34.bin",
+   "bytes": 1245208,
+   "sha": "0cceb6a2d8b5abea6a5a1c65adce0f096a29ceebae40d35ebec7f6815229a6c1"
   },
   {
-   "file": "part-d729e30902f6033d7bd4a8a1.bin",
-   "bytes": 2117071,
-   "sha": "9b9b2483c2cde7c5617a662cbcda5f222b7f33389cbb0311ea055ecef81851d0"
+   "file": "part-a8528aac85d0940d4b7d18fc.bin",
+   "bytes": 4013151,
+   "sha": "eff84c2eb8acc9536a43d374961cbf6efee63f01a6eadb0e8c2a1e543468e214"
   },
   {
-   "file": "part-99b8f602a8ba766926166e4d.bin",
-   "bytes": 2387993,
-   "sha": "44351f90f64bdd3299fd49fc1c29c9cf1e13d6ece74366be5bbc768b1213d04b"
+   "file": "part-e901608eea82a978f2786d91.bin",
+   "bytes": 338820,
+   "sha": "8e355433892ae727f6228f104d6fcbc7b4a9cf839be91e4e2295fd37d73e9c34"
   },
   {
-   "file": "part-3dce19c9cf11c4a63f3a4dec.bin",
-   "bytes": 1328966,
-   "sha": "1b5d0cb0efa733d9924973920914a107cd552b50fd959f7aab7d9c6c49a01a2e"
+   "file": "part-1a2e949cb9159c582a89f399.bin",
+   "bytes": 1373856,
+   "sha": "a17a262c18cf5131d1ebe995308ef773f7a13630dd91ed02fcf5cae02f19392b"
   },
   {
-   "file": "part-9b88933d6bafb718cb50e132.bin",
-   "bytes": 590844,
-   "sha": "229eaab6bd0a74d8d98b63347dcd6339c0c45643cfe79fd3d1235570e9d153cd"
+   "file": "part-947908a9f731d625081a8b3b.bin",
+   "bytes": 1789195,
+   "sha": "ef210538a2d407d5c3f9e8e7edf7e57ed334ed651d0151fb5b3c527444170326"
   },
   {
-   "file": "part-56ea2a0d1736947354f1818d.bin",
-   "bytes": 2900349,
-   "sha": "898db5306ebd5fe1aa8891124b43796d4dc81a9c3af09292186ff93910c53abb"
+   "file": "part-fcc0da10d5643e6750e8fe86.bin",
+   "bytes": 856494,
+   "sha": "f6d87d1bc8adbc4476f0d1ef1ff26065ba1b0c41031e2f18793568626455481d"
   },
   {
-   "file": "part-b565e9f5c7f997aa94026b68.bin",
-   "bytes": 1034224,
-   "sha": "a529885f7beda9bf7f794d02684a6cfecf97672c56567919284f8279c9198efe"
+   "file": "part-39ca2dc92df272d5f1598415.bin",
+   "bytes": 414357,
+   "sha": "db91865808acc2f5c433cc72cea85fe9b26e5042eb7cd5b6de28608cb815f1d9"
   },
   {
-   "file": "part-98ce7b53f0d99204d30e1175.bin",
-   "bytes": 1617972,
-   "sha": "c1ecbded6580bd43e9655cab398ab26d4b755ab05262c84526cb350c9bea2c89"
+   "file": "part-0cd5eb3141aa040b8054068d.bin",
+   "bytes": 1231852,
+   "sha": "3e56ea676f5c08c40e02155c26b6f0292ea4fa27cd76c2fed83d06089d317ea4"
   },
   {
-   "file": "part-5aba67c72e379c4bd1e33913.bin",
-   "bytes": 1739157,
-   "sha": "9ae88363cee9be7e97e408ffcad0a94cf43758da5191151036db1847f1f7ccf1"
+   "file": "part-0d9536224660b30cde0c55b6.bin",
+   "bytes": 1019441,
+   "sha": "5b2727ca60621f90847518c3229499563538173dc20a338aea4cf7b63b4caf27"
   },
   {
-   "file": "part-7088e1cf7fd7213bfca8f86e.bin",
-   "bytes": 1864303,
-   "sha": "a6b17b5cb27e086e7c29201301302130ea6f9119759040a918c62cf619dceefa"
+   "file": "part-db105c7a4aa43942384838e6.bin",
+   "bytes": 1594279,
+   "sha": "ccf336479585ae79cfff333c53f3a55eaf7373621d18d3d6cac99fef7c415601"
   },
   {
-   "file": "part-d600c6b1d8c7cacd5c12fea6.bin",
-   "bytes": 1789780,
-   "sha": "24015d4c73c2006a010be1c1839e34b9f1ae335fb1c264c9b1d0678f28d746ba"
+   "file": "part-9aee2ebd065a3856155c4808.bin",
+   "bytes": 1710813,
+   "sha": "8884f60b398ec8a803c26212635b9bee9759eea9cc4d0033cc7fd390bbe10507"
   },
   {
-   "file": "part-3b2d7638bebae58ecda27e63.bin",
-   "bytes": 4895881,
-   "sha": "daf4de779bb3acce0b55565b9773b877cd7dd8a53bb148ee513239fbc61f1705"
+   "file": "part-9d97588648a83b73aebfb6ac.bin",
+   "bytes": 1833249,
+   "sha": "0dc9e4b7572fbd590f8cf813db17d5cd922311fbee9a4ddd049e7348282ad8e4"
   },
   {
-   "file": "part-3c8cd8654c50f588e3a09461.bin",
-   "bytes": 5160541,
-   "sha": "67705849983281d6027f5e1a69ff77bc9440ad2a679f50a0e5c7589bdda8c1d1"
+   "file": "part-e73a88ec6d4083d24f2c46ca.bin",
+   "bytes": 1764799,
+   "sha": "39381d32470b1e30f05614d5384f7ebbdd0349212208768d9f7e748ae288d4e6"
   },
   {
-   "file": "part-f1784679ae3eb149e0b1c361.bin",
-   "bytes": 1927426,
-   "sha": "933e785677222b7803e3c54bb97f0e42cd19f4b3c857ab83d307c50725c98bd5"
+   "file": "part-c87e497df81145e0a5654982.bin",
+   "bytes": 5062777,
+   "sha": "ddc595b02e3ea6e35131f618b78195cc7a24715a86f9cb7c8f741f946c2a5c22"
   },
   {
-   "file": "part-5de4b311f280b8f4bcdde2d2.bin",
-   "bytes": 3201585,
-   "sha": "78baddbaa3ea7f97db9418caaee567169248a51017b56d4652edf960e5a6d1ca"
+   "file": "part-e1eb01c52a42dca23cafe1c3.bin",
+   "bytes": 5169262,
+   "sha": "455fbce00d48ebe11570c406d64b6cefec42b71bfed737906dce254a95407e92"
   },
   {
-   "file": "part-2f992c769af8da0ff3642ae8.bin",
-   "bytes": 3341204,
-   "sha": "ae88a28784c9056713a1b4a097a618aee2431c571d74d56d3dff91a64298702c"
+   "file": "part-b0f33dd1687de479b5ca5a70.bin",
+   "bytes": 1565443,
+   "sha": "a597c0e21877fdc9c7383bad8b09cb8d276e2a57bff326d9b3df18585f4f013f"
   },
   {
-   "file": "part-3068cff7eae40ad6f0627258.bin",
-   "bytes": 5170832,
-   "sha": "ce370b636832d7e163d0b8ce5c6284cdbc803bcc9eafc5df281b4f97f4113797"
+   "file": "part-f4b18bc58bf3f86dc101f4da.bin",
+   "bytes": 3150750,
+   "sha": "05a256fc953e5c24418c1af9e21ccf5b4e363543d00c2c9bc58f9f78a93d71fa"
   },
   {
-   "file": "part-5dade2a08709d448a14844c5.bin",
-   "bytes": 3716817,
-   "sha": "9398386c182d95f1e421b4ccd24a66a5304c27468f15416b25abf65515e501e0"
+   "file": "part-0cd62828214f37226d09eafb.bin",
+   "bytes": 3297113,
+   "sha": "196b25830e6fdb2fe5e48c3a03f3bd4332b82686124d1fb1b44a1fb7d0f9f783"
   },
   {
-   "file": "part-2091aadac3ad7583d9b40810.bin",
-   "bytes": 5349822,
-   "sha": "58171953ce36d4e565c0cadac6e3c024c4ce2cd94dcc0859d13123a0a615f0da"
+   "file": "part-fcd904441a41f0c3a87865a3.bin",
+   "bytes": 5095360,
+   "sha": "608278cef3c540b737c541ff3a577f9cfde3ebe93056175de0b5b5360fb5e266"
   },
   {
-   "file": "part-2750284dcc7afbd4134468b9.bin",
-   "bytes": 5412293,
-   "sha": "f18a84641096470f594a5494ed63b6cd68b55ac41087822853bfcc499f91daea"
+   "file": "part-d37d31c82d5392c73a070cfe.bin",
+   "bytes": 3649362,
+   "sha": "b60477caeb1f9b20a7437b3cbd0290da132ecd5b63b0309810a50a083106aef1"
   },
   {
-   "file": "part-8f29b5f944a0f19eb01d2046.bin",
-   "bytes": 1293262,
-   "sha": "901bfd893a2588fe0cba9bcbed83cdd81cc23aaee2e29fe56bf7e5248243982c"
+   "file": "part-a4eac4c7dd01bbe789129f8b.bin",
+   "bytes": 5263092,
+   "sha": "631b5d197962f8a45479673dd8bde8aa1dff235557d588b61653a08e67989051"
   },
   {
-   "file": "part-a192f201d473afa2782812d3.bin",
-   "bytes": 633513,
-   "sha": "e912a55af19257ec8cab31f8f7602958f157242f960b64e23c2400e50e011bdd"
+   "file": "part-dc576de08a72fa4362d0f2d9.bin",
+   "bytes": 4934777,
+   "sha": "76978391241f50e7bbdf0c3091e32b9b9471d25e5334ef2f4acaf7d9d2945962"
   },
   {
-   "file": "part-f4d836a7733bf15453a72242.bin",
-   "bytes": 968338,
-   "sha": "0603438ead09c77d73009deab099f7181883d01c2ffeceb5ff2dd8b805ea137a"
+   "file": "part-d17b5499f123e066f5ce624d.bin",
+   "bytes": 754940,
+   "sha": "18e4269c1cafaa30d1e395d637ec0be8567c965f53586058c27a732d3963b407"
   },
   {
-   "file": "part-c8e195532eb3597cf38ca2d6.bin",
-   "bytes": 906530,
-   "sha": "3fdd18866b2860dc515534ca3cad51109333ff41ac563c7be24e0ce86c99328c"
+   "file": "part-27e41683b8a838c300d6eecf.bin",
+   "bytes": 919389,
+   "sha": "da886df5c6e42eff44329d1e22d3878dfafc21a17b89a0307fbe261a8b53da8d"
   },
   {
-   "file": "part-d2e7f69c0b5771cc84fc700f.bin",
-   "bytes": 671969,
-   "sha": "64e0d3c4c1a1347a69983cc4f210a175104c2bfdaf6d31526c2a55a3ad876e2b"
+   "file": "part-8e7528754bfc2faccd047f11.bin",
+   "bytes": 626277,
+   "sha": "6c3822dff0bf4724b9e5850aa33bc5f2885e24141105e69cf39f78aa464241ee"
   },
   {
-   "file": "part-a00c0f923d5e52c1d7a5a250.bin",
-   "bytes": 904869,
-   "sha": "eda7def16b61584d0bdf910441030367136d13f91959394789244baa8aa9add1"
+   "file": "part-b51d381f85654302c6fa6793.bin",
+   "bytes": 960506,
+   "sha": "d80ae6223ffb8fc9e8a5845671ecffc5fb2def5df4c15988e5e2a386e202710c"
   },
   {
-   "file": "part-4813bdb5788a9a8c9d62ea0e.bin",
-   "bytes": 1317902,
-   "sha": "beb8fc7eff539d7628d41277c1f4a692f9fbe8bfc94538c9757e19cfc9a828d6"
+   "file": "part-309f9fd4df8e04c57b824508.bin",
+   "bytes": 900154,
+   "sha": "3c3b3c87740c148cc7d5e66f9e66e086fd8c6afaf36f06cb1bb4c714fa7f4ece"
   },
   {
-   "file": "part-9ca7d0e827e71252f1b0ab2b.bin",
-   "bytes": 2071176,
-   "sha": "ac1eec6f039b9e2d0eb7b8362c3c6ea6773e8c81aaad11582a194338256343de"
+   "file": "part-a96b02b9584cd03f0d7d5834.bin",
+   "bytes": 668428,
+   "sha": "b8cf94654144f870bb2fe7547c1be643192aea26cddc17cddceb5097bcfa2387"
+  },
+  {
+   "file": "part-700a7d4142f747a1ca51a66f.bin",
+   "bytes": 888040,
+   "sha": "674ea6842256d108d82300cea5c6edefc9a27b6cd1e8f5010bb73a06b47e3e1b"
+  },
+  {
+   "file": "part-21e703edd5ef26bb4544a340.bin",
+   "bytes": 627980,
+   "sha": "0416757ef8d5fbdc86935ea45e2bb0215620b296844f225932c18f0c1cd90241"
+  },
+  {
+   "file": "part-734072ae7bf69d812fd0e074.bin",
+   "bytes": 2692547,
+   "sha": "3678f0abb027356134ceaa4cd808a9f7e59bb1037eb61f17d1015e158df7f43a"
   },
   {
    "file": "part-8860e95e2a4ba56840477dc4.bin",
@@ -976,124 +1076,149 @@
    "sha": "90411febb0b3684ab99ee175fe29ba82f46e1589462d61b08f158c55d8d77203"
   },
   {
-   "file": "part-c1b31566e18e12673d956906.bin",
-   "bytes": 324643,
-   "sha": "44a57a113c2b4c9cd6fc8aa8dfb2e3997504149266da4f7379f94e187d1c8586"
+   "file": "part-61b1fcb8c34b92f83a3dbb13.bin",
+   "bytes": 314463,
+   "sha": "8db358825308aeb956fa3bd9e464ee103cba064a7d44266d4d3df578a75233c4"
   },
   {
-   "file": "part-5481ff46787b9a515c9dba22.bin",
-   "bytes": 4885627,
-   "sha": "246a05fcc1c64a838e2f7c2cac5fab888689dad138a067fff6d20d592f02483f"
+   "file": "part-29819df3331aadc1b9797f8e.bin",
+   "bytes": 4826388,
+   "sha": "1291b87d0183d628ab33f127dc7dcb7eda3570f02dad99bb92ca8d32c9a8a0f0"
   },
   {
-   "file": "part-7938b4ae3346f0ebc25d461f.bin",
-   "bytes": 612096,
-   "sha": "130856d99aa0dab7b3944c5f8e6a29c7b6a073506cb75c7b2bdc4f3e2093be86"
+   "file": "part-d40d2417893db78520807d7f.bin",
+   "bytes": 945221,
+   "sha": "d2efe067a675817fc6a3323c8f356f5d9a6928f82e9c96d51bd5d48f4f8cf32c"
   },
   {
-   "file": "part-068c6da34c2efe4893cd459c.bin",
-   "bytes": 1561700,
-   "sha": "950c22c0868d040b8636f86d16640dec3a5b26330fcc4c89c3aeb5e87e4e379d"
+   "file": "part-cf80ccbafc93103676c4d3f5.bin",
+   "bytes": 1212342,
+   "sha": "882bbb4ca96ab0cba333b1a64561c8f10290a272dda527908a1204b8c278f172"
   },
   {
-   "file": "part-4efb3568f4b37a1a60db0d8d.bin",
-   "bytes": 982341,
-   "sha": "48c8712d14e16e2955127da888a0c8d290429418aa77489438809c85ae580a7d"
+   "file": "part-8f131658c95dc3f23f81c0b7.bin",
+   "bytes": 1160192,
+   "sha": "e9764fe32020a54dc93af63ee79c4ce35f274483ffda2c1170528c533da8ab31"
   },
   {
-   "file": "part-9022377ef515fbbd0ed78a0a.bin",
-   "bytes": 2428895,
-   "sha": "0610043b31d37ba94d0a45e72e914e6600e6571a9cffa616e3c767ba25813662"
+   "file": "part-f5ddad0bd8be402c33c1dab0.bin",
+   "bytes": 2140850,
+   "sha": "1959c266b1498f636bd42f4f9e3f3ad64bc781f0899b0e03a8c9e3a3f90dfafb"
   },
   {
-   "file": "part-f7482daeb8f17a586033b0bc.bin",
-   "bytes": 349265,
-   "sha": "2ed52bae28fbd297cac7850686319f384341aade58ad985f00a44cf36293e42a"
+   "file": "part-e67579dd4ab74e4c0f479223.bin",
+   "bytes": 339679,
+   "sha": "518f418875df393c28ab0a259e9db2f469ce02066a223c8bd52c9cee6c2c689e"
   },
   {
-   "file": "part-9e4809350f2890d452d1f45a.bin",
-   "bytes": 5114613,
-   "sha": "e710cf37b46af3facdb4452a0904324636f2bef8098687d6862c21958a079856"
+   "file": "part-2457f4fbb6bc98f9701fdca5.bin",
+   "bytes": 454408,
+   "sha": "e2ee7073b6a4351024ea05548788458e520089e82693c93337dabee3fdb70301"
   },
   {
-   "file": "part-5f14cecdab2ddb36df26c5cd.bin",
-   "bytes": 445638,
-   "sha": "649f7ccd2b3f34165170572fa62c7ee581a3fdc29335dcfc1141382972373354"
+   "file": "part-57c9ff16bc3637b1afa4bcf5.bin",
+   "bytes": 667933,
+   "sha": "f3fc6f804925067eb2aaf79035aaab54f0a7da116db1c37007b475fd3b37074c"
   },
   {
-   "file": "part-575194907c2dbbe54c0b1b4f.bin",
-   "bytes": 4415458,
-   "sha": "0ebf675bd4830071e9933b43e35704bfa1722501628151e97fa9da30407b0ec1"
+   "file": "part-27e3f2fe0d1e2bc7b9f23834.bin",
+   "bytes": 1244780,
+   "sha": "a34746003d55e3890ffe53cc6187732a099eeda57b39545cefd5085f3daae3cd"
   },
   {
-   "file": "part-e6fb71809869b2bcaaa77052.bin",
-   "bytes": 4468908,
-   "sha": "6721ad14e8d8ad28e63f18255efa4b2ad0b20046617692deb34a3f93080f59e8"
+   "file": "part-f64995a7e93a01f62b5b6234.bin",
+   "bytes": 675120,
+   "sha": "dd3ca4e4b518dc4cd831c259e15e46fa74b4ea778ef13784783ad0d2059bed06"
   },
   {
-   "file": "part-a045aa410bbf1366f57c4c61.bin",
-   "bytes": 541063,
-   "sha": "37bb5ee3ce763b71a52600fb228f1f0ce7ab4a88150aada6caf4c4f059d566bd"
+   "file": "part-13744e692b11ca4de917c962.bin",
+   "bytes": 4901664,
+   "sha": "d34b8d36878fc6c1035ade3899d932699cf40711c5996d56a048c0d8252147f9"
   },
   {
-   "file": "part-aae6dabbfd8da80cdd497f0d.bin",
-   "bytes": 551979,
-   "sha": "14902c1daf222dec1e1664203d1d29b2b7beb5045b061161ff1278868d49559e"
+   "file": "part-b31e6bc1d23727c982d450f2.bin",
+   "bytes": 839288,
+   "sha": "1c3c8f4671674d59ec9fd5d7a5b7d60089876077e5112e4cb29956fed850f11b"
   },
   {
-   "file": "part-ea5d14c5551f0792dc79a80a.bin",
-   "bytes": 5372948,
-   "sha": "380b6fb38b69e1557b24a076bf644b5e23fd2a1cf8213810120045bd02346351"
+   "file": "part-709868940000f65eeee51f0a.bin",
+   "bytes": 1275083,
+   "sha": "8a5d6d6076b80e18a1a522e432321c7d2ee78018009bb99babbf964d83a6dc77"
   },
   {
-   "file": "part-adbedbcf40809c241649eb55.bin",
-   "bytes": 1937753,
-   "sha": "2b0c09eeb288a9d76fc5af301e3cef066ea14a3b34efc91b0bec09d00e91033e"
+   "file": "part-29ebe53953629a57d48e5335.bin",
+   "bytes": 1123666,
+   "sha": "fb143444f6041197671cd2f3c1d63cfdb70d2ed813caf281e03007f3052bd0c3"
   },
   {
-   "file": "part-67b53f9d6e0d503bbfce5f74.bin",
-   "bytes": 1512547,
-   "sha": "af100c54c07c7aa0e862762fc503c70b01f34d4a05cfd43320a626dcd619ce55"
+   "file": "part-f987e26a34e770de11782953.bin",
+   "bytes": 4224264,
+   "sha": "f0122d32d2aac7b994944e1a5b604caa77c4e3f133c8a225a956496ad426b795"
   },
   {
-   "file": "part-59b6f984352376b29bd02610.bin",
-   "bytes": 443426,
-   "sha": "886b6fb1b8a4e17460aac975297e68ae76cbe3dce39669bfb2044aebed372e29"
+   "file": "part-eb4fc5d2a35868649741a28b.bin",
+   "bytes": 4848699,
+   "sha": "cdf79b6c802206d563217978df3ca973d9d50657bf839895576b2bcfb73454f7"
   },
   {
-   "file": "part-97bb4561734eb3f702e7441a.bin",
-   "bytes": 1893843,
-   "sha": "0cf97529212e9534c473af2d432617a701ea52ed4c9c01728e825deec6a0c463"
+   "file": "part-1116c67a27c884127090a2ca.bin",
+   "bytes": 655336,
+   "sha": "a329827661dc3f40e1fb1743ba507168253ed0534b9c2483fd2d83d35f428e55"
   },
   {
-   "file": "part-537de73377eb1dd9b2b8a320.bin",
-   "bytes": 1667988,
-   "sha": "d86a23f323498dd999f0e3889f4400067570f1dc1dd713efda76b7e5e3b0d58c"
+   "file": "part-a0dbff939c73cd6d0ea8930a.bin",
+   "bytes": 5284895,
+   "sha": "53db22d4e16f35cfe1de4bc5081d4283581efe209bf72c92ffb98dd109559bce"
   },
   {
-   "file": "part-d6b641421382643e452ab18b.bin",
-   "bytes": 1366704,
-   "sha": "00d421466789b866e5207ab0e849ce7ad60f46c57d5179b861ed72f215513b5c"
+   "file": "part-39c4d9470f9fd41c0b5334fd.bin",
+   "bytes": 2004320,
+   "sha": "05e57af48159e3e954fe0762b75cfd8ca49ca9383715e40326dba1c80484734b"
   },
   {
-   "file": "part-e25fd7ff91dec140e3558f48.bin",
-   "bytes": 5438465,
-   "sha": "91d8015bd14a5ddf6f96f4b1ee8dd64f13ca36c2b37fa5d4d12339bd4fbf6c34"
+   "file": "part-60738bc1a26e19ebe8f1f46b.bin",
+   "bytes": 1501364,
+   "sha": "a5662684ba94ba0731d0f22972ae745f83f04d0952d7dc6c8feec0f1f76cd19b"
   },
   {
-   "file": "part-82b2f425e0c97bc6819679fc.bin",
-   "bytes": 3063986,
-   "sha": "642737366f7815a186e3fcd3561910b7cb4671be2b2fee146205daaa76066d3b"
+   "file": "part-fe0c832088abd0cacea11301.bin",
+   "bytes": 435708,
+   "sha": "09075149f2a64bafa3403e72887f495d7d782d5280b161b098d86dfb35c95381"
   },
   {
-   "file": "part-cddcbfd07fcf3c404c936bee.bin",
-   "bytes": 3211587,
-   "sha": "921fe248cc2008e8dc8f5e71edc1f40479415c4bf2e8269644e288017e112236"
+   "file": "part-af9438ebe499fb8c62b81591.bin",
+   "bytes": 1869583,
+   "sha": "bc2930fb908fa4e921dbbc31b4eb4ad22c04f16ae3ed356b4c6f12016aa76e3d"
   },
   {
-   "file": "part-dfeb84b701bcce1eefcac085.bin",
-   "bytes": 604923,
-   "sha": "fd2e244de771dfbedbffd95299caecd7d32f7691abcb61171c53897fd481ae68"
+   "file": "part-d863fb297bcc748299884d2d.bin",
+   "bytes": 1654671,
+   "sha": "f3dad0fa06ce998b87eb2a50a00b15f4eedc67480b730ec0835bf03d3e3b4b03"
+  },
+  {
+   "file": "part-67acc39ad8b6807f47f1e621.bin",
+   "bytes": 1329704,
+   "sha": "ec755187175a181957be07cc45d8efc6156a8c384c7fd39f966db571d4655b83"
+  },
+  {
+   "file": "part-1ec7d3b595f8dcda74d79734.bin",
+   "bytes": 5385771,
+   "sha": "26956a07af39b886c9777bf96e2c6008e8394792d9e581a038c93b8d50c68ad7"
+  },
+  {
+   "file": "part-90b933728696a3e8b21088d5.bin",
+   "bytes": 628331,
+   "sha": "2a6d936c227f2ef60b4249d30052ae06d35f43df454a52b9f895c875c26a2a53"
+  },
+  {
+   "file": "part-f1375266431fca1a5edb12f2.bin",
+   "bytes": 2384539,
+   "sha": "5cbcaf56ef5026c503743239ee311a8a8b5af64a3a5e1e8ccc2774cda5acc0bf"
+  },
+  {
+   "file": "part-a1290ba376afdbb187ff90b7.bin",
+   "bytes": 3769996,
+   "sha": "2739602f979c31a3ecd88d957969edf24e24d63f9f9dcdde81aa219a8fc20fab"
   },
   {
    "file": "part-7d9afcd897216e2ec0a6f7ed.bin",
@@ -1101,29 +1226,34 @@
    "sha": "ee8a7aa54009a7c9bfd9f0e44dce6cf6c1a2b9b4c74f6390c0653a37b6d5a8f6"
   },
   {
-   "file": "part-4ce2dfa9d92e38197748c516.bin",
-   "bytes": 5394601,
-   "sha": "750cf606111e0cfb2264eb3fa3406aa0231ec3b048fae67750478161972dffee"
+   "file": "part-874877fe6639e73fb9a820f7.bin",
+   "bytes": 5340644,
+   "sha": "b02e0c7c36cde472f76863eebec8ee5c3e628bcb8dd42974fffa1f062cbbe22b"
   },
   {
-   "file": "part-2d6dd3fbd977c256d7dde78a.bin",
-   "bytes": 3726925,
-   "sha": "585cca39c29652ca70a74b222d2be2c7e2f292c7033dc4a03de50be9f7a4c1e7"
+   "file": "part-c6a81cdf062c52f01a5b397f.bin",
+   "bytes": 374735,
+   "sha": "24e66b8b4604edeb21252909c28c807265a2265a6b71ab76c903c9db1cae4442"
   },
   {
-   "file": "part-79c115f0261659de8d6f2bea.bin",
-   "bytes": 1095262,
-   "sha": "c54b7a70a32db0b7bf0fc4e1a83c571c349b563ce2b79e1fd85b9e94e9cff830"
+   "file": "part-f626b084d772dff0eb67f3af.bin",
+   "bytes": 3316823,
+   "sha": "50edd2e6b8f42e40543565872bebd201a97deaed973463549a68f48464872844"
   },
   {
-   "file": "part-fe9a0c8805845af63bac1220.bin",
-   "bytes": 744118,
-   "sha": "8de56db4e27e80b6f0077e9bd5cc02538927f6b2dc4363e1a48df000bcc9f544"
+   "file": "part-ab960c346e8f7e5d5aae82a0.bin",
+   "bytes": 1070619,
+   "sha": "5e95a3ece2a95ca3b0adc327b54a46bd6f4e62c293623fda3bc01f442444ab5b"
   },
   {
-   "file": "part-8440bf95b337c550b8656984.bin",
-   "bytes": 5305305,
-   "sha": "c6703e6ad5dcebb0b3d3616331b27344ea6cc1571c624a3b7b6c5d676b32fd47"
+   "file": "part-80a42640d8216723479ac62d.bin",
+   "bytes": 735951,
+   "sha": "1760cff0a7e020225c9efe1db8f5487852e1f51d6a49124693432e75a155fa88"
+  },
+  {
+   "file": "part-bf08495e3bcf97a2fd846007.bin",
+   "bytes": 5457815,
+   "sha": "515c282976658ec75c6d0cac2a3dd06f56c9f7d2cc2641e8a50f7bc9960c6003"
   },
   {
    "file": "part-6d7d4216f07fb6cfc41b5880.bin",
@@ -1196,9 +1326,9 @@
    "sha": "4c635a85cba97a176724dd8c5eafb30683f0a53775d140a5c788936f399053b6"
   },
   {
-   "file": "part-34ca624a567a46be42d506fa.bin",
-   "bytes": 5755320,
-   "sha": "4e096f6afd662dfe77692b64158a1b5b4015bf240455278dc1f21cf94d3d1e6e"
+   "file": "part-2bbc95b7a00adf71d549218b.bin",
+   "bytes": 5757743,
+   "sha": "aeb84e3364b6292ad561db00dcd36639e2ac4a1a629b80402a6fa4b8ed5f01fa"
   }
  ]
 }
