@@ -1,8 +1,21 @@
 {
- "version": "0.15.0",
+ "version": "0.15.1",
  "shell": "45.8.2-1",
- "notes": "NEW\n- The game opens with a short story told in pictures, then its title. Any key skips it, and after the first time only the title is shown.\n- Every battle loads behind a full-screen picture of the land you are about to fight in, with the name of the place and a tip. Alone or online, skirmish or campaign.\n- Online matches for up to six players, from 1v1 to 3v3. All friends join with the same code or by invitation. Every slot in the lobby is a player, a computer or empty, so one player can take on two.\n- Get together with a friend straight from the main menu, then choose skirmish or campaign. Up to three friends can fight a campaign together.\n- Support in skirmishes and online battles. Everybody picks up to three before the battle: strafing run, air strike, creeping barrage, guided missile or relief drop.\n- Call your support with F1, F2 and F3. Drag to set the direction. Each use costs supply, then takes a while to be ready again.\n- Rivers on random maps and in twelve campaign areas. Only bridges and shallow fords lead across, and the main bridge is a control point. Choose it under Landscape.\n- Bridges can be brought down, with everyone on them. Shell them with tanks, bomb them, or send engineers with a charge. Engineers can rebuild them for supply.\n- Maps by the sea, with beaches, cliffs and a harbor town that is a control point. Choose Sea under Landscape. The fifteen coastal areas of the campaigns now lie by the sea.\n- Weapon caches lie hidden on the battlefield. When word of one gets out, send infantry to search the circle; a squad that stays beside it opens it.\n- 18 rare guns to find, each a little better in one thing and in twelve finishes. They go to your armory, win or lose. Choose who carries them under My army, Found weapons.\n- Militia guard about half of the weapon caches. Beat them and you choose one of two guns.\n- When somebody with a found gun falls, it lies on the ground. Pick it up before the enemy does. If they take it, kill its carrier to win it back before the battle ends, or it is lost.\n- Weapons for one use lie on the battlefield for any infantry squad: an AT launcher, a bunker buster, an AT mine and a recon drone. Right-click one to pick it up, then use it with = or its button.\n- Dress the soldiers of your army: helmets and hats, face covers, camouflage, packs and sleeves, for one soldier, a squad or everybody. Most of it is unlocked by what you do in battles.\n- Both armies have soldiers of two different builds, with real faces, helmets, caps, boonie hats and berets. Snipers on both sides wear a ghillie suit.\n- Win a campaign, and people of your army who fought in half its battles wear its patch, or its symbol on their vehicle: bronze for Recruit, white for Regular, gold for Veteran.\n- Soldiers wear their rank as chevrons on the right sleeve, and get one more when they are promoted in battle.\n- Infantry has limited ammunition now. A squad shares its bullets and rockets, and refills at the HQ, a forward base, ammo crates or an ammo buggy. Left alone, an empty squad fetches more by itself.\n- Point a move order at a stone wall or sandbags and the squad lines up behind it, also round corners. Hold the button to see every place, drag to choose the side.\n- Point at a trench and as many as fit climb in. The others take cover close by, or kneel or lie down beside it.\n- An after-action report follows every battle: did you win and why, the decisive moment, the statistics of both sides, and what every one of your squads and vehicles did.\n- Battle replay in three ways: highlights in under a minute, the full battle, or going through the events yourself.\n- Every campaign writes a war diary: a short report for each day, with a real photo from your battles, your best and fallen soldiers, and how the war stands.\n- Each campaign tells you why the war is fought and opens with an intelligence file on the enemy commander, with photos.\n- Music in the main menu, the campaign and the lobby, and in battles, where it gets more intense in heavy fights. Options, Audio has a slider for each kind that goes down to off.\n- Your soldiers shout what is happening to them: contact left, reloading, grenade, man down. Zoom in to hear them. Options, Audio has a slider for voices.\n- You hear jets pass overhead, the shells of a barrage howl in just before they burst, and now and then guns from beyond the edge of the map.\n- Supply trucks show their load, taken off pallet by pallet, and you can see the soldiers sitting in a troop truck through its open back.\n- The campaign shows how much supply you start each battle with, and explains what supply does.\n- The full speed test also measures a zoomed-in fight, with shells and with smoke.\n\nBETTER\n- Squads follow your orders at once. Nobody turns back for a wounded man any more, but whoever is already treating one finishes first. Medics and nearby squads look after the wounded.\n- Only real woods hide units now. A few trees, a lone tree or a bush no longer do.\n- A green highlight on the ground shows which cover the mouse snaps to. Where a wall meets a trench, the squad uses both.\n- When you hold the mouse button on a move order, you see a ghost of each vehicle right where it will stand, turning with your mouse. The long arrow is gone.\n- Forward bases, buildings and guns can be placed on much steeper ground. Engineers level the site.\n- The forward base, barracks and war factory are rebuilt about 30% shorter and narrower, so they fit into tighter places. They cost the same and are as tough as before.\n- Barracks and war factories have a look of their own for each side: tents and canvas for BLUFOR, timber for OPFOR, dug into the earth for OPFOR in the jungle. All are equally strong.\n- Battles sound bigger and wider. Shots echo off houses in towns, ring out over open land, sound duller in the woods and fade out smoothly.\n- Big blasts push everything else back for a moment, shake deep down and rain earth. One right beside the camera deafens you briefly.\n- Rifles, machine guns, sniper and marksman rifles, tank guns and autocannons sound new, near and far away. Three more rifles and the enemy Karusel have a shot of their own.\n- Steadier frame rate in busy battles. Collapsing houses, new soldiers and squads dashing for cover no longer hold up the picture.\n- Zooming in on smoke, shell bursts and shot-up houses costs the graphics card less, and the game needs much less memory.\n- Every unit has a new icon that shows what it is, on larger badges in battle, in the unit list and in the Train menu.\n- When you and a friend fight two enemy commanders, they now work together: they attack at the same time, join forces on one target, and send squads when the other is in trouble.\n- While your UAV is overhead, the fog lifts along the path it flies, on the map and on the small map, so you can see what it shows.\n- The three campaigns start differently. The divided country is even, in the red desert you start far behind, on the green coast ahead but among people who trust the enemy.\n- The campaign map shows your land in blue and the enemy's in red, with a key for the colors and borders. A campaign now counts days instead of rounds.\n- The river on the Valley map has a real bridge, a current and clean banks, and mirrors what stands beside it. Options, Graphics has a setting for the reflections.\n- The scout car and the trucks are new, much more detailed vehicles. Troop trucks have a canvas cover, so you can tell them from supply trucks. The enemy officer drives a new pickup.\n- The tanks of both sides have a longer hull and seven wheels on each side, and no longer look short beside the infantry fighting vehicle.\n- The aid station is a real field hospital tent now, with stretchers inside, generators, sandbags and green crosses that show from above. It takes a little more ground.\n- The bunker, the supply dump, ammo crates, supply pallets, tank traps, desert palms and the sandbags round gun positions are all new and look real up close.\n- The friends list tells you when you type a friend code where your own name belongs.\n\nFIXED\n- On larger maps trucks and vehicles sometimes stopped a few metres short of a village.\n- With a frame rate limit on a G-Sync or FreeSync screen, the game could slow down for a few seconds at a time.\n- The old village headquarters no longer shows for a moment while the game loads.\n- AT guns and mortars wear the camouflage of their side and map, like tanks do.\n- The battle map after a co-op battle labels all four headquarters.",
+ "notes": "BETTER\n- New music when a battle is won or lost, instead of the bells and the siren.\n\nFIXED\n- The opening no longer stutters. The title stands still while the game loads, then the story plays smoothly.",
  "log": [
+  {
+   "version": "0.15.1",
+   "lines": [
+    [
+     "Better",
+     "New music when a battle is won or lost, instead of the bells and the siren."
+    ],
+    [
+     "Fixed",
+     "The opening no longer stutters. The title stands still while the game loads, then the story plays smoothly."
+    ]
+   ]
+  },
   {
    "version": "0.15.0",
    "lines": [
@@ -684,11 +697,11 @@
    ]
   }
  ],
- "page": "320eed865421dd5466cf6aba7f8c30d440ebc2bf56f843b82398af0990af548e",
+ "page": "94846a240d389537e613b06fa2f0ca50c4218d59238b0e91e87ae5f65a27ce1a",
  "game": {
-  "file": "game-0.15.0.bin",
-  "bytes": 1155397,
-  "sha": "8910bae72d697c040e7f2fd2d546c71b910befebfdf9e781b20b0332f39cb987"
+  "file": "game-0.15.1.bin",
+  "bytes": 1155745,
+  "sha": "54373426e7cc169069aa3382a56191e171c27d319857fc170100361ff338ada6"
  },
  "parts": [
   {
@@ -972,9 +985,9 @@
    "sha": "c2de07f9afb060cd2d4b97d2f376b395dcfd843c5ed55d80e4f1ed04f81be6bf"
   },
   {
-   "file": "part-555be1a86d5988774fb9e151.bin",
-   "bytes": 622971,
-   "sha": "dbbf39b533efb0a41e7cab92ef4f5f01dfc7f978b5a8e3ad3cb0fc76e6305117"
+   "file": "part-6d7d4216f07fb6cfc41b5880.bin",
+   "bytes": 782077,
+   "sha": "454670dc8b8ce2874e774e42023fbc91b678f9fa7d2ca2200ac3cb02494a468c"
   },
   {
    "file": "part-d0d8491ab4a2b9c08b7bfec6.bin",
@@ -1007,9 +1020,9 @@
    "sha": "4d400b3aac079119e7d4c5496946d123342ae8eb4c340963b15264c3ca0f4721"
   },
   {
-   "file": "part-d9741399c6fc881581a71ddd.bin",
-   "bytes": 5330817,
-   "sha": "8ec2be115ee7bbc79a17660a50f56f1334ff6a166464ed79b485dbf6d8e5908d"
+   "file": "part-ca1d7409cd8fec0da17c73eb.bin",
+   "bytes": 5516301,
+   "sha": "e0ca23468a6dfe42191a1295954800de1becbd65e768c9fb244cd4a8ecd45c23"
   }
  ]
 }
