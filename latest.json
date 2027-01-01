@@ -1,8 +1,81 @@
 {
- "version": "0.17.0",
+ "version": "0.18.0",
  "shell": "45.8.2-1",
- "notes": "NEW\n- The game opens with a front being severed, with music of its own: Vesgrad is surrounded, falls out of the campaign map and leaves a hole in the new title. Any key skips it.\n- Every country has a statue of its own in its towns, and water towers stand over the rooftops. Market stalls, white vans and bicycles fill squares, streets and yards.\n- Desert maps have new buildings: sandstone town houses with wooden bay windows, a large courtyard inn, and an old fort with corner towers that you can hold.\n- In campaign battles with friends, a field deputy leads the second enemy HQ and fights in a plainer style than the commander. Enemy HQs carry the name of who leads them.\n- Friends who fight a campaign with you can read the war diary too, with its photos. The page of each day opens for everybody.\n- Options, Controls shows a keyboard with everything each key does. Click two keys to swap them.\n- A Frame rate tab in the report after a battle shows your frames per second and every hang. One button sends it to us, and nothing is sent without it.\n- After a battle you can send us how both sides played, with one button under Statistics or Frame rate. It helps us improve the enemy commander. No names, and nothing is sent without your press.\n\nBETTER\n- The campaign map is redrawn: a footprint for every settlement, new mountain ranges, woods and palm groves, clearer place names, and attack arrows in one clean shape that say whose they are.\n- The campaign map shows when a cut-off area surrenders, why you can't send supply somewhere, and with friends what each of you really starts with.\n- New lettering all over the game, sharper than the rounded one: title, menus, campaign map and battle.\n- The game needs about two thirds less graphics memory for soldiers, weapons and vehicles, which helps most on cards with 8 GB. They look the same.\n- What is outside your view is no longer drawn, which helps most when you zoom in on a busy battle.\n- New models for both BLUFOR rocket launchers, the Sledge and the Brickbat.\n- Desert campaign battles with friends bring less enemy armor.\n- On desert maps the fuel depot looks like a desert oil station.\n- The arrows in the after-action report are drawn as one clean shape each.\n- The full speed test says how much time is left, and that its swaying camera and changing picture are intended.\n\nFIXED\n- Orders on the keys ` = [ ] and \\ can be added to a chain with Shift. While units are selected, these keys no longer train a unit.\n- The skirmish page starts on the new, larger Village. In 0.16.0 it could still pick the old small one.",
+ "notes": "NEW\n- Missile teams. They set up a launcher that reaches as far as a tank's gun and guide the missile to the target. Smoke, or fire on the gunner, makes it miss.\n- TOW launcher. Engineers dig it in near a base or a town you hold. Its guided missiles reach farther than a tank's gun, but smoke or fire on the gunner makes them miss.\n- AT mines. Engineers lay them in a line, and the enemy does not see them until infantry comes close.\n- Every area on the campaign map has its own backstory. Read it by clicking the area, and again before the battle there.\n- Severing the enemy's ground pays off. When a cut-off pocket falls, whoever severed it finds something useful for their next battle.\n- Three buildings on the tropical maps: a shophouse, a longhouse and a warehouse on stilts.\n- Twelve more campaign areas lie by the sea, on a lake or on a river.\n\nBETTER\n- Battles load faster. The long freeze before a battle, up to half a minute on some computers, should be much shorter.\n- Long battles on large maps stay smoother, above all when many squads are on the move.\n- Your saved soldiers now have their own Army tab beside Train. Train buys new soldiers with one click and no longer asks who takes the unit.\n- What the campaign map says about an area is now what you find there when you fight for it, and the sea lies on the side where the map shows the coast.\n- The forest areas of the campaigns are really dense now, with about twice as many woods.\n- The hint on a loading screen is now marked \"Gameplay tip\".\n- Rivers flow on beyond the edge of the map instead of ending there.\n\nFIXED\n- The battle report you can send now holds how supply, tickets and units developed during the battle, not only its start and end.\n- No more bright slits in the river banks at the edge of the map.\n- Options and Quit no longer run into Check for updates and the version number in the main menu.",
  "log": [
+  {
+   "version": "0.18.0",
+   "lines": [
+    [
+     "New",
+     "Missile teams. They set up a launcher that reaches as far as a tank's gun and guide the missile to the target. Smoke, or fire on the gunner, makes it miss."
+    ],
+    [
+     "New",
+     "TOW launcher. Engineers dig it in near a base or a town you hold. Its guided missiles reach farther than a tank's gun, but smoke or fire on the gunner makes them miss."
+    ],
+    [
+     "New",
+     "AT mines. Engineers lay them in a line, and the enemy does not see them until infantry comes close."
+    ],
+    [
+     "New",
+     "Every area on the campaign map has its own backstory. Read it by clicking the area, and again before the battle there."
+    ],
+    [
+     "New",
+     "Severing the enemy's ground pays off. When a cut-off pocket falls, whoever severed it finds something useful for their next battle."
+    ],
+    [
+     "New",
+     "Three buildings on the tropical maps: a shophouse, a longhouse and a warehouse on stilts."
+    ],
+    [
+     "New",
+     "Twelve more campaign areas lie by the sea, on a lake or on a river."
+    ],
+    [
+     "Better",
+     "Battles load faster. The long freeze before a battle, up to half a minute on some computers, should be much shorter."
+    ],
+    [
+     "Better",
+     "Long battles on large maps stay smoother, above all when many squads are on the move."
+    ],
+    [
+     "Better",
+     "Your saved soldiers now have their own Army tab beside Train. Train buys new soldiers with one click and no longer asks who takes the unit."
+    ],
+    [
+     "Better",
+     "What the campaign map says about an area is now what you find there when you fight for it, and the sea lies on the side where the map shows the coast."
+    ],
+    [
+     "Better",
+     "The forest areas of the campaigns are really dense now, with about twice as many woods."
+    ],
+    [
+     "Better",
+     "The hint on a loading screen is now marked \"Gameplay tip\"."
+    ],
+    [
+     "Better",
+     "Rivers flow on beyond the edge of the map instead of ending there."
+    ],
+    [
+     "Fixed",
+     "The battle report you can send now holds how supply, tickets and units developed during the battle, not only its start and end."
+    ],
+    [
+     "Fixed",
+     "No more bright slits in the river banks at the edge of the map."
+    ],
+    [
+     "Fixed",
+     "Options and Quit no longer run into Check for updates and the version number in the main menu."
+    ]
+   ]
+  },
   {
    "version": "0.17.0",
    "lines": [
@@ -903,11 +976,11 @@
    ]
   }
  ],
- "page": "2a6deddde3da2cb4497c656e312edb3bd1dd463ccfce08daafba6d90e2f128f3",
+ "page": "d4512a7e60562880f73184c1efdb37a2765b0e56d78cd9bde901e863b5422b0d",
  "game": {
-  "file": "game-0.17.0.bin",
-  "bytes": 1316378,
-  "sha": "1324927ef98be64535498945c77057f609c264be357f04ae838051729a26911a"
+  "file": "game-0.18.0.bin",
+  "bytes": 1341555,
+  "sha": "da6b97e38ba28aab0aa8665d016610860326d26cee4c868ce76ed8c83c70c29a"
  },
  "parts": [
   {
@@ -1066,9 +1139,9 @@
    "sha": "0416757ef8d5fbdc86935ea45e2bb0215620b296844f225932c18f0c1cd90241"
   },
   {
-   "file": "part-734072ae7bf69d812fd0e074.bin",
-   "bytes": 2692547,
-   "sha": "3678f0abb027356134ceaa4cd808a9f7e59bb1037eb61f17d1015e158df7f43a"
+   "file": "part-df4736ae59e1aa7572e5d09b.bin",
+   "bytes": 2696196,
+   "sha": "2a6b340a0d28f1c0122009669ba25be2c69c51ecc8bd2740ee39531b512de689"
   },
   {
    "file": "part-8860e95e2a4ba56840477dc4.bin",
