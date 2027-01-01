@@ -1,8 +1,129 @@
 {
- "version": "0.15.1",
+ "version": "0.16.0",
  "shell": "45.8.2-1",
- "notes": "BETTER\n- New music when a battle is won or lost, instead of the bells and the siren.\n\nFIXED\n- The opening no longer stutters. The title stands still while the game loads, then the story plays smoothly.",
+ "notes": "NEW\n- Every area of the campaigns has a layout of its own: one big city, two rival cities, towns in a row, a harbor shore, open country. Hilltops, farms and crossroads can be control points.\n- Your units answer in a real voice when you pick them or give an order, and report what has just happened. Snipers whisper, far-off units use the radio, the wounded call for help.\n- Demolition team. Three soldiers who creep up to enemy buildings, guns, bunkers, obstacles and bridges, set a charge and run before it goes off.\n- Every rifle squad has a grenadier. He gets at men behind walls, in trenches and at windows, up to 50 meters away, and the Grenade order now reaches that far too.\n- Rally points. Click a barracks, war factory, HQ or forward base, then right-click the map: its new units go there. What you train with a building selected is trained in that building.\n- Demolish what you built and get half its cost back. Press L, or Demolish in the Build tab, then click it. Drag across sandbags, wire and tank traps.\n- Recon teams and sniper teams of both armies have suppressors on their guns, with hardly any muzzle flash and a much quieter shot.\n- Buildings have a back door. Squads go in and out by the door the enemy can't see.\n- The game has a new icon.\n\nBETTER\n- Village and River valley are rebuilt and almost twice as wide, with hamlets and farms on the way for each side. River valley now has three bridges and two fords.\n- Campaign maps are bigger and grow as the front nears a capital, from 640 m to 1.5 km. The bases no longer always stand straight across from each other.\n- Skirmish and online maps start at 600 m. The 420 m and 500 m sizes are gone, because they left no time to dig in.\n- Large maps, long battles with much shelling and close views of shelled towns run more smoothly.\n- MG nests, AT guns and mortar pits can only be built within 60 m of your HQ, a finished forward base or a town you hold. In team matches each player can have fewer guns and bunkers.\n- Smoke gets your squads across. They run on behind it without stopping and come out together, and the enemy needs a moment to notice them.\n- Infantry no longer runs back and forth under fire after an order. They set off at once and never go back to cover behind them.\n- The clinic's ambulance drives to wounded soldiers by itself. Its medic gets them back on their feet, also when a whole squad is down.\n- Click your barracks, war factory, HQ or forward base to see only the units it trains.\n- The top of the screen shows how much supply you earn each minute.\n- Your UAV shows enemies and lifts the fog exactly as it passes them, each place for 8 seconds.\n- Battle music passes from one piece to the next on the beat, and no longer breaks off in the middle of a battle.\n- Weapon caches are rarer. About one battle in three has one, and never more than one.\n\nFIXED\n- The first seconds of a battle no longer stutter.\n- Vehicles find their way around guns and parked vehicles, and two that meet head on get past each other.\n- Earning a squad as a reward for an objective no longer stops the battle.\n- A squad on Hold stays in its trench, and soldiers pulling a wounded mate to safety no longer get stuck behind a parked vehicle.\n- Late in long battles, new damage to houses could stop showing.\n- Soldiers and rebels hold the front of their rifle properly, without hands going through it.\n- On the page for dressing soldiers a face or hat no longer changes the uniform, no choice shows up twice, and the rank fits on short sleeves.",
  "log": [
+  {
+   "version": "0.16.0",
+   "lines": [
+    [
+     "New",
+     "Every area of the campaigns has a layout of its own: one big city, two rival cities, towns in a row, a harbor shore, open country. Hilltops, farms and crossroads can be control points."
+    ],
+    [
+     "New",
+     "Your units answer in a real voice when you pick them or give an order, and report what has just happened. Snipers whisper, far-off units use the radio, the wounded call for help."
+    ],
+    [
+     "New",
+     "Demolition team. Three soldiers who creep up to enemy buildings, guns, bunkers, obstacles and bridges, set a charge and run before it goes off."
+    ],
+    [
+     "New",
+     "Every rifle squad has a grenadier. He gets at men behind walls, in trenches and at windows, up to 50 meters away, and the Grenade order now reaches that far too."
+    ],
+    [
+     "New",
+     "Rally points. Click a barracks, war factory, HQ or forward base, then right-click the map: its new units go there. What you train with a building selected is trained in that building."
+    ],
+    [
+     "New",
+     "Demolish what you built and get half its cost back. Press L, or Demolish in the Build tab, then click it. Drag across sandbags, wire and tank traps."
+    ],
+    [
+     "New",
+     "Recon teams and sniper teams of both armies have suppressors on their guns, with hardly any muzzle flash and a much quieter shot."
+    ],
+    [
+     "New",
+     "Buildings have a back door. Squads go in and out by the door the enemy can't see."
+    ],
+    [
+     "New",
+     "The game has a new icon."
+    ],
+    [
+     "Better",
+     "Village and River valley are rebuilt and almost twice as wide, with hamlets and farms on the way for each side. River valley now has three bridges and two fords."
+    ],
+    [
+     "Better",
+     "Campaign maps are bigger and grow as the front nears a capital, from 640 m to 1.5 km. The bases no longer always stand straight across from each other."
+    ],
+    [
+     "Better",
+     "Skirmish and online maps start at 600 m. The 420 m and 500 m sizes are gone, because they left no time to dig in."
+    ],
+    [
+     "Better",
+     "Large maps, long battles with much shelling and close views of shelled towns run more smoothly."
+    ],
+    [
+     "Better",
+     "MG nests, AT guns and mortar pits can only be built within 60 m of your HQ, a finished forward base or a town you hold. In team matches each player can have fewer guns and bunkers."
+    ],
+    [
+     "Better",
+     "Smoke gets your squads across. They run on behind it without stopping and come out together, and the enemy needs a moment to notice them."
+    ],
+    [
+     "Better",
+     "Infantry no longer runs back and forth under fire after an order. They set off at once and never go back to cover behind them."
+    ],
+    [
+     "Better",
+     "The clinic's ambulance drives to wounded soldiers by itself. Its medic gets them back on their feet, also when a whole squad is down."
+    ],
+    [
+     "Better",
+     "Click your barracks, war factory, HQ or forward base to see only the units it trains."
+    ],
+    [
+     "Better",
+     "The top of the screen shows how much supply you earn each minute."
+    ],
+    [
+     "Better",
+     "Your UAV shows enemies and lifts the fog exactly as it passes them, each place for 8 seconds."
+    ],
+    [
+     "Better",
+     "Battle music passes from one piece to the next on the beat, and no longer breaks off in the middle of a battle."
+    ],
+    [
+     "Better",
+     "Weapon caches are rarer. About one battle in three has one, and never more than one."
+    ],
+    [
+     "Fixed",
+     "The first seconds of a battle no longer stutter."
+    ],
+    [
+     "Fixed",
+     "Vehicles find their way around guns and parked vehicles, and two that meet head on get past each other."
+    ],
+    [
+     "Fixed",
+     "Earning a squad as a reward for an objective no longer stops the battle."
+    ],
+    [
+     "Fixed",
+     "A squad on Hold stays in its trench, and soldiers pulling a wounded mate to safety no longer get stuck behind a parked vehicle."
+    ],
+    [
+     "Fixed",
+     "Late in long battles, new damage to houses could stop showing."
+    ],
+    [
+     "Fixed",
+     "Soldiers and rebels hold the front of their rifle properly, without hands going through it."
+    ],
+    [
+     "Fixed",
+     "On the page for dressing soldiers a face or hat no longer changes the uniform, no choice shows up twice, and the rank fits on short sleeves."
+    ]
+   ]
+  },
   {
    "version": "0.15.1",
    "lines": [
@@ -697,11 +818,11 @@
    ]
   }
  ],
- "page": "94846a240d389537e613b06fa2f0ca50c4218d59238b0e91e87ae5f65a27ce1a",
+ "page": "1476c56ea060252f0988a7957104e0626851cf9ead20739066f1ad345a2938d9",
  "game": {
-  "file": "game-0.15.1.bin",
-  "bytes": 1155745,
-  "sha": "54373426e7cc169069aa3382a56191e171c27d319857fc170100361ff338ada6"
+  "file": "game-0.16.0.bin",
+  "bytes": 1279566,
+  "sha": "f45af2c7b700b50dadc309780627203e0b032c260aa2dfa168ed67960312d184"
  },
  "parts": [
   {
@@ -815,9 +936,14 @@
    "sha": "901bfd893a2588fe0cba9bcbed83cdd81cc23aaee2e29fe56bf7e5248243982c"
   },
   {
-   "file": "part-8a7c71a8239739d2e8a39a3f.bin",
-   "bytes": 1410973,
-   "sha": "b294d7f0883a7733ea9eb5da1d03a3ae96ec43c0432ca14e14b429c69139c24a"
+   "file": "part-a192f201d473afa2782812d3.bin",
+   "bytes": 633513,
+   "sha": "e912a55af19257ec8cab31f8f7602958f157242f960b64e23c2400e50e011bdd"
+  },
+  {
+   "file": "part-f4d836a7733bf15453a72242.bin",
+   "bytes": 968338,
+   "sha": "0603438ead09c77d73009deab099f7181883d01c2ffeceb5ff2dd8b805ea137a"
   },
   {
    "file": "part-c8e195532eb3597cf38ca2d6.bin",
@@ -825,39 +951,54 @@
    "sha": "3fdd18866b2860dc515534ca3cad51109333ff41ac563c7be24e0ce86c99328c"
   },
   {
-   "file": "part-4ca52fbd3e0c7b550b3be38a.bin",
-   "bytes": 1654000,
-   "sha": "bc139d45ab86b42145f361f232f9b9bd393cee46cd32151becb195d9ad9b8e60"
+   "file": "part-d2e7f69c0b5771cc84fc700f.bin",
+   "bytes": 671969,
+   "sha": "64e0d3c4c1a1347a69983cc4f210a175104c2bfdaf6d31526c2a55a3ad876e2b"
   },
   {
-   "file": "part-6761183a56967afe1a7c00be.bin",
-   "bytes": 2071172,
-   "sha": "e6929ad8703ec5454eccee97a74585f1b1805c97831c80ec1b46d4bbb0076cff"
+   "file": "part-a00c0f923d5e52c1d7a5a250.bin",
+   "bytes": 904869,
+   "sha": "eda7def16b61584d0bdf910441030367136d13f91959394789244baa8aa9add1"
   },
   {
-   "file": "part-7e390213215d8ccbad0986cb.bin",
-   "bytes": 1557421,
-   "sha": "77add540cf6adfcddf5c0c199d8c3a7d5eb2dfbc4a1e82190a427eaadcca5be9"
+   "file": "part-4813bdb5788a9a8c9d62ea0e.bin",
+   "bytes": 1317902,
+   "sha": "beb8fc7eff539d7628d41277c1f4a692f9fbe8bfc94538c9757e19cfc9a828d6"
   },
   {
-   "file": "part-c87038f2708cd86bf9660e65.bin",
-   "bytes": 265789,
-   "sha": "a30ddc9d903d526bc9dc07c71ab613f35f6fbbf30def0634800ee32dc529ba50"
+   "file": "part-9ca7d0e827e71252f1b0ab2b.bin",
+   "bytes": 2071176,
+   "sha": "ac1eec6f039b9e2d0eb7b8362c3c6ea6773e8c81aaad11582a194338256343de"
   },
   {
-   "file": "part-21d5e419854089409ff7d4bb.bin",
-   "bytes": 4929520,
-   "sha": "d22ab605958e369b6be68974fa972453fe7bbd5eac19c2a72a52147e7ffec316"
+   "file": "part-8860e95e2a4ba56840477dc4.bin",
+   "bytes": 1538712,
+   "sha": "90411febb0b3684ab99ee175fe29ba82f46e1589462d61b08f158c55d8d77203"
   },
   {
-   "file": "part-56a64104b329505b9f84557b.bin",
-   "bytes": 612057,
-   "sha": "5881e1174bfc6b080195f2fef9b62683d8e6eef93dfe023c8f874729883dd144"
+   "file": "part-c1b31566e18e12673d956906.bin",
+   "bytes": 324643,
+   "sha": "44a57a113c2b4c9cd6fc8aa8dfb2e3997504149266da4f7379f94e187d1c8586"
   },
   {
-   "file": "part-95b7f1f1d982a06f199e5fc7.bin",
-   "bytes": 2541253,
-   "sha": "471543f96f0321a3027af263c078b796cc54d45a09f14d05dd49872675e0fa51"
+   "file": "part-5481ff46787b9a515c9dba22.bin",
+   "bytes": 4885627,
+   "sha": "246a05fcc1c64a838e2f7c2cac5fab888689dad138a067fff6d20d592f02483f"
+  },
+  {
+   "file": "part-7938b4ae3346f0ebc25d461f.bin",
+   "bytes": 612096,
+   "sha": "130856d99aa0dab7b3944c5f8e6a29c7b6a073506cb75c7b2bdc4f3e2093be86"
+  },
+  {
+   "file": "part-068c6da34c2efe4893cd459c.bin",
+   "bytes": 1561700,
+   "sha": "950c22c0868d040b8636f86d16640dec3a5b26330fcc4c89c3aeb5e87e4e379d"
+  },
+  {
+   "file": "part-4efb3568f4b37a1a60db0d8d.bin",
+   "bytes": 982341,
+   "sha": "48c8712d14e16e2955127da888a0c8d290429418aa77489438809c85ae580a7d"
   },
   {
    "file": "part-9022377ef515fbbd0ed78a0a.bin",
@@ -975,14 +1116,14 @@
    "sha": "c54b7a70a32db0b7bf0fc4e1a83c571c349b563ce2b79e1fd85b9e94e9cff830"
   },
   {
-   "file": "part-fb42fa606d656c2bb5b93fa0.bin",
-   "bytes": 322000,
-   "sha": "e1cf9b273a5f5241a8fbf936835661933d706e031597b1dbc3185d2819a443d2"
+   "file": "part-fe9a0c8805845af63bac1220.bin",
+   "bytes": 744118,
+   "sha": "8de56db4e27e80b6f0077e9bd5cc02538927f6b2dc4363e1a48df000bcc9f544"
   },
   {
-   "file": "part-d07ceb2291b8cdb6ca42468d.bin",
-   "bytes": 5116770,
-   "sha": "c2de07f9afb060cd2d4b97d2f376b395dcfd843c5ed55d80e4f1ed04f81be6bf"
+   "file": "part-8440bf95b337c550b8656984.bin",
+   "bytes": 5305305,
+   "sha": "c6703e6ad5dcebb0b3d3616331b27344ea6cc1571c624a3b7b6c5d676b32fd47"
   },
   {
    "file": "part-6d7d4216f07fb6cfc41b5880.bin",
@@ -1005,24 +1146,59 @@
    "sha": "f62a10dc5e9e927771f22aa8e538d29150605821305304bf1514c02926598504"
   },
   {
-   "file": "part-b4d338aa6a9f8c004b99fe59.bin",
-   "bytes": 355038,
-   "sha": "f1c709bb61f05401ffbeaab02e2a155b1879a420d84bd50f3a5cf9d1ee1ce6c3"
+   "file": "part-6caef6592d158cb2af64abb8.bin",
+   "bytes": 388582,
+   "sha": "cc908ffb9bf99f91cfa55fe77a4a0b9c3fe7daf05892f847bbf890dc7e46877f"
   },
   {
-   "file": "part-4e17418b060d6e7598acf379.bin",
-   "bytes": 413651,
-   "sha": "3191b9cc843aa53c157f4ffccdf7242d013b39f6869c2dbe0959f11a4cdddfe1"
+   "file": "part-e3903ca59833258ac9ea480c.bin",
+   "bytes": 299266,
+   "sha": "0d8ede0756c280684d682d6351fe5f60d27c06ba37ce231ee57da8e02f8fa6f2"
   },
   {
-   "file": "part-8d83c82a8ca6d4dfc7b0eedb.bin",
-   "bytes": 405010,
-   "sha": "4d400b3aac079119e7d4c5496946d123342ae8eb4c340963b15264c3ca0f4721"
+   "file": "part-347646079390ee2b016d0fd4.bin",
+   "bytes": 747837,
+   "sha": "713e18f38e8e60ac0a590a168683bf044832b4aa779e80bc1e89969bc0df085c"
   },
   {
-   "file": "part-ca1d7409cd8fec0da17c73eb.bin",
-   "bytes": 5516301,
-   "sha": "e0ca23468a6dfe42191a1295954800de1becbd65e768c9fb244cd4a8ecd45c23"
+   "file": "part-8451da5b78ab73e74e4129fd.bin",
+   "bytes": 1112062,
+   "sha": "38f0653133e7e3ebe6cefaefcb6a1ce06d424813a0a466e920a24bf3230ae1a1"
+  },
+  {
+   "file": "part-fdcc5cf02a33ee3562b6edc2.bin",
+   "bytes": 407225,
+   "sha": "54d46f53d95c2add6f6c09cc7163abefb05a60594d93ce41c6baa16b85112c74"
+  },
+  {
+   "file": "part-2329152cad76c251ef8abb91.bin",
+   "bytes": 331353,
+   "sha": "076444cb1dabf4bb9392bc8ef6a141ea808338d02e611e94dad6fd40208aa249"
+  },
+  {
+   "file": "part-0af52e7a484b26875ce6d988.bin",
+   "bytes": 787358,
+   "sha": "a241768d3f4be499add84ba54684517672bb601c9c91678e3539d8b0deaa4c52"
+  },
+  {
+   "file": "part-1bb2c1dca76077a22782b1d6.bin",
+   "bytes": 293463,
+   "sha": "5d584eab5d590267bf31ebe0fe7651c0d81a35aa043ff92690fefb3ea886e196"
+  },
+  {
+   "file": "part-957c699dd13e1c8101bb33a8.bin",
+   "bytes": 440391,
+   "sha": "9736a0cbfb7f94cf6991b6b8236f4c9368f10d1a03ff1eba2f2709b25e99689f"
+  },
+  {
+   "file": "part-3f35363391a8e29750a3740a.bin",
+   "bytes": 333292,
+   "sha": "4c635a85cba97a176724dd8c5eafb30683f0a53775d140a5c788936f399053b6"
+  },
+  {
+   "file": "part-34ca624a567a46be42d506fa.bin",
+   "bytes": 5755320,
+   "sha": "4e096f6afd662dfe77692b64158a1b5b4015bf240455278dc1f21cf94d3d1e6e"
   }
  ]
 }
