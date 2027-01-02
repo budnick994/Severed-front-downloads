@@ -1,8 +1,77 @@
 {
- "version": "0.18.0",
+ "version": "0.19.0",
  "shell": "45.8.2-1",
- "notes": "NEW\n- Missile teams. They set up a launcher that reaches as far as a tank's gun and guide the missile to the target. Smoke, or fire on the gunner, makes it miss.\n- TOW launcher. Engineers dig it in near a base or a town you hold. Its guided missiles reach farther than a tank's gun, but smoke or fire on the gunner makes them miss.\n- AT mines. Engineers lay them in a line, and the enemy does not see them until infantry comes close.\n- Every area on the campaign map has its own backstory. Read it by clicking the area, and again before the battle there.\n- Severing the enemy's ground pays off. When a cut-off pocket falls, whoever severed it finds something useful for their next battle.\n- Three buildings on the tropical maps: a shophouse, a longhouse and a warehouse on stilts.\n- Twelve more campaign areas lie by the sea, on a lake or on a river.\n\nBETTER\n- Battles load faster. The long freeze before a battle, up to half a minute on some computers, should be much shorter.\n- Long battles on large maps stay smoother, above all when many squads are on the move.\n- Your saved soldiers now have their own Army tab beside Train. Train buys new soldiers with one click and no longer asks who takes the unit.\n- What the campaign map says about an area is now what you find there when you fight for it, and the sea lies on the side where the map shows the coast.\n- The forest areas of the campaigns are really dense now, with about twice as many woods.\n- The hint on a loading screen is now marked \"Gameplay tip\".\n- Rivers flow on beyond the edge of the map instead of ending there.\n\nFIXED\n- The battle report you can send now holds how supply, tickets and units developed during the battle, not only its start and end.\n- No more bright slits in the river banks at the edge of the map.\n- Options and Quit no longer run into Check for updates and the version number in the main menu.",
+ "notes": "NEW\n- Adaptive AI commander on Regular and Veteran.\n- Every HQ starts with a TOW launcher, two AT guns, two MG nests and a watchtower with a scout and a sniper, for both sides.\n- On Recruit an HQ starts with one AT gun and one MG nest. On Veteran mines are scattered over both halves of the map.\n- Smoke wall, the sixth support: 1 point, 40 supply a use. Drag a line up to 60 m long and smoke covers it for 40 seconds, long enough to get anti-tank teams across open ground.\n- Campaign battles have the smoke wall too, for both sides and without choosing anything.\n- Ten loading screen pictures for each kind of land, and ten for the coast, so that battles open with a different scene each time.\n- \"Keep it smooth\" in the graphics options can hold 90, 140 or 200 frames a second by lowering the sharpness a little when a scene gets heavy.\n\nBETTER\n- An HQ stands four times as much fire, for both sides, so a few tanks no longer win the battle in seconds.\n- Anti-tank teams now reach 78 m instead of 64, farther than an infantry fighting vehicle, for both sides.\n- On Regular and Veteran the enemy answers tanks with anti-tank teams, missiles, guns and mines, also away from roads.\n- Grass looks like grass when you zoom in: thin, bent blades that stand close together instead of wide spikes. Wildflowers and crops are finer too.\n- Zooming in from high up no longer stops the picture for a moment.\n- Jungle maps run smoother, and the short hitch when the front line moves is gone.\n- Sandbags, barbed wire, gun nests, mortar pits and fallen bases take less drawing from a distance.\n- Fishing boats in the harbors were rebuilt, and sandbag walls have real ends now.\n\nFIXED\n- Soldiers who bleed out now count as a kill for whoever hit them.",
  "log": [
+  {
+   "version": "0.19.0",
+   "lines": [
+    [
+     "New",
+     "Adaptive AI commander on Regular and Veteran."
+    ],
+    [
+     "New",
+     "Every HQ starts with a TOW launcher, two AT guns, two MG nests and a watchtower with a scout and a sniper, for both sides."
+    ],
+    [
+     "New",
+     "On Recruit an HQ starts with one AT gun and one MG nest. On Veteran mines are scattered over both halves of the map."
+    ],
+    [
+     "New",
+     "Smoke wall, the sixth support: 1 point, 40 supply a use. Drag a line up to 60 m long and smoke covers it for 40 seconds, long enough to get anti-tank teams across open ground."
+    ],
+    [
+     "New",
+     "Campaign battles have the smoke wall too, for both sides and without choosing anything."
+    ],
+    [
+     "New",
+     "Ten loading screen pictures for each kind of land, and ten for the coast, so that battles open with a different scene each time."
+    ],
+    [
+     "New",
+     "\"Keep it smooth\" in the graphics options can hold 90, 140 or 200 frames a second by lowering the sharpness a little when a scene gets heavy."
+    ],
+    [
+     "Better",
+     "An HQ stands four times as much fire, for both sides, so a few tanks no longer win the battle in seconds."
+    ],
+    [
+     "Better",
+     "Anti-tank teams now reach 78 m instead of 64, farther than an infantry fighting vehicle, for both sides."
+    ],
+    [
+     "Better",
+     "On Regular and Veteran the enemy answers tanks with anti-tank teams, missiles, guns and mines, also away from roads."
+    ],
+    [
+     "Better",
+     "Grass looks like grass when you zoom in: thin, bent blades that stand close together instead of wide spikes. Wildflowers and crops are finer too."
+    ],
+    [
+     "Better",
+     "Zooming in from high up no longer stops the picture for a moment."
+    ],
+    [
+     "Better",
+     "Jungle maps run smoother, and the short hitch when the front line moves is gone."
+    ],
+    [
+     "Better",
+     "Sandbags, barbed wire, gun nests, mortar pits and fallen bases take less drawing from a distance."
+    ],
+    [
+     "Better",
+     "Fishing boats in the harbors were rebuilt, and sandbag walls have real ends now."
+    ],
+    [
+     "Fixed",
+     "Soldiers who bleed out now count as a kill for whoever hit them."
+    ]
+   ]
+  },
   {
    "version": "0.18.0",
    "lines": [
@@ -949,38 +1018,13 @@
      "Going back to an online battle that is already over now shows its result"
     ]
    ]
-  },
-  {
-   "version": "0.12.95",
-   "lines": [
-    [
-     "New",
-     "Online lobby: three match effects you can switch on, supply drops, a hot sector and secret goals"
-    ],
-    [
-     "New",
-     "Your army: give a leader their own squad. Veterans now cost more supply and tickets"
-    ],
-    [
-     "New",
-     "Units: recon team, armored personnel carrier and ammo buggy"
-    ],
-    [
-     "New",
-     "Train and Build menu, in groups"
-    ],
-    [
-     "New",
-     "Any infantry squad can dig trenches and lay sandbags"
-    ]
-   ]
   }
  ],
- "page": "d4512a7e60562880f73184c1efdb37a2765b0e56d78cd9bde901e863b5422b0d",
+ "page": "ce5d84c97ea82d20d08653ea2f5f9632ac345e42b0b85aea6e4a59fd79053e2c",
  "game": {
-  "file": "game-0.18.0.bin",
-  "bytes": 1341555,
-  "sha": "da6b97e38ba28aab0aa8665d016610860326d26cee4c868ce76ed8c83c70c29a"
+  "file": "game-0.19.0.bin",
+  "bytes": 1353903,
+  "sha": "7964fd66bf490c18ee625405aad62717521888fc8d1a9d777a1bae98f3a121a3"
  },
  "parts": [
   {
@@ -994,9 +1038,9 @@
    "sha": "0cceb6a2d8b5abea6a5a1c65adce0f096a29ceebae40d35ebec7f6815229a6c1"
   },
   {
-   "file": "part-a8528aac85d0940d4b7d18fc.bin",
-   "bytes": 4013151,
-   "sha": "eff84c2eb8acc9536a43d374961cbf6efee63f01a6eadb0e8c2a1e543468e214"
+   "file": "part-ec48b12fa216c7f843090b8a.bin",
+   "bytes": 4040930,
+   "sha": "b62cc414539895c37a8915d01235177f58343121884e448be8c252b2af6f581a"
   },
   {
    "file": "part-e901608eea82a978f2786d91.bin",
@@ -1399,9 +1443,39 @@
    "sha": "4c635a85cba97a176724dd8c5eafb30683f0a53775d140a5c788936f399053b6"
   },
   {
-   "file": "part-2bbc95b7a00adf71d549218b.bin",
-   "bytes": 5757743,
-   "sha": "aeb84e3364b6292ad561db00dcd36639e2ac4a1a629b80402a6fa4b8ed5f01fa"
+   "file": "part-88ea1762200550e4f4d6513b.bin",
+   "bytes": 5528137,
+   "sha": "aa45e2410d476a48d4b2999c843997e35ff4ccd1c1f9ff739288d9f38f4ee05a"
+  },
+  {
+   "file": "part-4252ba3f52609dac82f6a3bc.bin",
+   "bytes": 5787950,
+   "sha": "691bdb87e141b323a3f27c08932731db415badf17600e4fe3219873748240987"
+  },
+  {
+   "file": "part-e30b95ebe56f564057bb2c53.bin",
+   "bytes": 5604880,
+   "sha": "8766ebe7a85595d5fa2f669e6b81738b0095394f23dde1d68dd0761fb816516d"
+  },
+  {
+   "file": "part-fe98edba9cb9bd8b05fdf026.bin",
+   "bytes": 5471298,
+   "sha": "adb2ef737710c6ffec5d13fe15152eb722bb8ac7fe811ff2ca7c341f5ed8ed47"
+  },
+  {
+   "file": "part-08fb24b634bcdf861317948e.bin",
+   "bytes": 498220,
+   "sha": "311fa546d02622974afe1a19bf30c75df1b241af8ea9938814933e8f6e764724"
+  },
+  {
+   "file": "part-aabfd7433508f62561ea2a50.bin",
+   "bytes": 5636930,
+   "sha": "9532f74cc03341be442747b522682ea0ac08d60492aa42d36b1aa1ab07d65870"
+  },
+  {
+   "file": "part-c4c7a61a1a4036c8cb2670ba.bin",
+   "bytes": 577018,
+   "sha": "a0012a8f93cbcd2baa355663dc9d119aaebeda074eb2456b4cba0f658cb4211e"
   }
  ]
 }
