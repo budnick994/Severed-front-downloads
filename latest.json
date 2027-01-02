@@ -1,8 +1,57 @@
 {
- "version": "0.19.0",
+ "version": "0.20.0",
  "shell": "45.8.2-1",
- "notes": "NEW\n- Adaptive AI commander on Regular and Veteran.\n- Every HQ starts with a TOW launcher, two AT guns, two MG nests and a watchtower with a scout and a sniper, for both sides.\n- On Recruit an HQ starts with one AT gun and one MG nest. On Veteran mines are scattered over both halves of the map.\n- Smoke wall, the sixth support: 1 point, 40 supply a use. Drag a line up to 60 m long and smoke covers it for 40 seconds, long enough to get anti-tank teams across open ground.\n- Campaign battles have the smoke wall too, for both sides and without choosing anything.\n- Ten loading screen pictures for each kind of land, and ten for the coast, so that battles open with a different scene each time.\n- \"Keep it smooth\" in the graphics options can hold 90, 140 or 200 frames a second by lowering the sharpness a little when a scene gets heavy.\n\nBETTER\n- An HQ stands four times as much fire, for both sides, so a few tanks no longer win the battle in seconds.\n- Anti-tank teams now reach 78 m instead of 64, farther than an infantry fighting vehicle, for both sides.\n- On Regular and Veteran the enemy answers tanks with anti-tank teams, missiles, guns and mines, also away from roads.\n- Grass looks like grass when you zoom in: thin, bent blades that stand close together instead of wide spikes. Wildflowers and crops are finer too.\n- Zooming in from high up no longer stops the picture for a moment.\n- Jungle maps run smoother, and the short hitch when the front line moves is gone.\n- Sandbags, barbed wire, gun nests, mortar pits and fallen bases take less drawing from a distance.\n- Fishing boats in the harbors were rebuilt, and sandbag walls have real ends now.\n\nFIXED\n- Soldiers who bleed out now count as a kill for whoever hit them.",
+ "notes": "NEW\n- MG teams set up their gun when they stop. It covers a cone, drawn on the ground, scans it and keeps firing at whoever takes cover in it.\n\nBETTER\n- Send a squad somewhere with a move order and it takes up a position there: everyone runs to a place near the marker, faces the enemy and stays. Use Attack move to let them act on their own.\n- Units told to attack an enemy now stay where they are when they can already hit it, and stop as soon as it is in range. Before, a unit that was on the move ran on to the enemy.\n- If something blocks the shot, they step to the nearest spot with a clear line, and missile teams do so too.\n- Attack move with the click right on an enemy now attacks that enemy.\n- Creeping barrages now hurt vehicles: an IFV or APC that stays in one loses about two thirds of its health, a tank about a third. Shells cover the whole area, and the spot you click is its middle.\n- Aiming air strikes, strafing runs and barrages: hold a mouse button and drag to turn it, then left-click to call it. A right-click calls it off.\n- Vehicles keep to the right on bridges, so columns from both sides pass each other instead of jamming.\n\nFIXED\n- Tanks, trucks and other vehicles no longer vanish and leave only their shadow when seen from farther away.\n- Vehicles no longer pile up at a river because shells made a ford impassable.\n- Burnt-out vehicles on a bridge or ford no longer block it. The next vehicle pushes them over the side.",
  "log": [
+  {
+   "version": "0.20.0",
+   "lines": [
+    [
+     "New",
+     "MG teams set up their gun when they stop. It covers a cone, drawn on the ground, scans it and keeps firing at whoever takes cover in it."
+    ],
+    [
+     "Better",
+     "Send a squad somewhere with a move order and it takes up a position there: everyone runs to a place near the marker, faces the enemy and stays. Use Attack move to let them act on their own."
+    ],
+    [
+     "Better",
+     "Units told to attack an enemy now stay where they are when they can already hit it, and stop as soon as it is in range. Before, a unit that was on the move ran on to the enemy."
+    ],
+    [
+     "Better",
+     "If something blocks the shot, they step to the nearest spot with a clear line, and missile teams do so too."
+    ],
+    [
+     "Better",
+     "Attack move with the click right on an enemy now attacks that enemy."
+    ],
+    [
+     "Better",
+     "Creeping barrages now hurt vehicles: an IFV or APC that stays in one loses about two thirds of its health, a tank about a third. Shells cover the whole area, and the spot you click is its middle."
+    ],
+    [
+     "Better",
+     "Aiming air strikes, strafing runs and barrages: hold a mouse button and drag to turn it, then left-click to call it. A right-click calls it off."
+    ],
+    [
+     "Better",
+     "Vehicles keep to the right on bridges, so columns from both sides pass each other instead of jamming."
+    ],
+    [
+     "Fixed",
+     "Tanks, trucks and other vehicles no longer vanish and leave only their shadow when seen from farther away."
+    ],
+    [
+     "Fixed",
+     "Vehicles no longer pile up at a river because shells made a ford impassable."
+    ],
+    [
+     "Fixed",
+     "Burnt-out vehicles on a bridge or ford no longer block it. The next vehicle pushes them over the side."
+    ]
+   ]
+  },
   {
    "version": "0.19.0",
    "lines": [
@@ -1005,26 +1054,13 @@
      "Militia: people of the borderland hold towns, and can be won over to fight for you."
     ]
    ]
-  },
-  {
-   "version": "0.12.96",
-   "lines": [
-    [
-     "New",
-     "Online lobby: you can both bring your saved armies, with your leaders' own squads"
-    ],
-    [
-     "Fixed",
-     "Going back to an online battle that is already over now shows its result"
-    ]
-   ]
   }
  ],
- "page": "ce5d84c97ea82d20d08653ea2f5f9632ac345e42b0b85aea6e4a59fd79053e2c",
+ "page": "1e10c5a4f4df47909f7536160d4872330d55746335bbe46cc266ec9b70741b5f",
  "game": {
-  "file": "game-0.19.0.bin",
-  "bytes": 1353903,
-  "sha": "7964fd66bf490c18ee625405aad62717521888fc8d1a9d777a1bae98f3a121a3"
+  "file": "game-0.20.0.bin",
+  "bytes": 1359654,
+  "sha": "ff393adfae9510fba85f9c5c24ba2ea6037cda1ac02f4189a95b9c5d5f33b73c"
  },
  "parts": [
   {
