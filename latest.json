@@ -1,8 +1,65 @@
 {
- "version": "0.20.0",
+ "version": "0.21.0",
  "shell": "45.8.2-1",
- "notes": "NEW\n- MG teams set up their gun when they stop. It covers a cone, drawn on the ground, scans it and keeps firing at whoever takes cover in it.\n\nBETTER\n- Send a squad somewhere with a move order and it takes up a position there: everyone runs to a place near the marker, faces the enemy and stays. Use Attack move to let them act on their own.\n- Units told to attack an enemy now stay where they are when they can already hit it, and stop as soon as it is in range. Before, a unit that was on the move ran on to the enemy.\n- If something blocks the shot, they step to the nearest spot with a clear line, and missile teams do so too.\n- Attack move with the click right on an enemy now attacks that enemy.\n- Creeping barrages now hurt vehicles: an IFV or APC that stays in one loses about two thirds of its health, a tank about a third. Shells cover the whole area, and the spot you click is its middle.\n- Aiming air strikes, strafing runs and barrages: hold a mouse button and drag to turn it, then left-click to call it. A right-click calls it off.\n- Vehicles keep to the right on bridges, so columns from both sides pass each other instead of jamming.\n\nFIXED\n- Tanks, trucks and other vehicles no longer vanish and leave only their shadow when seen from farther away.\n- Vehicles no longer pile up at a river because shells made a ford impassable.\n- Burnt-out vehicles on a bridge or ford no longer block it. The next vehicle pushes them over the side.",
+ "notes": "NEW\n- Battles no longer stop in the middle of a fight. When a side's reserves are depleted it falls back to its HQ and evacuates, and squads that are cut off surrender.\n- An evacuation helicopter lands at that HQ every 60 seconds and takes up to 8 soldiers, who sit in it and on its outside benches.\n- Outnumber the hostiles at their HQ for 10 seconds to seize it. Every soldier who surrenders counts as a prisoner, and in the campaign prisoners bring you supply.\n- Seize the HQ early in a campaign battle and you may capture an officer who talks. Every helicopter that gets away lowers the chance.\n\nBETTER\n- The guns and the watchtower at every HQ now stand as one dug-in position in front of the gate, with sandbags, stores and worn paths.\n- Suppress is now given on an enemy squad or gun crew instead of a piece of ground. It follows them, and ends by itself when you no longer know where they are.\n- Large battles run a little smoother, above all late in a match with hundreds of soldiers on the field.\n- Steadier picture in big battles: the battle's work is now shared out evenly instead of coming in bursts.\n- Battles on large maps with rivers need less computing, which helps the framerate.\n- Shells that land disturb the framerate much less, which helps most when many mortars fire at once.\n\nFIXED\n- Units no longer stop reacting to orders late in long battles. One vehicle without a way to its goal used to hold up everybody else, above all after a bridge had fallen.\n- A mortar barrage is over when its shells are fired. The mortar no longer keeps shelling the same spot by itself.\n- In online matches the first looks from close by no longer freeze the picture. Everything is prepared behind the loading screen, and all players start together.",
  "log": [
+  {
+   "version": "0.21.0",
+   "lines": [
+    [
+     "New",
+     "Battles no longer stop in the middle of a fight. When a side's reserves are depleted it falls back to its HQ and evacuates, and squads that are cut off surrender."
+    ],
+    [
+     "New",
+     "An evacuation helicopter lands at that HQ every 60 seconds and takes up to 8 soldiers, who sit in it and on its outside benches."
+    ],
+    [
+     "New",
+     "Outnumber the hostiles at their HQ for 10 seconds to seize it. Every soldier who surrenders counts as a prisoner, and in the campaign prisoners bring you supply."
+    ],
+    [
+     "New",
+     "Seize the HQ early in a campaign battle and you may capture an officer who talks. Every helicopter that gets away lowers the chance."
+    ],
+    [
+     "Better",
+     "The guns and the watchtower at every HQ now stand as one dug-in position in front of the gate, with sandbags, stores and worn paths."
+    ],
+    [
+     "Better",
+     "Suppress is now given on an enemy squad or gun crew instead of a piece of ground. It follows them, and ends by itself when you no longer know where they are."
+    ],
+    [
+     "Better",
+     "Large battles run a little smoother, above all late in a match with hundreds of soldiers on the field."
+    ],
+    [
+     "Better",
+     "Steadier picture in big battles: the battle's work is now shared out evenly instead of coming in bursts."
+    ],
+    [
+     "Better",
+     "Battles on large maps with rivers need less computing, which helps the framerate."
+    ],
+    [
+     "Better",
+     "Shells that land disturb the framerate much less, which helps most when many mortars fire at once."
+    ],
+    [
+     "Fixed",
+     "Units no longer stop reacting to orders late in long battles. One vehicle without a way to its goal used to hold up everybody else, above all after a bridge had fallen."
+    ],
+    [
+     "Fixed",
+     "A mortar barrage is over when its shells are fired. The mortar no longer keeps shelling the same spot by itself."
+    ],
+    [
+     "Fixed",
+     "In online matches the first looks from close by no longer freeze the picture. Everything is prepared behind the loading screen, and all players start together."
+    ]
+   ]
+  },
   {
    "version": "0.20.0",
    "lines": [
@@ -1041,37 +1098,24 @@
      "\"Check for updates\" in the menu: see at once whether you have the newest version, without closing the game."
     ]
    ]
-  },
-  {
-   "version": "0.12.98",
-   "lines": [
-    [
-     "New",
-     "Campaign: push a front line across two countries, area by area, against the computer. Cut areas off and they surrender."
-    ],
-    [
-     "New",
-     "Militia: people of the borderland hold towns, and can be won over to fight for you."
-    ]
-   ]
   }
  ],
- "page": "1e10c5a4f4df47909f7536160d4872330d55746335bbe46cc266ec9b70741b5f",
+ "page": "972e20683bc17882bf1600deec50daab5d543d71e7ee65f10b8c3632a4d1edb9",
  "game": {
-  "file": "game-0.20.0.bin",
-  "bytes": 1359654,
-  "sha": "ff393adfae9510fba85f9c5c24ba2ea6037cda1ac02f4189a95b9c5d5f33b73c"
+  "file": "game-0.21.0.bin",
+  "bytes": 1385074,
+  "sha": "87a1e149ab590bd288b991288723fa7b9264f68119ef88c5b766897a40846db8"
  },
  "parts": [
   {
-   "file": "part-f38c344e85a4a82b939fb93f.bin",
-   "bytes": 3179278,
-   "sha": "d794800e1b870b355869aab10deee15ee72eea07e59b0112e47533f9dc85fcc6"
+   "file": "part-5c00304e1557b093659e3db2.bin",
+   "bytes": 3181943,
+   "sha": "de79d4cdd42a83384d2884d3fd7499c99bc369691245498ca0c434869bc59085"
   },
   {
-   "file": "part-855edd9ec5e68d2c1805ac34.bin",
-   "bytes": 1245208,
-   "sha": "0cceb6a2d8b5abea6a5a1c65adce0f096a29ceebae40d35ebec7f6815229a6c1"
+   "file": "part-99ff2fe275ccfaf03cf8c826.bin",
+   "bytes": 1247195,
+   "sha": "33d2dc300f7e3943977594c06202c7306f4fa4b0e3e3b85dfcef177e1b026d20"
   },
   {
    "file": "part-ec48b12fa216c7f843090b8a.bin",
@@ -1314,9 +1358,14 @@
    "sha": "cdf79b6c802206d563217978df3ca973d9d50657bf839895576b2bcfb73454f7"
   },
   {
-   "file": "part-1116c67a27c884127090a2ca.bin",
-   "bytes": 655336,
-   "sha": "a329827661dc3f40e1fb1743ba507168253ed0534b9c2483fd2d83d35f428e55"
+   "file": "part-f93e44021e3c935626761729.bin",
+   "bytes": 2460976,
+   "sha": "1a3124e0b436154cc3d31a1e523ed6bf42f35a1e344136d46b81dbd97237ece2"
+  },
+  {
+   "file": "part-cbefec846d0cf206e3ad49ad.bin",
+   "bytes": 582366,
+   "sha": "8f7cddf24895906e4d3c559e99b5e0750f6ba27802a45652fbcbbb5fb87decd8"
   },
   {
    "file": "part-a0dbff939c73cd6d0ea8930a.bin",
@@ -1419,9 +1468,9 @@
    "sha": "8b23d0e3a06c111a368d28b47ac479fe35c6aba53262c2193718bf7f8b19f491"
   },
   {
-   "file": "part-53468b2228aefce0ef820af2.bin",
-   "bytes": 1482225,
-   "sha": "a6366933fac2c35a6369f51e39231fa4a5b7d24f1fc1515f9e3af55e016fadce"
+   "file": "part-32b696d9485fb10ef103e072.bin",
+   "bytes": 1513694,
+   "sha": "698b6649acfd3727ee48ca23addcb9099e84ea9183ee84a11053b705e14a7624"
   },
   {
    "file": "part-e4ebffe14b685f49a95eb473.bin",
